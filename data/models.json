@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T15:28:31.809Z",
+  "generatedAt": "2026-11-29T15:29:54.806Z",
   "sources": [
     {
       "name": "OpenRouter",
       "url": "https://openrouter.ai/api/v1/models",
       "ok": true,
-      "records": 476
+      "records": 475
     },
     {
       "name": "LiteLLM",
@@ -21,11 +21,7 @@
       "error": "HTTP 401"
     }
   ],
-  "newModels": [
-    "databricks-gemini-nano-banana-2-1",
-    "databricks-kimi-k3-1-pro-fast",
-    "system.ai.gemini-4-neon"
-  ],
+  "newModels": [],
   "models": [
     {
       "id": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
@@ -47407,8 +47403,8 @@
       "context": 131072,
       "prices": [
         {
-          "input": 0.03,
-          "output": 0.13,
+          "input": 0.075,
+          "output": 0.3,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -51464,9 +51460,45 @@
       "context": 131072,
       "prices": [
         {
-          "input": 0.5700000000000001,
-          "output": 2.3,
-          "vendor": "moonshotai",
+          "input": 0.6,
+          "output": 2.5,
+          "vendor": "azure_ai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.55,
+          "output": 2.2,
+          "vendor": "vercel_ai_gateway",
+          "mode": "standard"
+        },
+        {
+          "input": 0.7999999999999999,
+          "output": 1.2,
+          "vendor": "gmi",
+          "mode": "standard"
+        },
+        {
+          "input": 0.6,
+          "output": 2.5,
+          "vendor": "baseten",
+          "mode": "standard"
+        },
+        {
+          "input": 2.5,
+          "output": 2.5,
+          "vendor": "crusoe",
+          "mode": "standard"
+        },
+        {
+          "input": 0.6,
+          "output": 2.5,
+          "vendor": "novita",
+          "mode": "standard"
+        },
+        {
+          "input": 0.66,
+          "output": 2.7,
+          "vendor": "replicate",
           "mode": "standard"
         }
       ],
@@ -52336,8 +52368,8 @@
       "listedAt": "2026-10-23",
       "prices": [
         {
-          "input": 0.2403,
-          "output": 8.402299999999999,
+          "input": 0.253,
+          "output": 8.8,
           "vendor": "moonshotai",
           "mode": "standard"
         },
@@ -62669,7 +62701,7 @@
       "prices": [
         {
           "input": 0.5,
-          "output": 2.2,
+          "output": 2.1500000000000004,
           "vendor": "nvidia",
           "mode": "standard"
         }
@@ -62685,7 +62717,7 @@
       "prices": [
         {
           "input": 0.5,
-          "output": 2.2,
+          "output": 2.1500000000000004,
           "vendor": "nvidia",
           "mode": "standard"
         },
@@ -63714,7 +63746,7 @@
       "prices": [
         {
           "input": 0.5,
-          "output": 2.2,
+          "output": 2.1500000000000004,
           "vendor": "nvidia",
           "mode": "standard"
         },
@@ -70220,8 +70252,8 @@
       "listedAt": "2025-08-05",
       "prices": [
         {
-          "input": 0.03,
-          "output": 0.13,
+          "input": 0.075,
+          "output": 0.3,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -74488,8 +74520,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.08499999999999999,
-          "output": 0.125,
+          "input": 0.078,
+          "output": 0.114,
           "vendor": "qwen",
           "mode": "standard"
         }
@@ -76567,8 +76599,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.08499999999999999,
-          "output": 0.125,
+          "input": 0.078,
+          "output": 0.114,
           "vendor": "qwen",
           "mode": "standard"
         }
@@ -76607,8 +76639,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.08499999999999999,
-          "output": 0.125,
+          "input": 0.078,
+          "output": 0.114,
           "vendor": "qwen",
           "mode": "standard"
         }
