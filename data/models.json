@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-29T15:29:54.806Z",
+  "generatedAt": "2026-11-30T19:06:30.349Z",
   "sources": [
     {
       "name": "OpenRouter",
       "url": "https://openrouter.ai/api/v1/models",
       "ok": true,
-      "records": 475
+      "records": 469
     },
     {
       "name": "LiteLLM",
       "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
       "ok": true,
-      "records": 4964
+      "records": 4973
     },
     {
       "name": "arena.ai coding leaderboard",
@@ -21,7 +21,16 @@
       "error": "HTTP 401"
     }
   ],
-  "newModels": [],
+  "newModels": [
+    "accounts/fireworks/models/inkling-2-mini",
+    "apac/microsoft-decision-1.1",
+    "eu/microsoft-decision-1.1",
+    "google/gemini-4-neon",
+    "kimi-pro-latest",
+    "ling-3.2-air",
+    "step-5",
+    "us/microsoft-decision-1.1"
+  ],
   "models": [
     {
       "id": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
@@ -75,7 +84,7 @@
       "context": 65536,
       "prices": [
         {
-          "input": 0.09,
+          "input": 0.038000000000000006,
           "output": 0,
           "vendor": "cloudflare",
           "mode": "standard"
@@ -1077,8 +1086,8 @@
       "listedAt": "2026-08-19",
       "prices": [
         {
-          "input": 0.0699,
-          "output": 1.4,
+          "input": 0.0698,
+          "output": 1.32,
           "vendor": "~z-ai",
           "mode": "standard"
         }
@@ -2654,6 +2663,21 @@
         {
           "input": 1,
           "output": 4.05,
+          "vendor": "fireworks_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "accounts/fireworks/models/inkling-2-mini",
+      "firstSeen": "2026-11-30T19:06:30.349Z",
+      "name": "fireworks_ai/accounts/fireworks/models/inkling-2-mini",
+      "context": 1040000,
+      "prices": [
+        {
+          "input": 0.15,
+          "output": 0.5,
           "vendor": "fireworks_ai",
           "mode": "standard"
         }
@@ -13915,6 +13939,21 @@
       "benchmarks": []
     },
     {
+      "id": "apac/microsoft-decision-1.1",
+      "firstSeen": "2026-11-30T19:06:30.349Z",
+      "name": "azure_ai/apac/Microsoft-Decision-1.1",
+      "context": 32768,
+      "prices": [
+        {
+          "input": 0.049999999999999996,
+          "output": 0,
+          "vendor": "azure_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "aplomb-1",
       "firstSeen": "2026-11-05T14:36:21.507Z",
       "name": "empiriolabs/aplomb-1",
@@ -17916,10 +17955,70 @@
       "context": 1000000,
       "prices": [
         {
-          "input": 1.5,
-          "output": 7.5,
+          "input": 3,
+          "output": 15,
+          "vendor": "perplexity",
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
+          "vendor": "perplexity_orchestrator",
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
+          "vendor": "gmi",
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
+          "vendor": "vercel_ai_gateway",
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
+          "vendor": "bedrock",
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
+          "vendor": "azure_ai",
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
           "vendor": "anthropic",
-          "mode": "batch"
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
+          "vendor": "vertex_ai-anthropic_models",
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
+          "vendor": "snowflake",
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
+          "vendor": "anthropic",
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
+          "vendor": "anthropic",
+          "mode": "standard"
         }
       ],
       "benchmarks": [],
@@ -18284,7 +18383,7 @@
       "context": 65536,
       "prices": [
         {
-          "input": 0.09,
+          "input": 0.038000000000000006,
           "output": 0,
           "vendor": "cloudflare",
           "mode": "standard"
@@ -21988,6 +22087,12 @@
           "mode": "standard"
         },
         {
+          "input": 1,
+          "output": 2.5,
+          "vendor": "aiand",
+          "mode": "standard"
+        },
+        {
           "input": 1.32,
           "output": 3.9600000000000004,
           "vendor": "baseten",
@@ -22129,6 +22234,12 @@
           "input": 0.6,
           "output": 2.4,
           "vendor": "baseten",
+          "mode": "standard"
+        },
+        {
+          "input": 0.6,
+          "output": 2.4,
+          "vendor": "nebius",
           "mode": "standard"
         },
         {
@@ -23852,8 +23963,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.8899999999999999,
-          "output": 1.5069,
+          "input": 0.73698,
+          "output": 1.5063000000000002,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24029,6 +24140,12 @@
           "mode": "standard"
         },
         {
+          "input": 1,
+          "output": 2.5,
+          "vendor": "aiand",
+          "mode": "standard"
+        },
+        {
           "input": 1.32,
           "output": 3.9600000000000004,
           "vendor": "baseten",
@@ -24150,8 +24267,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.8899999999999999,
-          "output": 1.5069,
+          "input": 0.73698,
+          "output": 1.5063000000000002,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24299,8 +24416,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.8899999999999999,
-          "output": 1.5069,
+          "input": 0.73698,
+          "output": 1.5063000000000002,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -25621,6 +25738,12 @@
           "input": 1.3,
           "output": 2.6,
           "vendor": "deepinfra",
+          "mode": "standard"
+        },
+        {
+          "input": 1,
+          "output": 2.5,
+          "vendor": "aiand",
           "mode": "standard"
         },
         {
@@ -32678,6 +32801,21 @@
       "benchmarks": []
     },
     {
+      "id": "eu/microsoft-decision-1.1",
+      "firstSeen": "2026-11-30T19:06:30.349Z",
+      "name": "azure_ai/eu/Microsoft-Decision-1.1",
+      "context": 32768,
+      "prices": [
+        {
+          "input": 0.049999999999999996,
+          "output": 0,
+          "vendor": "azure_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "eu/o1",
       "firstSeen": "2026-10-21T11:45:54.929Z",
       "name": "azure/eu/o1",
@@ -36575,8 +36713,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.0675,
-          "output": 0.22499999999999998,
+          "input": 0.0765,
+          "output": 0.255,
           "vendor": "google",
           "mode": "standard"
         },
@@ -37192,8 +37330,8 @@
       "context": 204800,
       "prices": [
         {
-          "input": 0.6,
-          "output": 2.2,
+          "input": 0.39999999999999997,
+          "output": 1.75,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -37788,10 +37926,148 @@
       "listedAt": "2026-06-16",
       "prices": [
         {
-          "input": 0.322,
-          "output": 0.989,
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "mistral",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "empiriolabs",
+          "mode": "standard"
+        },
+        {
+          "input": 0.007,
+          "output": 6.8,
           "vendor": "z-ai",
-          "mode": "batch"
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
+          "input": 0.61,
+          "output": 1.9800000000000002,
+          "vendor": "scx-ai",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "streamlake",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "tencent",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "zai",
+          "mode": "standard"
+        },
+        {
+          "input": 1.7999999999999998,
+          "output": 5.5,
+          "vendor": "scaleway",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "opencode_go",
+          "mode": "standard"
+        },
+        {
+          "input": 0.56,
+          "output": 1.76,
+          "vendor": "clf_ai_gateway",
+          "mode": "standard"
+        },
+        {
+          "input": 0.9028999999999999,
+          "output": 3.0829999999999997,
+          "vendor": "kyma",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "huawei_maas",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "perplexity",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "friendliai",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "nebius",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "together_ai",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "novita",
+          "mode": "standard"
+        },
+        {
+          "input": 0.62,
+          "output": 2.42,
+          "vendor": "wandb",
+          "mode": "standard"
+        },
+        {
+          "input": 0.75,
+          "output": 2.4,
+          "vendor": "deepinfra",
+          "mode": "standard"
+        },
+        {
+          "input": 1,
+          "output": 4,
+          "vendor": "aiand",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "baseten",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -38082,8 +38358,8 @@
       "context": 1310720,
       "prices": [
         {
-          "input": 0.15,
-          "output": 0.5,
+          "input": 0.0356,
+          "output": 0.08149999999999999,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -38690,8 +38966,8 @@
       "context": 1310720,
       "prices": [
         {
-          "input": 0.0699,
-          "output": 1.4,
+          "input": 0.0698,
+          "output": 1.32,
           "vendor": "~z-ai",
           "mode": "standard"
         }
@@ -41179,6 +41455,21 @@
       "context": 1048576
     },
     {
+      "id": "google/gemini-4-neon",
+      "firstSeen": "2026-11-30T19:06:30.349Z",
+      "name": "perplexity/google/gemini-4-neon",
+      "listedAt": "2026-11-18",
+      "prices": [
+        {
+          "input": 3,
+          "output": 15,
+          "vendor": "perplexity",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "google/gemini-embedding-001",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "vercel_ai_gateway/google/gemini-embedding-001",
@@ -41408,8 +41699,8 @@
       "listedAt": "2026-04-03",
       "prices": [
         {
-          "input": 0.0675,
-          "output": 0.22499999999999998,
+          "input": 0.0765,
+          "output": 0.255,
           "vendor": "google",
           "mode": "standard"
         },
@@ -46828,6 +47119,12 @@
         {
           "input": 8,
           "output": 40,
+          "vendor": "azure_ai",
+          "mode": "standard"
+        },
+        {
+          "input": 8,
+          "output": 40,
           "vendor": "azure",
           "mode": "standard"
         },
@@ -46929,6 +47226,12 @@
           "input": 2,
           "output": 10,
           "vendor": "openai",
+          "mode": "standard"
+        },
+        {
+          "input": 2,
+          "output": 10,
+          "vendor": "azure_ai",
           "mode": "standard"
         },
         {
@@ -49586,8 +49889,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.13199999999999998,
-          "output": 0.5279999999999999,
+          "input": 0.0825,
+          "output": 0.33,
           "vendor": "tencent",
           "mode": "standard"
         },
@@ -49633,8 +49936,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.13199999999999998,
-          "output": 0.5279999999999999,
+          "input": 0.0825,
+          "output": 0.33,
           "vendor": "tencent",
           "mode": "standard"
         },
@@ -49708,8 +50011,8 @@
       "listedAt": "2026-11-16",
       "prices": [
         {
-          "input": 0.035,
-          "output": 0.14049999999999999,
+          "input": 0.07,
+          "output": 0.28099999999999997,
           "vendor": "tencent",
           "mode": "standard"
         }
@@ -49724,8 +50027,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.834,
-          "output": 2.501,
+          "input": 0.7505999999999999,
+          "output": 2.2509,
           "vendor": "tencent",
           "mode": "standard"
         },
@@ -51874,8 +52177,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.6,
-          "output": 3,
+          "input": 0.63,
+          "output": 3.5,
           "vendor": "moonshotai",
           "mode": "standard"
         },
@@ -52496,6 +52799,22 @@
       "listedAt": "2026-04-27"
     },
     {
+      "id": "kimi-pro-latest",
+      "firstSeen": "2026-11-30T19:06:30.349Z",
+      "name": "MoonshotAI: Kimi Pro Latest",
+      "context": 1048576,
+      "listedAt": "2026-11-30",
+      "prices": [
+        {
+          "input": 0.2403,
+          "output": 8.1523,
+          "vendor": "~moonshotai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "kimi-thinking-preview",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "moonshot/kimi-thinking-preview",
@@ -52819,22 +53138,6 @@
       "benchmarks": []
     },
     {
-      "id": "ling-3.0-tiny",
-      "firstSeen": "2026-11-05T14:36:21.507Z",
-      "name": "inclusionAI: Ling 3.0 Tiny",
-      "context": 262144,
-      "listedAt": "2026-08-06",
-      "prices": [
-        {
-          "input": 0.015,
-          "output": 0.045,
-          "vendor": "inclusionai",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
       "id": "ling-3.1-flash",
       "firstSeen": "2026-10-03T11:37:28.178Z",
       "name": "inclusionAI: Ling 3.1 Flash",
@@ -52844,6 +53147,22 @@
         {
           "input": 0.075,
           "output": 0.22499999999999998,
+          "vendor": "inclusionai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "ling-3.2-air",
+      "firstSeen": "2026-11-30T19:06:30.349Z",
+      "name": "inclusionAI: Ling 3.2 Air",
+      "context": 262144,
+      "listedAt": "2026-11-25",
+      "prices": [
+        {
+          "input": 0.5,
+          "output": 1,
           "vendor": "inclusionai",
           "mode": "standard"
         }
@@ -54023,6 +54342,12 @@
       "name": "github_copilot/mai-code-2-flash",
       "context": 128000,
       "prices": [
+        {
+          "input": 0.049999999999999996,
+          "output": 0.25,
+          "vendor": "azure_ai",
+          "mode": "standard"
+        },
         {
           "input": 0.049999999999999996,
           "output": 0.25,
@@ -61073,38 +61398,6 @@
       "benchmarks": []
     },
     {
-      "id": "moondream3-preview",
-      "firstSeen": "2026-10-16T11:20:08.618Z",
-      "name": "Moondream: Moondream 3 Preview",
-      "context": 32000,
-      "listedAt": "2026-10-15",
-      "prices": [
-        {
-          "input": 0.3,
-          "output": 2.5,
-          "vendor": "moondream",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
-      "id": "moondream3.1-9b-a2b",
-      "firstSeen": "2026-10-16T11:20:08.618Z",
-      "name": "Moondream: Moondream 3.1",
-      "context": 32000,
-      "listedAt": "2026-10-15",
-      "prices": [
-        {
-          "input": 0.3,
-          "output": 2.5,
-          "vendor": "moondream",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
       "id": "moonshot-v1-128k",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "moonshot/moonshot-v1-128k",
@@ -61876,6 +62169,12 @@
           "input": 2,
           "output": 10,
           "vendor": "nebius",
+          "mode": "standard"
+        },
+        {
+          "input": 2,
+          "output": 10,
+          "vendor": "aiand",
           "mode": "standard"
         },
         {
@@ -62781,45 +63080,13 @@
       "benchmarks": []
     },
     {
-      "id": "nemotron-3.5-content-safety",
-      "firstSeen": "2026-09-04T11:16:57.026Z",
-      "name": "NVIDIA: Nemotron 3.5 Content Safety",
-      "context": 131072,
-      "listedAt": "2026-06-04",
-      "prices": [
-        {
-          "input": 0.19999999999999998,
-          "output": 0.19999999999999998,
-          "vendor": "nvidia",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
-      "id": "nemotron-3.5-content-safety:free",
-      "firstSeen": "2026-08-28T21:24:06.288Z",
-      "name": "NVIDIA: Nemotron 3.5 Content Safety (free)",
-      "context": 128000,
-      "prices": [
-        {
-          "input": 0.19999999999999998,
-          "output": 0.19999999999999998,
-          "vendor": "nvidia",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": [],
-      "listedAt": "2026-06-04"
-    },
-    {
       "id": "nemotron-3.5-lightning",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "NVIDIA: Nemotron 3.5 Lightning",
       "context": 262144,
       "prices": [
         {
-          "input": 0.049999999999999996,
+          "input": 0.07,
           "output": 0.19999999999999998,
           "vendor": "nvidia",
           "mode": "standard"
@@ -62892,150 +63159,6 @@
           "input": 0.049999999999999996,
           "output": 0.19999999999999998,
           "vendor": "fireworks_ai",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
-      "id": "nex-agi/nex-n2.5-mini",
-      "firstSeen": "2026-09-22T11:35:28.204Z",
-      "name": "openrouter/nex-agi/nex-n2.5-mini",
-      "context": 262144,
-      "listedAt": "2026-09-08",
-      "prices": [
-        {
-          "input": 0.024999999999999998,
-          "output": 0.09999999999999999,
-          "vendor": "nex-agi",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
-      "id": "nex-agi/nex-n2.5-mini:free",
-      "firstSeen": "2026-09-18T11:11:35.916Z",
-      "name": "openrouter/nex-agi/nex-n2.5-mini:free",
-      "context": 262144,
-      "listedAt": "2026-09-08",
-      "prices": [
-        {
-          "input": 0.024999999999999998,
-          "output": 0.09999999999999999,
-          "vendor": "nex-agi",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
-      "id": "nex-agi/nex-n2.5-pro",
-      "firstSeen": "2026-09-22T11:35:28.204Z",
-      "name": "openrouter/nex-agi/nex-n2.5-pro",
-      "context": 262144,
-      "listedAt": "2026-09-08",
-      "prices": [
-        {
-          "input": 0.075,
-          "output": 0.25,
-          "vendor": "nex-agi",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
-      "id": "nex-agi/nex-n2.5-pro:free",
-      "firstSeen": "2026-09-18T11:11:35.916Z",
-      "name": "openrouter/nex-agi/nex-n2.5-pro:free",
-      "context": 262144,
-      "listedAt": "2026-09-08",
-      "prices": [
-        {
-          "input": 0.075,
-          "output": 0.25,
-          "vendor": "nex-agi",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
-      "id": "nex-n2.5-mini",
-      "firstSeen": "2026-09-22T11:35:28.204Z",
-      "name": "Nex AGI: Nex-N2.5-Mini",
-      "context": 262144,
-      "listedAt": "2026-09-08",
-      "prices": [
-        {
-          "input": 0.024999999999999998,
-          "output": 0.09999999999999999,
-          "vendor": "nex-agi",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
-      "id": "nex-n2.5-mini:free",
-      "firstSeen": "2026-09-09T11:20:19.183Z",
-      "name": "Nex AGI: Nex-N2.5-Mini (free)",
-      "context": 262144,
-      "listedAt": "2026-09-08",
-      "prices": [
-        {
-          "input": 0.024999999999999998,
-          "output": 0.09999999999999999,
-          "vendor": "nex-agi",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
-      "id": "nex-n2.5-pro",
-      "firstSeen": "2026-09-22T11:35:28.204Z",
-      "name": "Nex AGI: Nex-N2.5-Pro",
-      "context": 262144,
-      "listedAt": "2026-09-08",
-      "prices": [
-        {
-          "input": 0.075,
-          "output": 0.25,
-          "vendor": "nex-agi",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
-      "id": "nex-n2.5-pro:free",
-      "firstSeen": "2026-09-09T11:20:19.183Z",
-      "name": "Nex AGI: Nex-N2.5-Pro (free)",
-      "context": 262144,
-      "listedAt": "2026-09-08",
-      "prices": [
-        {
-          "input": 0.075,
-          "output": 0.25,
-          "vendor": "nex-agi",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
-      "id": "nex-n2.6",
-      "firstSeen": "2026-11-10T14:50:15.916Z",
-      "name": "Nex AGI: Nex-N2.6",
-      "context": 262144,
-      "listedAt": "2026-11-10",
-      "prices": [
-        {
-          "input": 0.12,
-          "output": 0.39999999999999997,
-          "vendor": "nex-agi",
           "mode": "standard"
         }
       ],
@@ -63778,45 +63901,13 @@
       "benchmarks": []
     },
     {
-      "id": "nvidia/nemotron-3.5-content-safety",
-      "firstSeen": "2026-09-06T10:54:05.600Z",
-      "name": "openrouter/nvidia/nemotron-3.5-content-safety",
-      "context": 131072,
-      "listedAt": "2026-06-04",
-      "prices": [
-        {
-          "input": 0.19999999999999998,
-          "output": 0.19999999999999998,
-          "vendor": "nvidia",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
-      "id": "nvidia/nemotron-3.5-content-safety:free",
-      "firstSeen": "2026-09-06T10:54:05.600Z",
-      "name": "openrouter/nvidia/nemotron-3.5-content-safety:free",
-      "context": 128000,
-      "listedAt": "2026-06-04",
-      "prices": [
-        {
-          "input": 0.19999999999999998,
-          "output": 0.19999999999999998,
-          "vendor": "nvidia",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
       "id": "nvidia/nemotron-3.5-lightning",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "openrouter/nvidia/nemotron-3.5-lightning",
       "context": 262144,
       "prices": [
         {
-          "input": 0.049999999999999996,
+          "input": 0.07,
           "output": 0.19999999999999998,
           "vendor": "nvidia",
           "mode": "standard"
@@ -63839,7 +63930,7 @@
       "listedAt": "2026-08-11",
       "prices": [
         {
-          "input": 0.049999999999999996,
+          "input": 0.07,
           "output": 0.19999999999999998,
           "vendor": "nvidia",
           "mode": "standard"
@@ -71859,21 +71950,6 @@
       "benchmarks": []
     },
     {
-      "id": "pplx-decider-flash-latest",
-      "firstSeen": "2026-10-18T11:01:08.250Z",
-      "name": "perplexity/pplx-decider-flash-latest",
-      "context": 262144,
-      "prices": [
-        {
-          "input": 0.01,
-          "output": 0,
-          "vendor": "perplexity",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
       "id": "pplx-decider-flash-v1.2",
       "firstSeen": "2026-10-18T11:01:08.250Z",
       "name": "perplexity/pplx-decider-flash-v1.2",
@@ -71900,22 +71976,8 @@
           "mode": "standard"
         }
       ],
-      "benchmarks": []
-    },
-    {
-      "id": "pplx-decider-latest",
-      "firstSeen": "2026-10-18T11:01:08.250Z",
-      "name": "perplexity/pplx-decider-latest",
-      "context": 262144,
-      "prices": [
-        {
-          "input": 0.02,
-          "output": 0,
-          "vendor": "perplexity",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
+      "benchmarks": [],
+      "context": 262144
     },
     {
       "id": "pplx-decider-v1-27b",
@@ -71974,7 +72036,8 @@
           "mode": "standard"
         }
       ],
-      "benchmarks": []
+      "benchmarks": [],
+      "context": 262144
     },
     {
       "id": "pplx-embed-context-v1-0.6b",
@@ -74520,8 +74583,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.078,
-          "output": 0.114,
+          "input": 0.08499999999999999,
+          "output": 0.125,
           "vendor": "qwen",
           "mode": "standard"
         }
@@ -76599,8 +76662,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.078,
-          "output": 0.114,
+          "input": 0.08499999999999999,
+          "output": 0.125,
           "vendor": "qwen",
           "mode": "standard"
         }
@@ -76639,8 +76702,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.078,
-          "output": 0.114,
+          "input": 0.08499999999999999,
+          "output": 0.125,
           "vendor": "qwen",
           "mode": "standard"
         }
@@ -80056,6 +80119,22 @@
       "listedAt": "2026-05-28"
     },
     {
+      "id": "step-5",
+      "firstSeen": "2026-11-30T19:06:30.349Z",
+      "name": "StepFun: Step 5",
+      "context": 1000000,
+      "listedAt": "2026-11-30",
+      "prices": [
+        {
+          "input": 1,
+          "output": 2.7,
+          "vendor": "stepfun",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "step-5-preview",
       "firstSeen": "2026-10-08T13:26:09.547Z",
       "name": "StepFun: Step 5 Preview",
@@ -80224,6 +80303,12 @@
           "input": 1,
           "output": 2.7,
           "vendor": "gmi",
+          "mode": "standard"
+        },
+        {
+          "input": 1,
+          "output": 2.7,
+          "vendor": "stepfun",
           "mode": "standard"
         }
       ],
@@ -86264,6 +86349,21 @@
       "benchmarks": []
     },
     {
+      "id": "us/microsoft-decision-1.1",
+      "firstSeen": "2026-11-30T19:06:30.349Z",
+      "name": "azure_ai/us/Microsoft-Decision-1.1",
+      "context": 32768,
+      "prices": [
+        {
+          "input": 0.046,
+          "output": 0,
+          "vendor": "azure_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "us/o1",
       "firstSeen": "2026-10-21T11:45:54.929Z",
       "name": "azure/us/o1",
@@ -88836,8 +88936,8 @@
       "context": 202752,
       "prices": [
         {
-          "input": 0.6,
-          "output": 2.2,
+          "input": 0.39999999999999997,
+          "output": 1.75,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -89737,8 +89837,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.15,
-          "output": 0.5,
+          "input": 0.0356,
+          "output": 0.08149999999999999,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -89903,8 +90003,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.15,
-          "output": 0.5,
+          "input": 0.0356,
+          "output": 0.08149999999999999,
           "vendor": "z-ai",
           "mode": "standard"
         },
