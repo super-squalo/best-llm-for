@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:06:30.349Z",
+  "generatedAt": "2026-12-02T02:19:21.599Z",
   "sources": [
     {
       "name": "OpenRouter",
@@ -11,7 +11,7 @@
       "name": "LiteLLM",
       "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
       "ok": true,
-      "records": 4973
+      "records": 4991
     },
     {
       "name": "arena.ai coding leaderboard",
@@ -22,14 +22,27 @@
     }
   ],
   "newModels": [
-    "accounts/fireworks/models/inkling-2-mini",
-    "apac/microsoft-decision-1.1",
-    "eu/microsoft-decision-1.1",
-    "google/gemini-4-neon",
-    "kimi-pro-latest",
-    "ling-3.2-air",
-    "step-5",
-    "us/microsoft-decision-1.1"
+    "ergo-1.0",
+    "gemini-carbon-latest",
+    "gemini-hydrogen-latest",
+    "gemini-neon-latest",
+    "glm-5-latest",
+    "global.amazon.ergo-1.0",
+    "global.openai.gpt-6-cyber",
+    "global.openai.gpt-daybreak-blue-6-luna",
+    "global.openai.gpt-daybreak-blue-6-sol",
+    "jina-clip-v2",
+    "jina-embeddings-v3",
+    "jina-reranker-v3",
+    "openai.gpt-6-cyber",
+    "openai.gpt-daybreak-blue-6-luna",
+    "openai.gpt-daybreak-blue-6-sol",
+    "tencent/hy4-flash",
+    "toolcall:free",
+    "us.amazon.ergo-1.0",
+    "us.openai.gpt-6-cyber",
+    "us.openai.gpt-daybreak-blue-6-luna",
+    "us.openai.gpt-daybreak-blue-6-sol"
   ],
   "models": [
     {
@@ -689,8 +702,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.036,
-          "output": 0.5,
+          "input": 0.02,
+          "output": 0.19999999999999998,
           "vendor": "~deepseek",
           "mode": "standard"
         }
@@ -706,7 +719,7 @@
       "prices": [
         {
           "input": 0.0999,
-          "output": 5,
+          "output": 4.4,
           "vendor": "~deepseek",
           "mode": "standard"
         }
@@ -763,8 +776,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.09,
-          "output": 0.18,
+          "input": 0.12,
+          "output": 0.16999999999999998,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -853,8 +866,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.04532,
-          "output": 0.13596,
+          "input": 0.045599999999999995,
+          "output": 0.27,
           "vendor": "~deepseek",
           "mode": "standard"
         },
@@ -921,8 +934,8 @@
       "listedAt": "2026-04-27",
       "prices": [
         {
-          "input": 2,
-          "output": 10,
+          "input": 4,
+          "output": 20,
           "vendor": "~google",
           "mode": "standard"
         },
@@ -14466,7 +14479,7 @@
       "listedAt": "2026-10-16",
       "prices": [
         {
-          "input": 0.3,
+          "input": 0.25,
           "output": 1,
           "vendor": "reflection",
           "mode": "standard"
@@ -20448,8 +20461,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 2.49998,
-          "output": 12.49997,
+          "input": 5.00003,
+          "output": 25.00001,
           "vendor": "databricks",
           "mode": "standard"
         }
@@ -20463,8 +20476,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 2.49998,
-          "output": 12.49997,
+          "input": 5.00003,
+          "output": 25.00001,
           "vendor": "databricks",
           "mode": "standard"
         }
@@ -20718,8 +20731,8 @@
       "context": 922000,
       "prices": [
         {
-          "input": 4.00001,
-          "output": 19.99998,
+          "input": 5.00003,
+          "output": 29.999969999999998,
           "vendor": "databricks",
           "mode": "standard"
         }
@@ -21149,8 +21162,8 @@
       "context": 1050000,
       "prices": [
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "openai",
           "mode": "standard"
         }
@@ -22461,8 +22474,8 @@
       "listedAt": "2026-09-14",
       "prices": [
         {
-          "input": 0.036,
-          "output": 0.5,
+          "input": 0.02,
+          "output": 0.19999999999999998,
           "vendor": "~deepseek",
           "mode": "standard"
         }
@@ -22493,7 +22506,7 @@
       "prices": [
         {
           "input": 0.0999,
-          "output": 5,
+          "output": 4.4,
           "vendor": "~deepseek",
           "mode": "standard"
         }
@@ -23136,8 +23149,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.09,
-          "output": 0.18,
+          "input": 0.12,
+          "output": 0.16999999999999998,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -23510,8 +23523,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.09,
-          "output": 0.18,
+          "input": 0.12,
+          "output": 0.16999999999999998,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -23600,8 +23613,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.04532,
-          "output": 0.13596,
+          "input": 0.045599999999999995,
+          "output": 0.27,
           "vendor": "~deepseek",
           "mode": "standard"
         },
@@ -23701,8 +23714,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.09,
-          "output": 0.18,
+          "input": 0.12,
+          "output": 0.16999999999999998,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -23791,8 +23804,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.04532,
-          "output": 0.13596,
+          "input": 0.045599999999999995,
+          "output": 0.27,
           "vendor": "~deepseek",
           "mode": "standard"
         },
@@ -23850,8 +23863,8 @@
       "context": 1310720,
       "prices": [
         {
-          "input": 0.04532,
-          "output": 0.13596,
+          "input": 0.045599999999999995,
+          "output": 0.27,
           "vendor": "~deepseek",
           "mode": "standard"
         }
@@ -23963,8 +23976,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.73698,
-          "output": 1.5063000000000002,
+          "input": 0.75386,
+          "output": 1.5099,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24064,8 +24077,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.0999,
-          "output": 5,
+          "input": 0.111,
+          "output": 4.300000000000001,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24158,8 +24171,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.0999,
-          "output": 5,
+          "input": 0.111,
+          "output": 4.300000000000001,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24267,8 +24280,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.73698,
-          "output": 1.5063000000000002,
+          "input": 0.75386,
+          "output": 1.5099,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24416,8 +24429,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.73698,
-          "output": 1.5063000000000002,
+          "input": 0.75386,
+          "output": 1.5099,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24666,8 +24679,8 @@
       "listedAt": "2026-10-17",
       "prices": [
         {
-          "input": 0.15,
-          "output": 0.6,
+          "input": 0.02,
+          "output": 0.19999999999999998,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -25759,8 +25772,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.0999,
-          "output": 5,
+          "input": 0.111,
+          "output": 4.300000000000001,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -26779,6 +26792,22 @@
           "output": 0,
           "vendor": "laya",
           "mode": "free"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "ergo-1.0",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "Amazon Ergo",
+      "context": 1048576,
+      "listedAt": "2026-12-01",
+      "prices": [
+        {
+          "input": 1,
+          "output": 3,
+          "vendor": "amazon",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -34007,12 +34036,6 @@
         {
           "input": 0.3,
           "output": 2.5,
-          "vendor": "google",
-          "mode": "standard"
-        },
-        {
-          "input": 0.3,
-          "output": 2.5,
           "vendor": "vertex_ai-language-models",
           "mode": "standard"
         },
@@ -34243,12 +34266,6 @@
         {
           "input": 0.3,
           "output": 2.5,
-          "vendor": "google",
-          "mode": "standard"
-        },
-        {
-          "input": 0.3,
-          "output": 2.5,
           "vendor": "vertex_ai-language-models",
           "mode": "standard"
         },
@@ -34287,12 +34304,6 @@
       "maker": "Google",
       "context": 1048576,
       "prices": [
-        {
-          "input": 1.25,
-          "output": 10,
-          "vendor": "google",
-          "mode": "standard"
-        },
         {
           "input": 1.25,
           "output": 10,
@@ -34379,12 +34390,6 @@
       "name": "Google: Gemini 2.5 Pro (batch)",
       "context": 1048576,
       "prices": [
-        {
-          "input": 1.25,
-          "output": 10,
-          "vendor": "google",
-          "mode": "standard"
-        },
         {
           "input": 1.25,
           "output": 10,
@@ -35858,20 +35863,20 @@
       "listedAt": "2026-10-13",
       "prices": [
         {
-          "input": 2,
-          "output": 10,
+          "input": 4,
+          "output": 20,
           "vendor": "google",
           "mode": "standard"
         },
         {
-          "input": 2,
-          "output": 10,
+          "input": 4,
+          "output": 20,
           "vendor": "gemini",
           "mode": "standard"
         },
         {
-          "input": 2,
-          "output": 10,
+          "input": 4,
+          "output": 20,
           "vendor": "vertex_ai",
           "mode": "standard"
         },
@@ -35882,8 +35887,8 @@
           "mode": "standard"
         },
         {
-          "input": 2,
-          "output": 10,
+          "input": 4,
+          "output": 20,
           "vendor": "opencode_go",
           "mode": "standard"
         },
@@ -35919,8 +35924,8 @@
       "listedAt": "2026-10-13",
       "prices": [
         {
-          "input": 1,
-          "output": 5,
+          "input": 2,
+          "output": 10,
           "vendor": "google",
           "mode": "batch"
         }
@@ -35935,26 +35940,26 @@
       "listedAt": "2026-11-10",
       "prices": [
         {
-          "input": 2,
-          "output": 10,
+          "input": 4,
+          "output": 20,
           "vendor": "google",
           "mode": "standard"
         },
         {
-          "input": 2,
-          "output": 10,
+          "input": 4,
+          "output": 20,
           "vendor": "gemini",
           "mode": "standard"
         },
         {
-          "input": 2,
-          "output": 10,
+          "input": 4,
+          "output": 20,
           "vendor": "vertex_ai",
           "mode": "standard"
         },
         {
-          "input": 2,
-          "output": 10,
+          "input": 4,
+          "output": 20,
           "vendor": "github_copilot",
           "mode": "standard"
         }
@@ -35984,8 +35989,8 @@
       "listedAt": "2026-11-10",
       "prices": [
         {
-          "input": 1,
-          "output": 5,
+          "input": 2,
+          "output": 10,
           "vendor": "google",
           "mode": "batch"
         }
@@ -36103,6 +36108,22 @@
           "output": 7.5,
           "vendor": "google",
           "mode": "batch"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "gemini-carbon-latest",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "Google: Gemini Carbon Latest",
+      "context": 1048576,
+      "listedAt": "2026-11-30",
+      "prices": [
+        {
+          "input": 4,
+          "output": 20,
+          "vendor": "~google",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -36316,6 +36337,22 @@
       "context": 8192
     },
     {
+      "id": "gemini-hydrogen-latest",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "Google: Gemini Hydrogen Latest",
+      "context": 1048576,
+      "listedAt": "2026-11-30",
+      "prices": [
+        {
+          "input": 1.5,
+          "output": 7.5,
+          "vendor": "~google",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "gemini-live-2.5-flash-native-audio",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "gemini-live-2.5-flash-native-audio",
@@ -36374,6 +36411,22 @@
           "input": 1.5,
           "output": 7.5,
           "vendor": "vertex_ai-language-models",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "gemini-neon-latest",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "Google: Gemini Neon Latest",
+      "context": 1048576,
+      "listedAt": "2026-11-30",
+      "prices": [
+        {
+          "input": 3,
+          "output": 15,
+          "vendor": "~google",
           "mode": "standard"
         }
       ],
@@ -36479,8 +36532,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 2,
-          "output": 10,
+          "input": 4,
+          "output": 20,
           "vendor": "~google",
           "mode": "standard"
         },
@@ -36617,7 +36670,7 @@
       "prices": [
         {
           "input": 0.08,
-          "output": 0.16,
+          "output": 0.44999999999999996,
           "vendor": "google",
           "mode": "standard"
         },
@@ -36638,8 +36691,8 @@
       "context": 131072,
       "prices": [
         {
-          "input": 0.04,
-          "output": 0.049999999999999996,
+          "input": 0.049999999999999996,
+          "output": 0.09999999999999999,
           "vendor": "google",
           "mode": "standard"
         }
@@ -37567,6 +37620,22 @@
       "benchmarks": []
     },
     {
+      "id": "glm-5-latest",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "mistral/glm-5-latest",
+      "context": 1048576,
+      "listedAt": "2026-02-11",
+      "prices": [
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "mistral",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "glm-5-turbo",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "Z.ai: GLM 5 Turbo",
@@ -37656,7 +37725,7 @@
       "prices": [
         {
           "input": 0.007,
-          "output": 6.8,
+          "output": 5.800000000000001,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -37771,7 +37840,7 @@
         },
         {
           "input": 0.007,
-          "output": 6.8,
+          "output": 5.800000000000001,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -37939,7 +38008,7 @@
         },
         {
           "input": 0.007,
-          "output": 6.8,
+          "output": 5.800000000000001,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -38092,7 +38161,7 @@
         },
         {
           "input": 0.007,
-          "output": 6.8,
+          "output": 5.800000000000001,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -38358,8 +38427,8 @@
       "context": 1310720,
       "prices": [
         {
-          "input": 0.0356,
-          "output": 0.08149999999999999,
+          "input": 0.15,
+          "output": 0.5,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -39054,6 +39123,21 @@
       "listedAt": "2024-07-18"
     },
     {
+      "id": "global.amazon.ergo-1.0",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "global.amazon.ergo-1.0",
+      "context": 868928,
+      "prices": [
+        {
+          "input": 1,
+          "output": 3,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "global.amazon.nova-2-lite-v1:0",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "global.amazon.nova-2-lite-v1:0",
@@ -39489,6 +39573,21 @@
       "benchmarks": []
     },
     {
+      "id": "global.openai.gpt-6-cyber",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "global.openai.gpt-6-cyber",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 20,
+          "output": 100,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "global.openai.gpt-6-luna",
       "firstSeen": "2026-09-24T11:43:01.736Z",
       "name": "global.openai.gpt-6-luna",
@@ -39587,6 +39686,36 @@
         {
           "input": 4,
           "output": 20,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "global.openai.gpt-daybreak-blue-6-luna",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "global.openai.gpt-daybreak-blue-6-luna",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 0.09999999999999999,
+          "output": 0.5,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "global.openai.gpt-daybreak-blue-6-sol",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "global.openai.gpt-daybreak-blue-6-sol",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 2,
+          "output": 10,
           "vendor": "bedrock_converse",
           "mode": "standard"
         }
@@ -40096,12 +40225,6 @@
         {
           "input": 0.3,
           "output": 2.5,
-          "vendor": "google",
-          "mode": "standard"
-        },
-        {
-          "input": 0.3,
-          "output": 2.5,
           "vendor": "vertex_ai-language-models",
           "mode": "standard"
         },
@@ -40164,12 +40287,6 @@
         {
           "input": 1.25,
           "output": 10,
-          "vendor": "google",
-          "mode": "standard"
-        },
-        {
-          "input": 1.25,
-          "output": 10,
           "vendor": "vertex_ai-language-models",
           "mode": "standard"
         },
@@ -40207,12 +40324,6 @@
       "context": 1048576,
       "listedAt": "2025-06-05",
       "prices": [
-        {
-          "input": 1.25,
-          "output": 10,
-          "vendor": "google",
-          "mode": "standard"
-        },
         {
           "input": 1.25,
           "output": 10,
@@ -41418,8 +41529,8 @@
           "mode": "standard"
         },
         {
-          "input": 2,
-          "output": 10,
+          "input": 4,
+          "output": 20,
           "vendor": "replicate",
           "mode": "standard"
         }
@@ -41436,6 +41547,12 @@
           "input": 1.5,
           "output": 7.5,
           "vendor": "perplexity",
+          "mode": "standard"
+        },
+        {
+          "input": 1.5,
+          "output": 7.5,
+          "vendor": "perplexity_orchestrator",
           "mode": "standard"
         },
         {
@@ -41465,9 +41582,16 @@
           "output": 15,
           "vendor": "perplexity",
           "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
+          "vendor": "perplexity_orchestrator",
+          "mode": "standard"
         }
       ],
-      "benchmarks": []
+      "benchmarks": [],
+      "context": 1048576
     },
     {
       "id": "google/gemini-embedding-001",
@@ -43344,22 +43468,6 @@
       ],
       "benchmarks": [],
       "listedAt": "2025-10-14"
-    },
-    {
-      "id": "gpt-5-image-mini",
-      "firstSeen": "2026-08-28T21:24:06.288Z",
-      "name": "OpenAI: GPT-5 Image Mini",
-      "context": 400000,
-      "prices": [
-        {
-          "input": 2.5,
-          "output": 2,
-          "vendor": "openai",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": [],
-      "listedAt": "2025-10-16"
     },
     {
       "id": "gpt-5-medium",
@@ -45769,8 +45877,8 @@
           "mode": "standard"
         },
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "openai",
           "mode": "standard"
         }
@@ -46058,8 +46166,8 @@
       "context": 1050000,
       "prices": [
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -46135,8 +46243,8 @@
       "context": 1050000,
       "prices": [
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -46158,8 +46266,8 @@
       "listedAt": "2026-07-09",
       "prices": [
         {
-          "input": 2,
-          "output": 10,
+          "input": 2.5,
+          "output": 15,
           "vendor": "openai",
           "mode": "batch"
         }
@@ -46179,8 +46287,8 @@
           "mode": "standard"
         },
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -46281,8 +46389,8 @@
       "listedAt": "2026-07-09",
       "prices": [
         {
-          "input": 2,
-          "output": 10,
+          "input": 2.5,
+          "output": 15,
           "vendor": "openai",
           "mode": "batch"
         }
@@ -47509,8 +47617,8 @@
       "context": 1050000,
       "prices": [
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "openai",
           "mode": "standard"
         }
@@ -47611,8 +47719,8 @@
       "context": 131072,
       "prices": [
         {
-          "input": 0.049999999999999996,
-          "output": 0.25,
+          "input": 0.03,
+          "output": 0.187,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -47706,8 +47814,8 @@
       "context": 131072,
       "prices": [
         {
-          "input": 0.075,
-          "output": 0.3,
+          "input": 0.16999999999999998,
+          "output": 0.36,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -47777,8 +47885,8 @@
       "context": 131072,
       "prices": [
         {
-          "input": 0.075,
-          "output": 0.3,
+          "input": 0.16999999999999998,
+          "output": 0.36,
           "vendor": "openai",
           "mode": "standard"
         }
@@ -49889,8 +49997,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.0825,
-          "output": 0.33,
+          "input": 0.13199999999999998,
+          "output": 0.5279999999999999,
           "vendor": "tencent",
           "mode": "standard"
         },
@@ -49936,8 +50044,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.0825,
-          "output": 0.33,
+          "input": 0.13199999999999998,
+          "output": 0.5279999999999999,
           "vendor": "tencent",
           "mode": "standard"
         },
@@ -50027,8 +50135,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.7505999999999999,
-          "output": 2.2509,
+          "input": 0.834,
+          "output": 2.501,
           "vendor": "tencent",
           "mode": "standard"
         },
@@ -51442,6 +51550,36 @@
       "benchmarks": []
     },
     {
+      "id": "jina-clip-v2",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "jina-clip-v2",
+      "context": 8192,
+      "prices": [
+        {
+          "input": 0.049999999999999996,
+          "output": 0,
+          "vendor": "jina_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "jina-embeddings-v3",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "jina-embeddings-v3",
+      "context": 8192,
+      "prices": [
+        {
+          "input": 0.049999999999999996,
+          "output": 0,
+          "vendor": "jina_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "jina-embeddings-v5-omni-nano",
       "firstSeen": "2026-11-19T15:42:03.232Z",
       "name": "jina-embeddings-v5-omni-nano",
@@ -51521,6 +51659,21 @@
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "jina-reranker-v2-base-multilingual",
       "context": 1024,
+      "prices": [
+        {
+          "input": 0.049999999999999996,
+          "output": 0,
+          "vendor": "jina_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "jina-reranker-v3",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "jina-reranker-v3",
+      "context": 131072,
       "prices": [
         {
           "input": 0.049999999999999996,
@@ -52877,22 +53030,6 @@
       ],
       "benchmarks": [],
       "listedAt": "2024-08-13"
-    },
-    {
-      "id": "l3.1-euryale-70b",
-      "firstSeen": "2026-08-28T21:24:06.288Z",
-      "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-      "context": 131072,
-      "prices": [
-        {
-          "input": 0.85,
-          "output": 0.85,
-          "vendor": "sao10k",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": [],
-      "listedAt": "2024-08-28"
     },
     {
       "id": "labs-leanstral-1-5",
@@ -58065,12 +58202,6 @@
       "listedAt": "2026-10-19",
       "prices": [
         {
-          "input": 0.075,
-          "output": 0.3,
-          "vendor": "minimax",
-          "mode": "standard"
-        },
-        {
           "input": 0.15,
           "output": 0.6,
           "vendor": "minimax",
@@ -58108,12 +58239,6 @@
           "input": 0.11249999999999999,
           "output": 0.44999999999999996,
           "vendor": "empiriolabs",
-          "mode": "standard"
-        },
-        {
-          "input": 0.075,
-          "output": 0.3,
-          "vendor": "minimax",
           "mode": "standard"
         },
         {
@@ -63086,8 +63211,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.07,
-          "output": 0.19999999999999998,
+          "input": 0.049999999999999996,
+          "output": 0.16,
           "vendor": "nvidia",
           "mode": "standard"
         }
@@ -63120,7 +63245,7 @@
       "prices": [
         {
           "input": 0.15,
-          "output": 0.44999999999999996,
+          "output": 0.47,
           "vendor": "nvidia",
           "mode": "standard"
         },
@@ -63907,8 +64032,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.07,
-          "output": 0.19999999999999998,
+          "input": 0.049999999999999996,
+          "output": 0.16,
           "vendor": "nvidia",
           "mode": "standard"
         },
@@ -63930,8 +64055,8 @@
       "listedAt": "2026-08-11",
       "prices": [
         {
-          "input": 0.07,
-          "output": 0.19999999999999998,
+          "input": 0.049999999999999996,
+          "output": 0.16,
           "vendor": "nvidia",
           "mode": "standard"
         },
@@ -65158,6 +65283,21 @@
       "benchmarks": []
     },
     {
+      "id": "openai.gpt-6-cyber",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "bedrock_mantle/openai.gpt-6-cyber",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 22,
+          "output": 110,
+          "vendor": "bedrock_mantle",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "openai.gpt-6-luna",
       "firstSeen": "2026-09-24T11:43:01.736Z",
       "name": "bedrock_mantle/openai.gpt-6-luna",
@@ -65280,6 +65420,36 @@
         {
           "input": 4.4,
           "output": 22,
+          "vendor": "bedrock_mantle",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "openai.gpt-daybreak-blue-6-luna",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "bedrock_mantle/openai.gpt-daybreak-blue-6-luna",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 0.11,
+          "output": 0.55,
+          "vendor": "bedrock_mantle",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "openai.gpt-daybreak-blue-6-sol",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "bedrock_mantle/openai.gpt-daybreak-blue-6-sol",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 2.2,
+          "output": 11,
           "vendor": "bedrock_mantle",
           "mode": "standard"
         }
@@ -66944,22 +67114,6 @@
         {
           "input": 10,
           "output": 10,
-          "vendor": "openai",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
-      "id": "openai/gpt-5-image-mini",
-      "firstSeen": "2026-09-18T11:11:35.916Z",
-      "name": "openrouter/openai/gpt-5-image-mini",
-      "context": 400000,
-      "listedAt": "2025-10-16",
-      "prices": [
-        {
-          "input": 2.5,
-          "output": 2,
           "vendor": "openai",
           "mode": "standard"
         }
@@ -68868,8 +69022,8 @@
       "listedAt": "2026-07-09",
       "prices": [
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -68890,8 +69044,8 @@
       "listedAt": "2026-07-09",
       "prices": [
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -68918,8 +69072,8 @@
           "mode": "standard"
         },
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -70104,8 +70258,8 @@
       "listedAt": "2025-08-05",
       "prices": [
         {
-          "input": 0.049999999999999996,
-          "output": 0.25,
+          "input": 0.03,
+          "output": 0.187,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -70343,8 +70497,8 @@
       "listedAt": "2025-08-05",
       "prices": [
         {
-          "input": 0.075,
-          "output": 0.3,
+          "input": 0.16999999999999998,
+          "output": 0.36,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -71193,10 +71347,10 @@
       "listedAt": "2026-10-28",
       "prices": [
         {
-          "input": 0,
-          "output": 0,
+          "input": 0.07,
+          "output": 0.5,
           "vendor": "particle-ai",
-          "mode": "free"
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -76794,8 +76948,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.32,
-          "output": 3.1999999999999997,
+          "input": 0.25,
+          "output": 2,
           "vendor": "qwen",
           "mode": "standard"
         },
@@ -79282,22 +79436,6 @@
       "benchmarks": []
     },
     {
-      "id": "sao10k/l3.1-euryale-70b",
-      "firstSeen": "2026-09-18T11:11:35.916Z",
-      "name": "openrouter/sao10k/l3.1-euryale-70b",
-      "context": 131072,
-      "listedAt": "2024-08-28",
-      "prices": [
-        {
-          "input": 0.85,
-          "output": 0.85,
-          "vendor": "sao10k",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
       "id": "sao10k/l3.3-70b-euryale-v2.3",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "deepinfra/Sao10K/L3.3-70B-Euryale-v2.3",
@@ -80284,6 +80422,12 @@
         {
           "input": 1,
           "output": 2.7,
+          "vendor": "stepfun",
+          "mode": "standard"
+        },
+        {
+          "input": 1,
+          "output": 2.7,
           "vendor": "opencode_go",
           "mode": "standard"
         },
@@ -80303,12 +80447,6 @@
           "input": 1,
           "output": 2.7,
           "vendor": "gmi",
-          "mode": "standard"
-        },
-        {
-          "input": 1,
-          "output": 2.7,
-          "vendor": "stepfun",
           "mode": "standard"
         }
       ],
@@ -80460,8 +80598,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 2.49998,
-          "output": 12.49997,
+          "input": 5.00003,
+          "output": 25.00001,
           "vendor": "databricks",
           "mode": "standard"
         }
@@ -80490,8 +80628,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 3,
-          "output": 15,
+          "input": 3.7499700000000002,
+          "output": 18.74999,
           "vendor": "databricks",
           "mode": "standard"
         }
@@ -80652,6 +80790,22 @@
           "input": 0.834,
           "output": 2.501,
           "vendor": "together_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "tencent/hy4-flash",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "gmi/tencent/hy4-flash",
+      "context": 1000000,
+      "listedAt": "2026-11-16",
+      "prices": [
+        {
+          "input": 0.07,
+          "output": 0.28099999999999997,
+          "vendor": "gmi",
           "mode": "standard"
         }
       ],
@@ -81306,6 +81460,22 @@
           "output": 0,
           "vendor": "openrouter",
           "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "toolcall:free",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "ScaleDown: Toolcall (free)",
+      "context": 1000000,
+      "listedAt": "2026-12-01",
+      "prices": [
+        {
+          "input": 0,
+          "output": 0,
+          "vendor": "scaledown",
+          "mode": "free"
         }
       ],
       "benchmarks": []
@@ -82483,8 +82653,8 @@
       "context": 1050000,
       "prices": [
         {
-          "input": 3.3000000000000003,
-          "output": 19.8,
+          "input": 3.375,
+          "output": 20.25,
           "vendor": "bedrock_mantle",
           "mode": "standard"
         }
@@ -82513,8 +82683,8 @@
       "context": 922000,
       "prices": [
         {
-          "input": 0.26399999999999996,
-          "output": 1.584,
+          "input": 0.27,
+          "output": 1.6199999999999999,
           "vendor": "bedrock_mantle",
           "mode": "standard"
         }
@@ -82528,8 +82698,8 @@
       "context": 922000,
       "prices": [
         {
-          "input": 2.64,
-          "output": 15.840000000000002,
+          "input": 2.7,
+          "output": 16.2,
           "vendor": "bedrock_mantle",
           "mode": "standard"
         }
@@ -83270,8 +83440,8 @@
       "context": 1050000,
       "prices": [
         {
-          "input": 3.3000000000000003,
-          "output": 19.8,
+          "input": 3.375,
+          "output": 20.25,
           "vendor": "bedrock_mantle",
           "mode": "standard"
         }
@@ -83285,8 +83455,8 @@
       "context": 1050000,
       "prices": [
         {
-          "input": 0.26399999999999996,
-          "output": 1.584,
+          "input": 0.27,
+          "output": 1.6199999999999999,
           "vendor": "bedrock_mantle",
           "mode": "standard"
         }
@@ -83300,8 +83470,8 @@
       "context": 1050000,
       "prices": [
         {
-          "input": 2.64,
-          "output": 15.840000000000002,
+          "input": 2.7,
+          "output": 16.2,
           "vendor": "bedrock_mantle",
           "mode": "standard"
         }
@@ -83630,8 +83800,8 @@
       "context": 922000,
       "prices": [
         {
-          "input": 3.3000000000000003,
-          "output": 19.8,
+          "input": 3.375,
+          "output": 20.25,
           "vendor": "bedrock_converse",
           "mode": "standard"
         }
@@ -83660,8 +83830,8 @@
       "context": 922000,
       "prices": [
         {
-          "input": 0.26399999999999996,
-          "output": 1.584,
+          "input": 0.27,
+          "output": 1.6199999999999999,
           "vendor": "bedrock_converse",
           "mode": "standard"
         }
@@ -83675,8 +83845,8 @@
       "context": 922000,
       "prices": [
         {
-          "input": 2.64,
-          "output": 15.840000000000002,
+          "input": 2.7,
+          "output": 16.2,
           "vendor": "bedrock_converse",
           "mode": "standard"
         }
@@ -84412,6 +84582,21 @@
           "input": 1,
           "output": 3.1999999999999997,
           "vendor": "bedrock",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "us.amazon.ergo-1.0",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "us.amazon.ergo-1.0",
+      "context": 868928,
+      "prices": [
+        {
+          "input": 1.1,
+          "output": 3.3000000000000003,
+          "vendor": "bedrock_converse",
           "mode": "standard"
         }
       ],
@@ -85243,6 +85428,21 @@
       "benchmarks": []
     },
     {
+      "id": "us.openai.gpt-6-cyber",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "us.openai.gpt-6-cyber",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 22,
+          "output": 110,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "us.openai.gpt-6-luna",
       "firstSeen": "2026-09-24T11:43:01.736Z",
       "name": "us.openai.gpt-6-luna",
@@ -85341,6 +85541,36 @@
         {
           "input": 4.4,
           "output": 22,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "us.openai.gpt-daybreak-blue-6-luna",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "us.openai.gpt-daybreak-blue-6-luna",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 0.11,
+          "output": 0.55,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "us.openai.gpt-daybreak-blue-6-sol",
+      "firstSeen": "2026-12-02T02:19:21.599Z",
+      "name": "us.openai.gpt-daybreak-blue-6-sol",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 2.2,
+          "output": 11,
           "vendor": "bedrock_converse",
           "mode": "standard"
         }
@@ -86833,7 +87063,7 @@
       "prices": [
         {
           "input": 0.09999999999999999,
-          "output": 0.39999999999999997,
+          "output": 0.3,
           "vendor": "mistral",
           "mode": "standard"
         }
@@ -86848,7 +87078,7 @@
       "prices": [
         {
           "input": 0.09999999999999999,
-          "output": 0.39999999999999997,
+          "output": 0.3,
           "vendor": "mistral",
           "mode": "standard"
         }
@@ -89068,6 +89298,12 @@
           "output": 3.1999999999999997,
           "vendor": "together_ai",
           "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "mistral",
+          "mode": "standard"
         }
       ],
       "benchmarks": [],
@@ -89204,7 +89440,7 @@
         },
         {
           "input": 0.007,
-          "output": 6.8,
+          "output": 5.800000000000001,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -89358,7 +89594,7 @@
         },
         {
           "input": 0.007,
-          "output": 6.8,
+          "output": 5.800000000000001,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -89512,7 +89748,7 @@
         },
         {
           "input": 0.007,
-          "output": 6.8,
+          "output": 5.800000000000001,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -89837,8 +90073,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.0356,
-          "output": 0.08149999999999999,
+          "input": 0.15,
+          "output": 0.5,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -90003,8 +90239,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.0356,
-          "output": 0.08149999999999999,
+          "input": 0.15,
+          "output": 0.5,
           "vendor": "z-ai",
           "mode": "standard"
         },

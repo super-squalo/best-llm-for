@@ -3,7 +3,7 @@
   "kind": "independent",
   "source": "https://github.com/vectara/hallucination-leaderboard",
   "note": "Measured by Vectara, not self-reported. Lower hallucination rate is better.",
-  "capturedAt": "2026-11-30",
+  "capturedAt": "2026-12-02",
   "benchmarks": [
     "Hallucination-Rate",
     "Factual-Consistency"
@@ -523,6 +523,15 @@
       }
     },
     {
+      "model": "mistralai/mistral-small-2603",
+      "measuredBy": "Vectara",
+      "source": "https://github.com/vectara/hallucination-leaderboard",
+      "scores": {
+        "Hallucination-Rate": 9.5,
+        "Factual-Consistency": 90.5
+      }
+    },
+    {
       "model": "nvidia/Nemotron-3-Nano-30B-A3B",
       "measuredBy": "Vectara",
       "source": "https://github.com/vectara/hallucination-leaderboard",
@@ -569,6 +578,15 @@
     },
     {
       "model": "anthropic/claude-opus-5-5",
+      "measuredBy": "Vectara",
+      "source": "https://github.com/vectara/hallucination-leaderboard",
+      "scores": {
+        "Hallucination-Rate": 9.9,
+        "Factual-Consistency": 90.1
+      }
+    },
+    {
+      "model": "qwen/qwen3.6-27b",
       "measuredBy": "Vectara",
       "source": "https://github.com/vectara/hallucination-leaderboard",
       "scores": {
@@ -862,6 +880,15 @@
       "scores": {
         "Hallucination-Rate": 12.9,
         "Factual-Consistency": 87.1
+      }
+    },
+    {
+      "model": "qwen/qwen3.8-flash",
+      "measuredBy": "Vectara",
+      "source": "https://github.com/vectara/hallucination-leaderboard",
+      "scores": {
+        "Hallucination-Rate": 13.3,
+        "Factual-Consistency": 86.7
       }
     },
     {
