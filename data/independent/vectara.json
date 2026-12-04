@@ -3,7 +3,7 @@
   "kind": "independent",
   "source": "https://github.com/vectara/hallucination-leaderboard",
   "note": "Measured by Vectara, not self-reported. Lower hallucination rate is better.",
-  "capturedAt": "2026-12-03",
+  "capturedAt": "2026-12-04",
   "benchmarks": [
     "Hallucination-Rate",
     "Factual-Consistency"
