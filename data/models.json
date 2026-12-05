@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-04T14:46:42.995Z",
+  "generatedAt": "2026-12-05T15:34:22.117Z",
   "sources": [
     {
       "name": "OpenRouter",
       "url": "https://openrouter.ai/api/v1/models",
       "ok": true,
-      "records": 470
+      "records": 472
     },
     {
       "name": "LiteLLM",
       "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
       "ok": true,
-      "records": 5017
+      "records": 5018
     },
     {
       "name": "arena.ai coding leaderboard",
@@ -22,17 +22,9 @@
     }
   ],
   "newModels": [
-    "deepseek/deepseek-v4.1-flash-1017",
-    "eu/grok-4-1-fast-non-reasoning",
-    "eu/grok-4-1-fast-reasoning",
-    "minimax-m4",
-    "minimax/minimax-m3.1-flash",
-    "qwen/qwen3.8-27b-instant",
-    "qwen4-35b-a3b",
-    "us/grok-4-1-fast-non-reasoning",
-    "us/grok-4-1-fast-reasoning",
-    "z-ai/glm-5.3-flash-instant",
-    "z-ai/glm-5.3-instant"
+    "claude-mythos-5.1",
+    "claude-mythos-5.2",
+    "tinsel-alpha"
   ],
   "models": [
     {
@@ -708,7 +700,7 @@
       "listedAt": "2026-09-14",
       "prices": [
         {
-          "input": 0.2245,
+          "input": 0.1307,
           "output": 4.4,
           "vendor": "~deepseek",
           "mode": "standard"
@@ -856,7 +848,7 @@
           "mode": "standard"
         },
         {
-          "input": 0.045599999999999995,
+          "input": 0.0458,
           "output": 0.27,
           "vendor": "~deepseek",
           "mode": "standard"
@@ -6757,8 +6749,8 @@
       "listedAt": "2025-12-02",
       "prices": [
         {
-          "input": 0.3,
-          "output": 2.5,
+          "input": 0.33,
+          "output": 2.75,
           "vendor": "amazon",
           "mode": "standard"
         }
@@ -6929,22 +6921,6 @@
           "input": 0.02,
           "output": 0,
           "vendor": "vercel_ai_gateway",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
-      "id": "anthracite-org/magnum-v4-72b",
-      "firstSeen": "2026-09-18T11:11:35.916Z",
-      "name": "openrouter/anthracite-org/magnum-v4-72b",
-      "context": 32768,
-      "listedAt": "2024-10-22",
-      "prices": [
-        {
-          "input": 2.5,
-          "output": 5,
-          "vendor": "anthracite-org",
           "mode": "standard"
         }
       ],
@@ -16198,7 +16174,8 @@
           "mode": "standard"
         }
       ],
-      "benchmarks": []
+      "benchmarks": [],
+      "listedAt": "2026-10-29"
     },
     {
       "id": "claude-mythos-5-1",
@@ -16219,7 +16196,8 @@
           "mode": "standard"
         }
       ],
-      "benchmarks": []
+      "benchmarks": [],
+      "listedAt": "2026-10-29"
     },
     {
       "id": "claude-mythos-5-2",
@@ -16246,7 +16224,8 @@
           "mode": "standard"
         }
       ],
-      "benchmarks": []
+      "benchmarks": [],
+      "listedAt": "2026-11-09"
     },
     {
       "id": "claude-mythos-5-2-fast",
@@ -16273,6 +16252,38 @@
           "input": 8,
           "output": 40,
           "vendor": "vertex_ai-anthropic_models",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "claude-mythos-5.1",
+      "firstSeen": "2026-12-05T15:34:22.117Z",
+      "name": "Anthropic: Claude Mythos 5.1",
+      "context": 1000000,
+      "listedAt": "2026-10-29",
+      "prices": [
+        {
+          "input": 10,
+          "output": 50,
+          "vendor": "anthropic",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "claude-mythos-5.2",
+      "firstSeen": "2026-12-05T15:34:22.117Z",
+      "name": "Anthropic: Claude Mythos 5.2",
+      "context": 1000000,
+      "listedAt": "2026-11-09",
+      "prices": [
+        {
+          "input": 8,
+          "output": 40,
+          "vendor": "anthropic",
           "mode": "standard"
         }
       ],
@@ -22526,7 +22537,7 @@
       "listedAt": "2026-09-14",
       "prices": [
         {
-          "input": 0.2245,
+          "input": 0.1307,
           "output": 4.4,
           "vendor": "~deepseek",
           "mode": "standard"
@@ -22841,8 +22852,8 @@
       "context": 163840,
       "prices": [
         {
-          "input": 0.25899999999999995,
-          "output": 0.7999999999999999,
+          "input": 0.28,
+          "output": 0.42,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -22999,8 +23010,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.25899999999999995,
-          "output": 0.7999999999999999,
+          "input": 0.28,
+          "output": 0.42,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -23640,7 +23651,7 @@
           "mode": "standard"
         },
         {
-          "input": 0.045599999999999995,
+          "input": 0.0458,
           "output": 0.27,
           "vendor": "~deepseek",
           "mode": "standard"
@@ -23831,7 +23842,7 @@
           "mode": "standard"
         },
         {
-          "input": 0.045599999999999995,
+          "input": 0.0458,
           "output": 0.27,
           "vendor": "~deepseek",
           "mode": "standard"
@@ -23890,7 +23901,7 @@
       "context": 1310720,
       "prices": [
         {
-          "input": 0.045599999999999995,
+          "input": 0.0458,
           "output": 0.27,
           "vendor": "~deepseek",
           "mode": "standard"
@@ -24003,8 +24014,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.84852,
-          "output": 1.5217,
+          "input": 0.8899999999999999,
+          "output": 1.5069,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24104,7 +24115,7 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.2245,
+          "input": 0.1307,
           "output": 4.4,
           "vendor": "deepseek",
           "mode": "standard"
@@ -24198,7 +24209,7 @@
           "mode": "standard"
         },
         {
-          "input": 0.2245,
+          "input": 0.1307,
           "output": 4.4,
           "vendor": "deepseek",
           "mode": "standard"
@@ -24307,8 +24318,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.84852,
-          "output": 1.5217,
+          "input": 0.8899999999999999,
+          "output": 1.5069,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24456,8 +24467,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.84852,
-          "output": 1.5217,
+          "input": 0.8899999999999999,
+          "output": 1.5069,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -25833,7 +25844,7 @@
           "mode": "standard"
         },
         {
-          "input": 0.2245,
+          "input": 0.1307,
           "output": 4.4,
           "vendor": "deepseek",
           "mode": "standard"
@@ -35365,6 +35376,12 @@
           "output": 12,
           "vendor": "gemini",
           "mode": "standard"
+        },
+        {
+          "input": 2,
+          "output": 12,
+          "vendor": "vertex_ai",
+          "mode": "standard"
         }
       ],
       "benchmarks": [],
@@ -36784,8 +36801,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.09,
-          "output": 0.3,
+          "input": 0.0675,
+          "output": 0.22499999999999998,
           "vendor": "google",
           "mode": "standard"
         },
@@ -41901,8 +41918,8 @@
       "listedAt": "2026-04-03",
       "prices": [
         {
-          "input": 0.09,
-          "output": 0.3,
+          "input": 0.0675,
+          "output": 0.22499999999999998,
           "vendor": "google",
           "mode": "standard"
         },
@@ -46054,7 +46071,8 @@
           "mode": "standard"
         }
       ],
-      "benchmarks": []
+      "benchmarks": [],
+      "listedAt": "2026-10-29"
     },
     {
       "id": "gpt-5.6-luna",
@@ -47875,8 +47893,8 @@
       "context": 131072,
       "prices": [
         {
-          "input": 0.03,
-          "output": 0.187,
+          "input": 0.09,
+          "output": 0.36,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -48625,8 +48643,20 @@
       "context": 2000000,
       "prices": [
         {
+          "input": 0.22,
+          "output": 0.55,
+          "vendor": "azure_ai",
+          "mode": "standard"
+        },
+        {
           "input": 0.19999999999999998,
           "output": 0.5,
+          "vendor": "azure_ai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.22,
+          "output": 0.55,
           "vendor": "azure_ai",
           "mode": "standard"
         },
@@ -48634,18 +48664,6 @@
           "input": 0.19999999999999998,
           "output": 0.5,
           "vendor": "vertex_ai",
-          "mode": "standard"
-        },
-        {
-          "input": 0.22,
-          "output": 0.55,
-          "vendor": "azure_ai",
-          "mode": "standard"
-        },
-        {
-          "input": 0.22,
-          "output": 0.55,
-          "vendor": "azure_ai",
           "mode": "standard"
         }
       ],
@@ -48673,8 +48691,20 @@
       "context": 2000000,
       "prices": [
         {
+          "input": 0.22,
+          "output": 0.55,
+          "vendor": "azure_ai",
+          "mode": "standard"
+        },
+        {
           "input": 0.19999999999999998,
           "output": 0.5,
+          "vendor": "azure_ai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.22,
+          "output": 0.55,
           "vendor": "azure_ai",
           "mode": "standard"
         },
@@ -48682,18 +48712,6 @@
           "input": 0.19999999999999998,
           "output": 0.5,
           "vendor": "vertex_ai",
-          "mode": "standard"
-        },
-        {
-          "input": 0.22,
-          "output": 0.55,
-          "vendor": "azure_ai",
-          "mode": "standard"
-        },
-        {
-          "input": 0.22,
-          "output": 0.55,
-          "vendor": "azure_ai",
           "mode": "standard"
         }
       ],
@@ -48735,8 +48753,20 @@
       "context": 2000000,
       "prices": [
         {
+          "input": 0.22,
+          "output": 0.55,
+          "vendor": "azure_ai",
+          "mode": "standard"
+        },
+        {
           "input": 0.19999999999999998,
           "output": 0.5,
+          "vendor": "azure_ai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.22,
+          "output": 0.55,
           "vendor": "azure_ai",
           "mode": "standard"
         },
@@ -48744,18 +48774,6 @@
           "input": 0.19999999999999998,
           "output": 0.5,
           "vendor": "vertex_ai",
-          "mode": "standard"
-        },
-        {
-          "input": 0.22,
-          "output": 0.55,
-          "vendor": "azure_ai",
-          "mode": "standard"
-        },
-        {
-          "input": 0.22,
-          "output": 0.55,
-          "vendor": "azure_ai",
           "mode": "standard"
         }
       ],
@@ -50294,6 +50312,12 @@
       "context": 1048576,
       "listedAt": "2026-11-04",
       "prices": [
+        {
+          "input": 0.834,
+          "output": 2.501,
+          "vendor": "tencent",
+          "mode": "standard"
+        },
         {
           "input": 0.417,
           "output": 1.2505,
@@ -52450,8 +52474,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.65,
-          "output": 3.41,
+          "input": 0.95,
+          "output": 4,
           "vendor": "moonshotai",
           "mode": "standard"
         },
@@ -52723,7 +52747,7 @@
       "prices": [
         {
           "input": 0.192,
-          "output": 16,
+          "output": 15.9,
           "vendor": "moonshotai",
           "mode": "standard"
         },
@@ -52830,7 +52854,7 @@
       "prices": [
         {
           "input": 0.192,
-          "output": 16,
+          "output": 15.9,
           "vendor": "moonshotai",
           "mode": "standard"
         },
@@ -54576,22 +54600,6 @@
       "benchmarks": []
     },
     {
-      "id": "magnum-v4-72b",
-      "firstSeen": "2026-08-28T21:24:06.288Z",
-      "name": "Magnum v4 72B",
-      "context": 32768,
-      "prices": [
-        {
-          "input": 2.5,
-          "output": 5,
-          "vendor": "anthracite-org",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": [],
-      "listedAt": "2024-10-22"
-    },
-    {
       "id": "mai-code-1.1-flash",
       "firstSeen": "2026-10-17T10:40:39.009Z",
       "name": "github_copilot/mai-code-1.1-flash",
@@ -54713,22 +54721,6 @@
         }
       ],
       "benchmarks": []
-    },
-    {
-      "id": "mancer/weaver",
-      "firstSeen": "2026-08-28T21:24:06.288Z",
-      "name": "openrouter/mancer/weaver",
-      "context": 8000,
-      "prices": [
-        {
-          "input": 0.3,
-          "output": 0.5,
-          "vendor": "mancer",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": [],
-      "listedAt": "2023-08-02"
     },
     {
       "id": "mantle/anthropic.claude-fable-5",
@@ -58356,6 +58348,12 @@
       "listedAt": "2026-10-19",
       "prices": [
         {
+          "input": 0.075,
+          "output": 0.3,
+          "vendor": "minimax",
+          "mode": "standard"
+        },
+        {
           "input": 0.15,
           "output": 0.6,
           "vendor": "minimax",
@@ -58396,6 +58394,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.075,
+          "output": 0.3,
+          "vendor": "minimax",
+          "mode": "standard"
+        },
+        {
           "input": 0.15,
           "output": 0.6,
           "vendor": "minimax",
@@ -58420,6 +58424,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "lyceum",
+          "mode": "standard"
+        },
+        {
           "input": 0.19999999999999998,
           "output": 0.78,
           "vendor": "inferenceapis",
@@ -58441,12 +58451,6 @@
           "input": 0.11249999999999999,
           "output": 0.44999999999999996,
           "vendor": "gmi",
-          "mode": "standard"
-        },
-        {
-          "input": 0.3,
-          "output": 1.2,
-          "vendor": "lyceum",
           "mode": "standard"
         }
       ],
@@ -62348,7 +62352,7 @@
       "prices": [
         {
           "input": 0.192,
-          "output": 16,
+          "output": 15.9,
           "vendor": "moonshotai",
           "mode": "standard"
         },
@@ -63212,8 +63216,8 @@
       "context": 8192,
       "prices": [
         {
-          "input": 0.3,
-          "output": 0.5,
+          "input": 0.08,
+          "output": 0.11,
           "vendor": "gryphe",
           "mode": "standard"
         }
@@ -63696,8 +63700,8 @@
       "context": 1000000,
       "prices": [
         {
-          "input": 0.3,
-          "output": 2.5,
+          "input": 0.33,
+          "output": 2.75,
           "vendor": "amazon",
           "mode": "standard"
         }
@@ -70576,8 +70580,8 @@
       "listedAt": "2025-08-05",
       "prices": [
         {
-          "input": 0.03,
-          "output": 0.187,
+          "input": 0.09,
+          "output": 0.36,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -70741,8 +70745,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.075,
-          "output": 0.3,
+          "input": 0.16999999999999998,
+          "output": 0.36,
           "vendor": "groq",
           "mode": "standard"
         },
@@ -70851,8 +70855,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.075,
-          "output": 0.3,
+          "input": 0.16999999999999998,
+          "output": 0.36,
           "vendor": "groq",
           "mode": "standard"
         },
@@ -70908,8 +70912,8 @@
       "context": 131072,
       "prices": [
         {
-          "input": 0.075,
-          "output": 0.3,
+          "input": 0.16999999999999998,
+          "output": 0.36,
           "vendor": "groq",
           "mode": "standard"
         }
@@ -77361,8 +77365,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.12,
-          "output": 0.8999999999999999,
+          "input": 0.102,
+          "output": 0.765,
           "vendor": "qwen",
           "mode": "standard"
         },
@@ -78417,22 +78421,6 @@
         }
       ],
       "benchmarks": []
-    },
-    {
-      "id": "remm-slerp-l2-13b",
-      "firstSeen": "2026-08-28T21:24:06.288Z",
-      "name": "ReMM SLERP 13B",
-      "context": 6144,
-      "prices": [
-        {
-          "input": 0.3,
-          "output": 0.5,
-          "vendor": "undi95",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": [],
-      "listedAt": "2023-07-22"
     },
     {
       "id": "rerank-1",
@@ -81722,6 +81710,22 @@
       "benchmarks": []
     },
     {
+      "id": "tinsel-alpha",
+      "firstSeen": "2026-12-05T15:34:22.117Z",
+      "name": "Tinsel Alpha",
+      "context": 1048576,
+      "listedAt": "2026-12-04",
+      "prices": [
+        {
+          "input": 0,
+          "output": 0,
+          "vendor": "stealth",
+          "mode": "free"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "together-ai-21.1b-41b",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "together-ai-21.1b-41b",
@@ -82009,22 +82013,6 @@
         }
       ],
       "benchmarks": []
-    },
-    {
-      "id": "undi95/remm-slerp-l2-13b",
-      "firstSeen": "2026-08-28T21:24:06.288Z",
-      "name": "openrouter/undi95/remm-slerp-l2-13b",
-      "context": 6144,
-      "prices": [
-        {
-          "input": 0.3,
-          "output": 0.5,
-          "vendor": "undi95",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": [],
-      "listedAt": "2023-07-22"
     },
     {
       "id": "unslopnemo-12b",
@@ -87843,22 +87831,6 @@
         }
       ],
       "benchmarks": []
-    },
-    {
-      "id": "weaver",
-      "firstSeen": "2026-08-28T21:24:06.288Z",
-      "name": "Mancer: Weaver (alpha)",
-      "context": 8000,
-      "prices": [
-        {
-          "input": 0.3,
-          "output": 0.5,
-          "vendor": "mancer",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": [],
-      "listedAt": "2023-08-02"
     },
     {
       "id": "whereisai/uae-large-v1",
