@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T15:34:22.117Z",
+  "generatedAt": "2026-12-06T15:37:16.439Z",
   "sources": [
     {
       "name": "OpenRouter",
       "url": "https://openrouter.ai/api/v1/models",
       "ok": true,
-      "records": 472
+      "records": 464
     },
     {
       "name": "LiteLLM",
@@ -21,11 +21,7 @@
       "error": "HTTP 401"
     }
   ],
-  "newModels": [
-    "claude-mythos-5.1",
-    "claude-mythos-5.2",
-    "tinsel-alpha"
-  ],
+  "newModels": [],
   "models": [
     {
       "id": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
@@ -22317,8 +22313,8 @@
       "context": 163840,
       "prices": [
         {
-          "input": 0.2574,
-          "output": 1.0287,
+          "input": 0.32,
+          "output": 0.8899999999999999,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -23281,8 +23277,8 @@
       "context": 1310720,
       "prices": [
         {
-          "input": 0.0458,
-          "output": 0.27,
+          "input": 0.06,
+          "output": 0.18,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -23416,8 +23412,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.0458,
-          "output": 0.27,
+          "input": 0.06,
+          "output": 0.18,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -25004,8 +25000,8 @@
       "context": 65536,
       "prices": [
         {
-          "input": 0.2574,
-          "output": 1.0287,
+          "input": 0.32,
+          "output": 0.8899999999999999,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -25466,8 +25462,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.0458,
-          "output": 0.27,
+          "input": 0.06,
+          "output": 0.18,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -25602,8 +25598,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.0458,
-          "output": 0.27,
+          "input": 0.06,
+          "output": 0.18,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -26124,22 +26120,6 @@
           }
         }
       ]
-    },
-    {
-      "id": "devstral-2512",
-      "firstSeen": "2026-08-28T21:24:06.288Z",
-      "name": "Mistral: Devstral 2 2512",
-      "context": 262144,
-      "prices": [
-        {
-          "input": 0.39999999999999997,
-          "output": 2,
-          "vendor": "mistralai",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": [],
-      "listedAt": "2025-12-09"
     },
     {
       "id": "devstral-latest",
@@ -42260,22 +42240,6 @@
       "benchmarks": []
     },
     {
-      "id": "gpt-3.5-turbo-0613",
-      "firstSeen": "2026-08-28T21:24:06.288Z",
-      "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-      "context": 4095,
-      "prices": [
-        {
-          "input": 1,
-          "output": 2,
-          "vendor": "openai",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": [],
-      "listedAt": "2024-01-25"
-    },
-    {
       "id": "gpt-3.5-turbo-1106",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "gpt-3.5-turbo-1106",
@@ -47988,8 +47952,8 @@
       "context": 131072,
       "prices": [
         {
-          "input": 0.16999999999999998,
-          "output": 0.36,
+          "input": 0.03,
+          "output": 0.13,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -53035,7 +52999,7 @@
       "prices": [
         {
           "input": 0.253,
-          "output": 8.8,
+          "output": 8.1,
           "vendor": "moonshotai",
           "mode": "standard"
         },
@@ -59535,9 +59499,33 @@
       "context": 128000,
       "prices": [
         {
+          "input": 8,
+          "output": 24,
+          "vendor": "azure",
+          "mode": "standard"
+        },
+        {
           "input": 2,
           "output": 6,
-          "vendor": "mistralai",
+          "vendor": "azure_ai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.7,
+          "output": 2.0999999999999996,
+          "vendor": "mistral",
+          "mode": "standard"
+        },
+        {
+          "input": 2,
+          "output": 6,
+          "vendor": "vercel_ai_gateway",
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 10,
+          "vendor": "watsonx",
           "mode": "standard"
         }
       ],
@@ -59558,22 +59546,6 @@
         }
       ],
       "benchmarks": []
-    },
-    {
-      "id": "mistral-large-2407",
-      "firstSeen": "2026-08-28T21:24:06.288Z",
-      "name": "Mistral Large 2407",
-      "context": 131072,
-      "prices": [
-        {
-          "input": 2,
-          "output": 6,
-          "vendor": "mistralai",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": [],
-      "listedAt": "2024-11-19"
     },
     {
       "id": "mistral-large-2411",
@@ -60076,22 +60048,6 @@
         }
       ],
       "benchmarks": []
-    },
-    {
-      "id": "mistral-saba",
-      "firstSeen": "2026-08-28T21:24:06.288Z",
-      "name": "Mistral: Saba",
-      "context": 32768,
-      "prices": [
-        {
-          "input": 0.19999999999999998,
-          "output": 0.6,
-          "vendor": "mistralai",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": [],
-      "listedAt": "2025-02-17"
     },
     {
       "id": "mistral-small",
@@ -60880,22 +60836,6 @@
       "benchmarks": []
     },
     {
-      "id": "mistralai/devstral-2512",
-      "firstSeen": "2026-08-28T21:24:06.288Z",
-      "name": "openrouter/mistralai/devstral-2512",
-      "context": 262144,
-      "prices": [
-        {
-          "input": 0.39999999999999997,
-          "output": 2,
-          "vendor": "mistralai",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": [],
-      "listedAt": "2025-12-09"
-    },
-    {
       "id": "mistralai/ministral-14b-2512",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "openrouter/mistralai/ministral-14b-2512",
@@ -61088,22 +61028,6 @@
       ],
       "benchmarks": [],
       "listedAt": "2024-02-26"
-    },
-    {
-      "id": "mistralai/mistral-large-2407",
-      "firstSeen": "2026-09-06T10:54:05.600Z",
-      "name": "openrouter/mistralai/mistral-large-2407",
-      "context": 131072,
-      "listedAt": "2024-11-19",
-      "prices": [
-        {
-          "input": 2,
-          "output": 6,
-          "vendor": "mistralai",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
     },
     {
       "id": "mistralai/mistral-large-2512",
@@ -61338,22 +61262,6 @@
       "benchmarks": []
     },
     {
-      "id": "mistralai/mistral-saba",
-      "firstSeen": "2026-09-06T10:54:05.600Z",
-      "name": "openrouter/mistralai/mistral-saba",
-      "context": 32768,
-      "listedAt": "2025-02-17",
-      "prices": [
-        {
-          "input": 0.19999999999999998,
-          "output": 0.6,
-          "vendor": "mistralai",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
       "id": "mistralai/mistral-small-24b-instruct-2501",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "deepinfra/mistralai/Mistral-Small-24B-Instruct-2501",
@@ -61513,12 +61421,6 @@
           "output": 1.2,
           "vendor": "vercel_ai_gateway",
           "mode": "standard"
-        },
-        {
-          "input": 2,
-          "output": 6,
-          "vendor": "mistralai",
-          "mode": "standard"
         }
       ],
       "benchmarks": [],
@@ -61622,9 +61524,9 @@
       "context": 65536,
       "prices": [
         {
-          "input": 2,
-          "output": 6,
-          "vendor": "mistralai",
+          "input": 1.2,
+          "output": 1.2,
+          "vendor": "vercel_ai_gateway",
           "mode": "standard"
         }
       ],
@@ -65907,22 +65809,6 @@
       ],
       "benchmarks": [],
       "listedAt": "2023-05-28"
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-0613",
-      "firstSeen": "2026-09-18T11:11:35.916Z",
-      "name": "openrouter/openai/gpt-3.5-turbo-0613",
-      "context": 4095,
-      "listedAt": "2024-01-25",
-      "prices": [
-        {
-          "input": 1,
-          "output": 2,
-          "vendor": "openai",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
     },
     {
       "id": "openai/gpt-3.5-turbo-16k",
@@ -70819,8 +70705,8 @@
       "listedAt": "2025-08-05",
       "prices": [
         {
-          "input": 0.16999999999999998,
-          "output": 0.36,
+          "input": 0.03,
+          "output": 0.13,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -77365,8 +77251,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.102,
-          "output": 0.765,
+          "input": 0.12,
+          "output": 0.8999999999999999,
           "vendor": "qwen",
           "mode": "standard"
         },
