@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-06T15:37:16.439Z",
+  "generatedAt": "2026-12-08T18:17:46.314Z",
   "sources": [
     {
       "name": "OpenRouter",
       "url": "https://openrouter.ai/api/v1/models",
       "ok": true,
-      "records": 464
+      "records": 476
     },
     {
       "name": "LiteLLM",
       "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
       "ok": true,
-      "records": 5018
+      "records": 5020
     },
     {
       "name": "arena.ai coding leaderboard",
@@ -21,7 +21,24 @@
       "error": "HTTP 401"
     }
   ],
-  "newModels": [],
+  "newModels": [
+    "ergo-1.0:tee",
+    "ernie-5.5-flash-preview",
+    "gemini-3.1-flash-lite-image:batch",
+    "gemini-nano-banana-2.1:batch",
+    "gemini-nano-banana-3",
+    "gemma-4-26b-a4b-it:tee",
+    "gemma-4-31b-it:tee",
+    "glm-5.1:tee",
+    "inkling-2-mini:tee",
+    "ling-3.2-flash",
+    "muse-ember-1.1:free",
+    "qwen3.5-27b:tee",
+    "qwen3.6-27b:tee",
+    "qwen3.8-27b:tee",
+    "qwen4-35b-a3b:tee",
+    "system.ai.amazon-ergo-1-0"
+  ],
   "models": [
     {
       "id": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
@@ -696,7 +713,7 @@
       "listedAt": "2026-09-14",
       "prices": [
         {
-          "input": 0.1307,
+          "input": 0.1259,
           "output": 4.4,
           "vendor": "~deepseek",
           "mode": "standard"
@@ -1061,8 +1078,8 @@
       "listedAt": "2026-08-27",
       "prices": [
         {
-          "input": 0.0356,
-          "output": 0.08149999999999999,
+          "input": 0.0399,
+          "output": 0.0784,
           "vendor": "~z-ai",
           "mode": "standard"
         }
@@ -6848,12 +6865,6 @@
       "context": 1000000,
       "listedAt": "2025-10-31",
       "prices": [
-        {
-          "input": 2.5,
-          "output": 12.5,
-          "vendor": "amazon",
-          "mode": "standard"
-        },
         {
           "input": 2.5,
           "output": 12.5,
@@ -22533,7 +22544,7 @@
       "listedAt": "2026-09-14",
       "prices": [
         {
-          "input": 0.1307,
+          "input": 0.1259,
           "output": 4.4,
           "vendor": "~deepseek",
           "mode": "standard"
@@ -23277,8 +23288,8 @@
       "context": 1310720,
       "prices": [
         {
-          "input": 0.06,
-          "output": 0.18,
+          "input": 0.0458,
+          "output": 0.27,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -23412,8 +23423,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.06,
-          "output": 0.18,
+          "input": 0.0458,
+          "output": 0.27,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24010,8 +24021,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.8899999999999999,
-          "output": 1.5069,
+          "input": 0.73698,
+          "output": 1.5087000000000002,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24111,7 +24122,7 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.1307,
+          "input": 0.1259,
           "output": 4.4,
           "vendor": "deepseek",
           "mode": "standard"
@@ -24205,7 +24216,7 @@
           "mode": "standard"
         },
         {
-          "input": 0.1307,
+          "input": 0.1259,
           "output": 4.4,
           "vendor": "deepseek",
           "mode": "standard"
@@ -24314,8 +24325,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.8899999999999999,
-          "output": 1.5069,
+          "input": 0.73698,
+          "output": 1.5087000000000002,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24463,8 +24474,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.8899999999999999,
-          "output": 1.5069,
+          "input": 0.73698,
+          "output": 1.5087000000000002,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24625,7 +24636,7 @@
       "listedAt": "2026-09-10",
       "prices": [
         {
-          "input": 0.0503,
+          "input": 0.049999999999999996,
           "output": 0.48,
           "vendor": "deepseek",
           "mode": "standard"
@@ -25462,8 +25473,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.06,
-          "output": 0.18,
+          "input": 0.0458,
+          "output": 0.27,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -25598,8 +25609,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.06,
-          "output": 0.18,
+          "input": 0.0458,
+          "output": 0.27,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -25840,7 +25851,7 @@
           "mode": "standard"
         },
         {
-          "input": 0.1307,
+          "input": 0.1259,
           "output": 4.4,
           "vendor": "deepseek",
           "mode": "standard"
@@ -25984,7 +25995,7 @@
           "mode": "standard"
         },
         {
-          "input": 0.0503,
+          "input": 0.049999999999999996,
           "output": 0.48,
           "vendor": "deepseek",
           "mode": "standard"
@@ -26761,6 +26772,22 @@
       "benchmarks": []
     },
     {
+      "id": "ergo-1.0:tee",
+      "firstSeen": "2026-12-08T18:17:46.314Z",
+      "name": "Amazon Ergo (TEE)",
+      "context": 1048576,
+      "listedAt": "2026-12-01",
+      "prices": [
+        {
+          "input": 0.765,
+          "output": 2.3850000000000002,
+          "vendor": "amazon",
+          "mode": "other"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "ernie-4.5-vl-424b-a47b",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "Baidu: ERNIE 4.5 VL 424B A47B ",
@@ -26792,6 +26819,22 @@
       "benchmarks": []
     },
     {
+      "id": "ernie-5.5-flash-preview",
+      "firstSeen": "2026-12-08T18:17:46.314Z",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview",
+      "context": 1024000,
+      "listedAt": "2026-11-10",
+      "prices": [
+        {
+          "input": 0.28,
+          "output": 1.13,
+          "vendor": "baidu",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "ernie-5.5-flash-preview:free",
       "firstSeen": "2026-11-11T14:18:10.055Z",
       "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
@@ -26799,10 +26842,10 @@
       "listedAt": "2026-11-10",
       "prices": [
         {
-          "input": 0,
-          "output": 0,
+          "input": 0.28,
+          "output": 1.13,
           "vendor": "baidu",
-          "mode": "free"
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -34814,6 +34857,22 @@
       "listedAt": "2026-06-30"
     },
     {
+      "id": "gemini-3.1-flash-lite-image:batch",
+      "firstSeen": "2026-12-08T18:17:46.314Z",
+      "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)",
+      "context": 65536,
+      "listedAt": "2026-06-30",
+      "prices": [
+        {
+          "input": 0.125,
+          "output": 0.75,
+          "vendor": "google",
+          "mode": "batch"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "gemini-3.1-flash-lite-preview",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "Google: Gemini 3.1 Flash Lite Preview",
@@ -36432,6 +36491,44 @@
       "benchmarks": []
     },
     {
+      "id": "gemini-nano-banana-2.1:batch",
+      "firstSeen": "2026-12-08T18:17:46.314Z",
+      "name": "Google: Nano Banana 2.1 (batch)",
+      "context": 65536,
+      "listedAt": "2026-10-06",
+      "prices": [
+        {
+          "input": 0.75,
+          "output": 3.75,
+          "vendor": "google",
+          "mode": "batch"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "gemini-nano-banana-3",
+      "firstSeen": "2026-12-08T18:17:46.314Z",
+      "name": "Google: Nano Banana 3",
+      "context": 131072,
+      "listedAt": "2026-12-08",
+      "prices": [
+        {
+          "input": 1.5,
+          "output": 7.5,
+          "vendor": "google",
+          "mode": "standard"
+        },
+        {
+          "input": 1.5,
+          "output": 7.5,
+          "vendor": "gemini",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "gemini-neon-latest",
       "firstSeen": "2026-12-02T02:19:21.599Z",
       "name": "Google: Gemini Neon Latest",
@@ -36685,7 +36782,7 @@
       "prices": [
         {
           "input": 0.08,
-          "output": 0.44999999999999996,
+          "output": 0.16,
           "vendor": "google",
           "mode": "standard"
         },
@@ -36706,8 +36803,8 @@
       "context": 131072,
       "prices": [
         {
-          "input": 0.049999999999999996,
-          "output": 0.09999999999999999,
+          "input": 0.04,
+          "output": 0.049999999999999996,
           "vendor": "google",
           "mode": "standard"
         }
@@ -36781,8 +36878,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.0675,
-          "output": 0.22499999999999998,
+          "input": 0.09,
+          "output": 0.27,
           "vendor": "google",
           "mode": "standard"
         },
@@ -36823,6 +36920,22 @@
       ],
       "benchmarks": [],
       "listedAt": "2026-04-03"
+    },
+    {
+      "id": "gemma-4-26b-a4b-it:tee",
+      "firstSeen": "2026-12-08T18:17:46.314Z",
+      "name": "Google: Gemma 4 26B A4B  (TEE)",
+      "context": 262144,
+      "listedAt": "2026-04-03",
+      "prices": [
+        {
+          "input": 0.0433,
+          "output": 0.159,
+          "vendor": "google",
+          "mode": "other"
+        }
+      ],
+      "benchmarks": []
     },
     {
       "id": "gemma-4-31b",
@@ -37024,6 +37137,22 @@
       ],
       "benchmarks": [],
       "listedAt": "2026-04-02"
+    },
+    {
+      "id": "gemma-4-31b-it:tee",
+      "firstSeen": "2026-12-08T18:17:46.314Z",
+      "name": "Google: Gemma 4 31B (TEE)",
+      "context": 131072,
+      "listedAt": "2026-04-02",
+      "prices": [
+        {
+          "input": 0.096,
+          "output": 0.296,
+          "vendor": "google",
+          "mode": "other"
+        }
+      ],
+      "benchmarks": []
     },
     {
       "id": "gemma-7b-it",
@@ -37674,8 +37803,8 @@
       "context": 204800,
       "prices": [
         {
-          "input": 1.4,
-          "output": 4.4,
+          "input": 0.7644000000000001,
+          "output": 2.4024,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -37731,6 +37860,22 @@
         }
       ],
       "listedAt": "2026-04-07"
+    },
+    {
+      "id": "glm-5.1:tee",
+      "firstSeen": "2026-12-08T18:17:46.314Z",
+      "name": "Z.ai: GLM 5.1 (TEE)",
+      "context": 202752,
+      "listedAt": "2026-04-07",
+      "prices": [
+        {
+          "input": 0.765,
+          "output": 2.475,
+          "vendor": "z-ai",
+          "mode": "other"
+        }
+      ],
+      "benchmarks": []
     },
     {
       "id": "glm-5.2",
@@ -38442,8 +38587,8 @@
       "context": 1310720,
       "prices": [
         {
-          "input": 0.15,
-          "output": 0.5,
+          "input": 0.0399,
+          "output": 0.0784,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -39079,8 +39224,8 @@
       "listedAt": "2026-08-27",
       "prices": [
         {
-          "input": 0.0356,
-          "output": 0.08149999999999999,
+          "input": 0.0399,
+          "output": 0.0784,
           "vendor": "~z-ai",
           "mode": "standard"
         }
@@ -41898,8 +42043,8 @@
       "listedAt": "2026-04-03",
       "prices": [
         {
-          "input": 0.0675,
-          "output": 0.22499999999999998,
+          "input": 0.09,
+          "output": 0.27,
           "vendor": "google",
           "mode": "standard"
         },
@@ -46304,8 +46449,8 @@
       "context": 1050000,
       "prices": [
         {
-          "input": 5,
-          "output": 30,
+          "input": 5.5,
+          "output": 33,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -46325,6 +46470,12 @@
           "input": 4,
           "output": 20,
           "vendor": "github_copilot",
+          "mode": "standard"
+        },
+        {
+          "input": 5,
+          "output": 30,
+          "vendor": "openai",
           "mode": "standard"
         },
         {
@@ -46425,8 +46576,8 @@
           "mode": "standard"
         },
         {
-          "input": 5,
-          "output": 30,
+          "input": 5.5,
+          "output": 33,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -46446,6 +46597,12 @@
           "input": 4,
           "output": 20,
           "vendor": "github_copilot",
+          "mode": "standard"
+        },
+        {
+          "input": 5,
+          "output": 30,
+          "vendor": "openai",
           "mode": "standard"
         },
         {
@@ -50171,8 +50328,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.13199999999999998,
-          "output": 0.5279999999999999,
+          "input": 0.0825,
+          "output": 0.33,
           "vendor": "tencent",
           "mode": "standard"
         },
@@ -50218,8 +50375,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.13199999999999998,
-          "output": 0.5279999999999999,
+          "input": 0.0825,
+          "output": 0.33,
           "vendor": "tencent",
           "mode": "standard"
         },
@@ -51177,6 +51334,22 @@
           "output": 0.24,
           "vendor": "thinkingmachines",
           "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "inkling-2-mini:tee",
+      "firstSeen": "2026-12-08T18:17:46.314Z",
+      "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+      "context": 262144,
+      "listedAt": "2026-11-21",
+      "prices": [
+        {
+          "input": 0.0241,
+          "output": 0.0965,
+          "vendor": "thinkingmachines",
+          "mode": "other"
         }
       ],
       "benchmarks": []
@@ -53481,6 +53654,22 @@
       "benchmarks": []
     },
     {
+      "id": "ling-3.2-flash",
+      "firstSeen": "2026-12-08T18:17:46.314Z",
+      "name": "inclusionAI: Ling 3.2 Flash",
+      "context": 262144,
+      "listedAt": "2026-11-13",
+      "prices": [
+        {
+          "input": 0.3,
+          "output": 0.8999999999999999,
+          "vendor": "inclusionai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "lingsante-3.1-air-vl",
       "firstSeen": "2026-11-26T16:51:18.729Z",
       "name": "inclusionAI: LingSante 3.1 Air VL",
@@ -53488,8 +53677,8 @@
       "listedAt": "2026-11-26",
       "prices": [
         {
-          "input": 0.06,
-          "output": 0.18,
+          "input": 0.12,
+          "output": 0.36,
           "vendor": "inclusionai",
           "mode": "standard"
         }
@@ -57627,8 +57816,8 @@
       "listedAt": "2026-11-23",
       "prices": [
         {
-          "input": 0.25,
-          "output": 0.5,
+          "input": 0.5,
+          "output": 1,
           "vendor": "xiaomi",
           "mode": "standard"
         }
@@ -62757,6 +62946,22 @@
       "benchmarks": []
     },
     {
+      "id": "muse-ember-1.1:free",
+      "firstSeen": "2026-12-08T18:17:46.314Z",
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "context": 1048576,
+      "listedAt": "2026-12-08",
+      "prices": [
+        {
+          "input": 0,
+          "output": 0,
+          "vendor": "meta",
+          "mode": "free"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "muse-glimmer",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "muse-glimmer",
@@ -63234,8 +63439,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.5,
-          "output": 2.1500000000000004,
+          "input": 0.25,
+          "output": 2,
           "vendor": "nvidia",
           "mode": "standard"
         }
@@ -63250,8 +63455,8 @@
       "context": 512288,
       "prices": [
         {
-          "input": 0.5,
-          "output": 2.1500000000000004,
+          "input": 0.25,
+          "output": 2,
           "vendor": "nvidia",
           "mode": "standard"
         },
@@ -63709,12 +63914,6 @@
         {
           "input": 2.5,
           "output": 12.5,
-          "vendor": "amazon",
-          "mode": "standard"
-        },
-        {
-          "input": 2.5,
-          "output": 12.5,
           "vendor": "amazon_nova",
           "mode": "standard"
         }
@@ -64103,8 +64302,8 @@
       "listedAt": "2026-06-04",
       "prices": [
         {
-          "input": 0.5,
-          "output": 2.1500000000000004,
+          "input": 0.25,
+          "output": 2,
           "vendor": "nvidia",
           "mode": "standard"
         },
@@ -69280,8 +69479,8 @@
           "mode": "standard"
         },
         {
-          "input": 5,
-          "output": 30,
+          "input": 5.5,
+          "output": 33,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -69301,6 +69500,12 @@
           "input": 4,
           "output": 20,
           "vendor": "github_copilot",
+          "mode": "standard"
+        },
+        {
+          "input": 5,
+          "output": 30,
+          "vendor": "openai",
           "mode": "standard"
         },
         {
@@ -76991,6 +77196,22 @@
       "listedAt": "2026-02-25"
     },
     {
+      "id": "qwen3.5-27b:tee",
+      "firstSeen": "2026-12-08T18:17:46.314Z",
+      "name": "Qwen: Qwen3.5-27B (TEE)",
+      "context": 262144,
+      "listedAt": "2026-02-25",
+      "prices": [
+        {
+          "input": 0.18,
+          "output": 1.5,
+          "vendor": "qwen",
+          "mode": "other"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "qwen3.5-35b-a3b",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "Qwen: Qwen3.5-35B-A3B",
@@ -77201,8 +77422,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.25,
-          "output": 2,
+          "input": 0.24900000000000003,
+          "output": 2.43,
           "vendor": "qwen",
           "mode": "standard"
         },
@@ -77245,14 +77466,30 @@
       "listedAt": "2026-04-27"
     },
     {
+      "id": "qwen3.6-27b:tee",
+      "firstSeen": "2026-12-08T18:17:46.314Z",
+      "name": "Qwen: Qwen3.6 27B (TEE)",
+      "context": 262144,
+      "listedAt": "2026-04-27",
+      "prices": [
+        {
+          "input": 0.24900000000000003,
+          "output": 2.43,
+          "vendor": "qwen",
+          "mode": "other"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "qwen3.6-35b-a3b",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "Qwen: Qwen3.6 35B A3B",
       "context": 262144,
       "prices": [
         {
-          "input": 0.12,
-          "output": 0.8999999999999999,
+          "input": 0.11499999999999999,
+          "output": 0.864,
           "vendor": "qwen",
           "mode": "standard"
         },
@@ -77516,8 +77753,8 @@
       "context": 1000000,
       "prices": [
         {
-          "input": 0.32,
-          "output": 1.28,
+          "input": 0.2208,
+          "output": 0.8808,
           "vendor": "qwen",
           "mode": "standard"
         },
@@ -77780,14 +78017,30 @@
       "benchmarks": []
     },
     {
+      "id": "qwen3.8-27b:tee",
+      "firstSeen": "2026-12-08T18:17:46.314Z",
+      "name": "Qwen: Qwen3.8 27B (TEE)",
+      "context": 262144,
+      "listedAt": "2026-08-14",
+      "prices": [
+        {
+          "input": 0.034,
+          "output": 1.25,
+          "vendor": "qwen",
+          "mode": "other"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "qwen3.8-flash",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "Qwen: Qwen3.8 Flash",
       "context": 1000000,
       "prices": [
         {
-          "input": 0.15,
-          "output": 0.47,
+          "input": 0.113,
+          "output": 0.382,
           "vendor": "qwen",
           "mode": "standard"
         },
@@ -78028,6 +78281,22 @@
           "output": 0.36,
           "vendor": "qwen",
           "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "qwen4-35b-a3b:tee",
+      "firstSeen": "2026-12-08T18:17:46.314Z",
+      "name": "Qwen: Qwen4 35B A3B (TEE)",
+      "context": 1048576,
+      "listedAt": "2026-12-04",
+      "prices": [
+        {
+          "input": 0.039,
+          "output": 0.29,
+          "vendor": "qwen",
+          "mode": "other"
         }
       ],
       "benchmarks": []
@@ -80836,6 +81105,21 @@
       "benchmarks": []
     },
     {
+      "id": "system.ai.amazon-ergo-1-0",
+      "firstSeen": "2026-12-08T18:17:46.314Z",
+      "name": "databricks/system.ai.amazon-ergo-1-0",
+      "context": 868928,
+      "prices": [
+        {
+          "input": 0,
+          "output": 0,
+          "vendor": "databricks",
+          "mode": "free"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "system.ai.claude-fable-5-2",
       "firstSeen": "2026-11-11T14:18:10.055Z",
       "name": "databricks/system.ai.claude-fable-5-2",
@@ -81591,22 +81875,6 @@
           "output": 1.66,
           "vendor": "novita",
           "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
-      "id": "tinsel-alpha",
-      "firstSeen": "2026-12-05T15:34:22.117Z",
-      "name": "Tinsel Alpha",
-      "context": 1048576,
-      "listedAt": "2026-12-04",
-      "prices": [
-        {
-          "input": 0,
-          "output": 0,
-          "vendor": "stealth",
-          "mode": "free"
         }
       ],
       "benchmarks": []
@@ -89616,8 +89884,8 @@
           "mode": "standard"
         },
         {
-          "input": 1.4,
-          "output": 4.4,
+          "input": 0.7644000000000001,
+          "output": 2.4024,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -90220,8 +90488,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.15,
-          "output": 0.5,
+          "input": 0.0399,
+          "output": 0.0784,
           "vendor": "z-ai",
           "mode": "standard"
         },
