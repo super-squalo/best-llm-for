@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-08T18:17:46.314Z",
+  "generatedAt": "2026-12-09T20:52:07.138Z",
   "sources": [
     {
       "name": "OpenRouter",
       "url": "https://openrouter.ai/api/v1/models",
       "ok": true,
-      "records": 476
+      "records": 475
     },
     {
       "name": "LiteLLM",
       "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
       "ok": true,
-      "records": 5020
+      "records": 5094
     },
     {
       "name": "arena.ai coding leaderboard",
@@ -22,22 +22,29 @@
     }
   ],
   "newModels": [
-    "ergo-1.0:tee",
-    "ernie-5.5-flash-preview",
-    "gemini-3.1-flash-lite-image:batch",
-    "gemini-nano-banana-2.1:batch",
-    "gemini-nano-banana-3",
-    "gemma-4-26b-a4b-it:tee",
-    "gemma-4-31b-it:tee",
-    "glm-5.1:tee",
-    "inkling-2-mini:tee",
-    "ling-3.2-flash",
-    "muse-ember-1.1:free",
-    "qwen3.5-27b:tee",
-    "qwen3.6-27b:tee",
-    "qwen3.8-27b:tee",
-    "qwen4-35b-a3b:tee",
-    "system.ai.amazon-ergo-1-0"
+    "accounts/fireworks/routers/glm-5p3-flex-spot",
+    "amazon/ergo-1.0",
+    "ap-guangzhou/deepseek-v3.2",
+    "ap-guangzhou/glm-5.2",
+    "ap-guangzhou/glm-5.3",
+    "ap-guangzhou/glm-5.3-flash",
+    "ap-guangzhou/glm-5.3-flashx",
+    "ap-guangzhou/glm-5.4",
+    "ap-guangzhou/kimi-k2.5",
+    "ap-guangzhou/kimi-k3",
+    "ap-guangzhou/kimi-k3.1-pro",
+    "ap-guangzhou/kimi-k3.1-pro-highspeed",
+    "ap-guangzhou/minimax-m3.1-flash",
+    "ap-guangzhou/minimax-m4",
+    "databricks-glm-5-4",
+    "deepseek-v4-flash-202605",
+    "deepseek-v4-pro-202606",
+    "global.zai.glm-5.4",
+    "muse-ember-1.1",
+    "qwen3.5-flash-2026-02-23",
+    "qwen3.7-max-2026-05-20",
+    "qwen3.7-max-2026-06-08",
+    "us.zai.glm-5.4"
   ],
   "models": [
     {
@@ -713,7 +720,7 @@
       "listedAt": "2026-09-14",
       "prices": [
         {
-          "input": 0.1259,
+          "input": 0.12940000000000002,
           "output": 4.4,
           "vendor": "~deepseek",
           "mode": "standard"
@@ -5738,6 +5745,21 @@
       "benchmarks": []
     },
     {
+      "id": "accounts/fireworks/routers/glm-5p3-flex-spot",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flex-spot",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 0.35,
+          "output": 1.1,
+          "vendor": "fireworks_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "accounts/fireworks/routers/glm-5p3-spot",
       "firstSeen": "2026-10-29T12:57:08.434Z",
       "name": "fireworks_ai/accounts/fireworks/routers/glm-5p3-spot",
@@ -6750,6 +6772,22 @@
           "output": 1.5,
           "vendor": "bedrock",
           "mode": "other"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "amazon/ergo-1.0",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "perplexity_orchestrator/amazon/ergo-1.0",
+      "context": 1000000,
+      "listedAt": "2026-12-01",
+      "prices": [
+        {
+          "input": 1,
+          "output": 3,
+          "vendor": "perplexity_orchestrator",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -9757,6 +9795,197 @@
           "output": 3.01,
           "vendor": "bedrock_converse",
           "mode": "other"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "ap-guangzhou/deepseek-v3.2",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "tencent/ap-guangzhou/deepseek-v3.2",
+      "context": 96000,
+      "listedAt": "2025-09-29",
+      "prices": [
+        {
+          "input": 0.28,
+          "output": 0.42,
+          "vendor": "tencent",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "ap-guangzhou/glm-5.2",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "tencent/ap-guangzhou/glm-5.2",
+      "context": 1000000,
+      "listedAt": "2026-06-16",
+      "prices": [
+        {
+          "input": 1.12,
+          "output": 3.92,
+          "vendor": "tencent",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "ap-guangzhou/glm-5.3",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "tencent/ap-guangzhou/glm-5.3",
+      "context": 1000000,
+      "listedAt": "2026-08-18",
+      "prices": [
+        {
+          "input": 1.1116000000000001,
+          "output": 3.8907,
+          "vendor": "tencent",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "ap-guangzhou/glm-5.3-flash",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "tencent/ap-guangzhou/glm-5.3-flash",
+      "context": 1000000,
+      "listedAt": "2026-08-26",
+      "prices": [
+        {
+          "input": 0.11116,
+          "output": 0.38906999999999997,
+          "vendor": "tencent",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "ap-guangzhou/glm-5.3-flashx",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "tencent/ap-guangzhou/glm-5.3-flashx",
+      "context": 1000000,
+      "listedAt": "2026-09-18",
+      "prices": [
+        {
+          "input": 0.28,
+          "output": 0.9700000000000001,
+          "vendor": "tencent",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "ap-guangzhou/glm-5.4",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "tencent/ap-guangzhou/glm-5.4",
+      "context": 1000000,
+      "listedAt": "2026-12-02",
+      "prices": [
+        {
+          "input": 1.1116000000000001,
+          "output": 3.8907,
+          "vendor": "tencent",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "ap-guangzhou/kimi-k2.5",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "tencent/ap-guangzhou/kimi-k2.5",
+      "context": 224000,
+      "listedAt": "2026-01-27",
+      "prices": [
+        {
+          "input": 0.56,
+          "output": 2.94,
+          "vendor": "tencent",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "ap-guangzhou/kimi-k3",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "tencent/ap-guangzhou/kimi-k3",
+      "context": 1000000,
+      "listedAt": "2026-07-16",
+      "prices": [
+        {
+          "input": 2.7310000000000003,
+          "output": 13.652999999999999,
+          "vendor": "tencent",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "ap-guangzhou/kimi-k3.1-pro",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "tencent/ap-guangzhou/kimi-k3.1-pro",
+      "context": 1000000,
+      "listedAt": "2026-10-23",
+      "prices": [
+        {
+          "input": 1.775,
+          "output": 9.283999999999999,
+          "vendor": "tencent",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "ap-guangzhou/kimi-k3.1-pro-highspeed",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "tencent/ap-guangzhou/kimi-k3.1-pro-highspeed",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 3.55,
+          "output": 18.567,
+          "vendor": "tencent",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "ap-guangzhou/minimax-m3.1-flash",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "tencent/ap-guangzhou/minimax-m3.1-flash",
+      "context": 1000000,
+      "listedAt": "2026-10-19",
+      "prices": [
+        {
+          "input": 0.13899999999999998,
+          "output": 0.5559999999999999,
+          "vendor": "tencent",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "ap-guangzhou/minimax-m4",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "tencent/ap-guangzhou/minimax-m4",
+      "context": 1000000,
+      "listedAt": "2026-12-03",
+      "prices": [
+        {
+          "input": 0.6950000000000001,
+          "output": 2.779,
+          "vendor": "tencent",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -20568,6 +20797,21 @@
       "benchmarks": []
     },
     {
+      "id": "databricks-glm-5-4",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "databricks/databricks-glm-5-4",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 1.4,
+          "output": 4.399990000000001,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "databricks-gpt-5",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "databricks/databricks-gpt-5",
@@ -22544,7 +22788,7 @@
       "listedAt": "2026-09-14",
       "prices": [
         {
-          "input": 0.1259,
+          "input": 0.12940000000000002,
           "output": 4.4,
           "vendor": "~deepseek",
           "mode": "standard"
@@ -22881,6 +23125,12 @@
           "output": 4.5,
           "vendor": "sambanova",
           "mode": "standard"
+        },
+        {
+          "input": 0.5700000000000001,
+          "output": 1.71,
+          "vendor": "tencent",
+          "mode": "standard"
         }
       ],
       "benchmarks": [
@@ -23041,6 +23291,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.5700000000000001,
+          "output": 1.71,
+          "vendor": "tencent",
+          "mode": "standard"
+        },
+        {
           "input": 0.27,
           "output": 0.41,
           "vendor": "deepseek",
@@ -23140,6 +23396,12 @@
           "input": 0.62,
           "output": 1.85,
           "vendor": "bedrock",
+          "mode": "standard"
+        },
+        {
+          "input": 0.28,
+          "output": 0.42,
+          "vendor": "tencent",
           "mode": "standard"
         }
       ],
@@ -23288,8 +23550,8 @@
       "context": 1310720,
       "prices": [
         {
-          "input": 0.0458,
-          "output": 0.27,
+          "input": 0.06,
+          "output": 0.18,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -23300,21 +23562,27 @@
           "mode": "standard"
         },
         {
-          "input": 0.19999999999999998,
-          "output": 0.39999999999999997,
+          "input": 0.44,
+          "output": 1.32,
           "vendor": "dashscope",
           "mode": "standard"
         },
         {
-          "input": 0.19999999999999998,
-          "output": 0.39999999999999997,
+          "input": 0.44,
+          "output": 1.32,
           "vendor": "qwencloud",
           "mode": "standard"
         },
         {
-          "input": 0.19999999999999998,
-          "output": 0.39999999999999997,
+          "input": 0.424,
+          "output": 1.272,
           "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
+          "input": 0.06,
+          "output": 0.18,
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -23423,8 +23691,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.0458,
-          "output": 0.27,
+          "input": 0.06,
+          "output": 0.18,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -23435,21 +23703,27 @@
           "mode": "standard"
         },
         {
-          "input": 0.19999999999999998,
-          "output": 0.39999999999999997,
+          "input": 0.44,
+          "output": 1.32,
           "vendor": "dashscope",
           "mode": "standard"
         },
         {
-          "input": 0.19999999999999998,
-          "output": 0.39999999999999997,
+          "input": 0.44,
+          "output": 1.32,
           "vendor": "qwencloud",
           "mode": "standard"
         },
         {
-          "input": 0.19999999999999998,
-          "output": 0.39999999999999997,
+          "input": 0.424,
+          "output": 1.272,
           "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
+          "input": 0.06,
+          "output": 0.18,
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -23515,6 +23789,21 @@
           "output": 1.32,
           "vendor": "empiriolabs",
           "mode": "other"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "deepseek-v4-flash-202605",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "tencent/deepseek-v4-flash-202605",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "tencent",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -24021,8 +24310,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.73698,
-          "output": 1.5087000000000002,
+          "input": 0.67614,
+          "output": 1.5498,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24122,9 +24411,27 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.1259,
+          "input": 0.12940000000000002,
           "output": 4.4,
           "vendor": "deepseek",
+          "mode": "standard"
+        },
+        {
+          "input": 1.32,
+          "output": 3.9600000000000004,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 1.32,
+          "output": 3.9600000000000004,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        },
+        {
+          "input": 1.272,
+          "output": 3.8160000000000003,
+          "vendor": "qwen_ai_platform",
           "mode": "standard"
         },
         {
@@ -24216,9 +24523,27 @@
           "mode": "standard"
         },
         {
-          "input": 0.1259,
+          "input": 0.12940000000000002,
           "output": 4.4,
           "vendor": "deepseek",
+          "mode": "standard"
+        },
+        {
+          "input": 1.32,
+          "output": 3.9600000000000004,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 1.32,
+          "output": 3.9600000000000004,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        },
+        {
+          "input": 1.272,
+          "output": 3.8160000000000003,
+          "vendor": "qwen_ai_platform",
           "mode": "standard"
         },
         {
@@ -24266,6 +24591,21 @@
       ],
       "benchmarks": [],
       "listedAt": "2026-08-12"
+    },
+    {
+      "id": "deepseek-v4-pro-202606",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "tencent/deepseek-v4-pro-202606",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 1.32,
+          "output": 3.9600000000000004,
+          "vendor": "tencent",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
     },
     {
       "id": "deepseek-v4-pro-fast",
@@ -24325,8 +24665,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.73698,
-          "output": 1.5087000000000002,
+          "input": 0.67614,
+          "output": 1.5498,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24474,8 +24814,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.73698,
-          "output": 1.5087000000000002,
+          "input": 0.67614,
+          "output": 1.5498,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24636,7 +24976,7 @@
       "listedAt": "2026-09-10",
       "prices": [
         {
-          "input": 0.049999999999999996,
+          "input": 0.12,
           "output": 0.48,
           "vendor": "deepseek",
           "mode": "standard"
@@ -24645,6 +24985,30 @@
           "input": 0.01,
           "output": 1.2,
           "vendor": "coralbricks",
+          "mode": "standard"
+        },
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        },
+        {
+          "input": 0.283,
+          "output": 1.131,
+          "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -24732,7 +25096,31 @@
         {
           "input": 0.3,
           "output": 1.2,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        },
+        {
+          "input": 0.283,
+          "output": 1.131,
+          "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
+          "input": 0.3,
+          "output": 1.2,
           "vendor": "streamlake",
+          "mode": "standard"
+        },
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "tencent",
           "mode": "standard"
         },
         {
@@ -25473,8 +25861,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.0458,
-          "output": 0.27,
+          "input": 0.06,
+          "output": 0.18,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -25485,21 +25873,27 @@
           "mode": "standard"
         },
         {
-          "input": 0.19999999999999998,
-          "output": 0.39999999999999997,
+          "input": 0.44,
+          "output": 1.32,
           "vendor": "dashscope",
           "mode": "standard"
         },
         {
-          "input": 0.19999999999999998,
-          "output": 0.39999999999999997,
+          "input": 0.44,
+          "output": 1.32,
           "vendor": "qwencloud",
           "mode": "standard"
         },
         {
-          "input": 0.19999999999999998,
-          "output": 0.39999999999999997,
+          "input": 0.424,
+          "output": 1.272,
           "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
+          "input": 0.06,
+          "output": 0.18,
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -25609,8 +26003,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.0458,
-          "output": 0.27,
+          "input": 0.06,
+          "output": 0.18,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -25621,21 +26015,27 @@
           "mode": "standard"
         },
         {
-          "input": 0.19999999999999998,
-          "output": 0.39999999999999997,
+          "input": 0.44,
+          "output": 1.32,
           "vendor": "dashscope",
           "mode": "standard"
         },
         {
-          "input": 0.19999999999999998,
-          "output": 0.39999999999999997,
+          "input": 0.44,
+          "output": 1.32,
           "vendor": "qwencloud",
           "mode": "standard"
         },
         {
-          "input": 0.19999999999999998,
-          "output": 0.39999999999999997,
+          "input": 0.424,
+          "output": 1.272,
           "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
+          "input": 0.06,
+          "output": 0.18,
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -25851,9 +26251,27 @@
           "mode": "standard"
         },
         {
-          "input": 0.1259,
+          "input": 0.12940000000000002,
           "output": 4.4,
           "vendor": "deepseek",
+          "mode": "standard"
+        },
+        {
+          "input": 1.32,
+          "output": 3.9600000000000004,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 1.32,
+          "output": 3.9600000000000004,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        },
+        {
+          "input": 1.272,
+          "output": 3.8160000000000003,
+          "vendor": "qwen_ai_platform",
           "mode": "standard"
         },
         {
@@ -25995,7 +26413,7 @@
           "mode": "standard"
         },
         {
-          "input": 0.049999999999999996,
+          "input": 0.12,
           "output": 0.48,
           "vendor": "deepseek",
           "mode": "standard"
@@ -26004,6 +26422,30 @@
           "input": 0.01,
           "output": 1.2,
           "vendor": "coralbricks",
+          "mode": "standard"
+        },
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        },
+        {
+          "input": 0.283,
+          "output": 1.131,
+          "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -36524,6 +36966,12 @@
           "output": 7.5,
           "vendor": "gemini",
           "mode": "standard"
+        },
+        {
+          "input": 1.5,
+          "output": 7.5,
+          "vendor": "vertex_ai-language-models",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -36737,6 +37185,12 @@
           "output": 5,
           "vendor": "gemini",
           "mode": "standard"
+        },
+        {
+          "input": 1,
+          "output": 5,
+          "vendor": "vertex_ai",
+          "mode": "standard"
         }
       ],
       "benchmarks": [],
@@ -36803,8 +37257,8 @@
       "context": 131072,
       "prices": [
         {
-          "input": 0.04,
-          "output": 0.049999999999999996,
+          "input": 0.049999999999999996,
+          "output": 0.09999999999999999,
           "vendor": "google",
           "mode": "standard"
         }
@@ -36878,8 +37332,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.09,
-          "output": 0.27,
+          "input": 0.04455,
+          "output": 0.16335,
           "vendor": "google",
           "mode": "standard"
         },
@@ -36929,7 +37383,7 @@
       "listedAt": "2026-04-03",
       "prices": [
         {
-          "input": 0.0433,
+          "input": 0.049800000000000004,
           "output": 0.159,
           "vendor": "google",
           "mode": "other"
@@ -37146,7 +37600,7 @@
       "listedAt": "2026-04-02",
       "prices": [
         {
-          "input": 0.096,
+          "input": 0.1104,
           "output": 0.296,
           "vendor": "google",
           "mode": "other"
@@ -37803,8 +38257,8 @@
       "context": 204800,
       "prices": [
         {
-          "input": 0.7644000000000001,
-          "output": 2.4024,
+          "input": 0.9393999999999999,
+          "output": 2.9524,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -37818,12 +38272,6 @@
           "input": 1.4,
           "output": 4.4,
           "vendor": "qwencloud",
-          "mode": "standard"
-        },
-        {
-          "input": 1.4,
-          "output": 4.4,
-          "vendor": "qwen_ai_platform",
           "mode": "standard"
         },
         {
@@ -37869,8 +38317,8 @@
       "listedAt": "2026-04-07",
       "prices": [
         {
-          "input": 0.765,
-          "output": 2.475,
+          "input": 0.94,
+          "output": 2.95,
           "vendor": "z-ai",
           "mode": "other"
         }
@@ -37902,8 +38350,8 @@
           "mode": "standard"
         },
         {
-          "input": 1.4,
-          "output": 4.4,
+          "input": 1.1,
+          "output": 3.851,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         },
@@ -37972,6 +38420,24 @@
       "context": 1000000,
       "prices": [
         {
+          "input": 2.8,
+          "output": 8.8,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 2.8,
+          "output": 8.8,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        },
+        {
+          "input": 2.2,
+          "output": 7.702,
+          "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
           "input": 2.254,
           "output": 7.889,
           "vendor": "aihubmix",
@@ -38017,8 +38483,8 @@
           "mode": "standard"
         },
         {
-          "input": 1.4,
-          "output": 4.4,
+          "input": 1.1,
+          "output": 3.851,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         },
@@ -38128,6 +38594,12 @@
           "input": 1.4,
           "output": 4.4,
           "vendor": "baseten",
+          "mode": "standard"
+        },
+        {
+          "input": 1.12,
+          "output": 3.92,
+          "vendor": "tencent",
           "mode": "standard"
         }
       ],
@@ -38185,8 +38657,8 @@
           "mode": "standard"
         },
         {
-          "input": 1.4,
-          "output": 4.4,
+          "input": 1.1,
+          "output": 3.851,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         },
@@ -38296,6 +38768,12 @@
           "input": 1.4,
           "output": 4.4,
           "vendor": "baseten",
+          "mode": "standard"
+        },
+        {
+          "input": 1.12,
+          "output": 3.92,
+          "vendor": "tencent",
           "mode": "standard"
         }
       ],
@@ -38338,8 +38816,8 @@
           "mode": "standard"
         },
         {
-          "input": 1.4,
-          "output": 4.4,
+          "input": 1.1,
+          "output": 3.851,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         },
@@ -38450,6 +38928,12 @@
           "output": 4.4,
           "vendor": "baseten",
           "mode": "standard"
+        },
+        {
+          "input": 1.12,
+          "output": 3.92,
+          "vendor": "tencent",
+          "mode": "standard"
         }
       ],
       "benchmarks": [],
@@ -38471,6 +38955,30 @@
           "input": 1.12,
           "output": 4.4,
           "vendor": "coralbricks",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        },
+        {
+          "input": 1.131,
+          "output": 3.9570000000000003,
+          "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -38587,9 +39095,15 @@
       "context": 1310720,
       "prices": [
         {
-          "input": 0.0399,
-          "output": 0.0784,
+          "input": 0.041999999999999996,
+          "output": 0.184,
           "vendor": "z-ai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.15,
+          "output": 0.5,
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -38804,6 +39318,30 @@
           "mode": "standard"
         },
         {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        },
+        {
+          "input": 1.131,
+          "output": 3.9570000000000003,
+          "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "hyperbolic",
+          "mode": "standard"
+        },
+        {
           "input": 1.8199999999999998,
           "output": 5.720000000000001,
           "vendor": "inferenceapis",
@@ -38952,6 +39490,12 @@
           "output": 3.7359999999999998,
           "vendor": "resetdata",
           "mode": "standard"
+        },
+        {
+          "input": 1.1116000000000001,
+          "output": 3.8907,
+          "vendor": "tencent",
+          "mode": "standard"
         }
       ],
       "benchmarks": [
@@ -39019,6 +39563,12 @@
           "input": 1.4,
           "output": 4.4,
           "vendor": "scx-ai",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "tencent",
           "mode": "standard"
         }
       ],
@@ -39981,6 +40531,21 @@
         {
           "input": 1.68,
           "output": 5.28,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "global.zai.glm-5.4",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "global.zai.glm-5.4",
+      "context": 872000,
+      "prices": [
+        {
+          "input": 1.4,
+          "output": 4.4,
           "vendor": "bedrock_converse",
           "mode": "standard"
         }
@@ -41743,6 +42308,12 @@
           "mode": "standard"
         },
         {
+          "input": 4,
+          "output": 20,
+          "vendor": "perplexity_orchestrator",
+          "mode": "standard"
+        },
+        {
           "input": 2,
           "output": 10,
           "vendor": "gmi",
@@ -42043,8 +42614,8 @@
       "listedAt": "2026-04-03",
       "prices": [
         {
-          "input": 0.09,
-          "output": 0.27,
+          "input": 0.04455,
+          "output": 0.16335,
           "vendor": "google",
           "mode": "standard"
         },
@@ -46624,14 +47195,14 @@
           "mode": "standard"
         },
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "perplexity",
           "mode": "standard"
         },
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "perplexity_orchestrator",
           "mode": "standard"
         },
@@ -50334,6 +50905,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.13199999999999998,
+          "output": 0.5279999999999999,
+          "vendor": "tencent",
+          "mode": "standard"
+        },
+        {
           "input": 0.1562,
           "output": 0.6248,
           "vendor": "aihubmix",
@@ -50377,6 +50954,12 @@
         {
           "input": 0.0825,
           "output": 0.33,
+          "vendor": "tencent",
+          "mode": "standard"
+        },
+        {
+          "input": 0.13199999999999998,
+          "output": 0.5279999999999999,
           "vendor": "tencent",
           "mode": "standard"
         },
@@ -50474,7 +51057,7 @@
         {
           "input": 0.834,
           "output": 2.501,
-          "vendor": "tencent",
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -51259,8 +51842,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 1,
-          "output": 4.05,
+          "input": 1.25,
+          "output": 5.0625,
           "vendor": "thinkingmachines",
           "mode": "standard"
         }
@@ -51465,8 +52048,8 @@
       "context": 524288,
       "prices": [
         {
-          "input": 1,
-          "output": 4.05,
+          "input": 1.25,
+          "output": 5.0625,
           "vendor": "thinkingmachines",
           "mode": "standard"
         },
@@ -51499,8 +52082,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 1,
-          "output": 4.05,
+          "input": 1.25,
+          "output": 5.0625,
           "vendor": "thinkingmachines",
           "mode": "standard"
         },
@@ -52496,9 +53079,21 @@
           "mode": "standard"
         },
         {
+          "input": 0.5740000000000001,
+          "output": 3.011,
+          "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
           "input": 0.6,
           "output": 3,
           "vendor": "moonshot",
+          "mode": "standard"
+        },
+        {
+          "input": 0.6,
+          "output": 3,
+          "vendor": "tencent",
           "mode": "standard"
         }
       ],
@@ -52545,9 +53140,21 @@
           "mode": "standard"
         },
         {
+          "input": 0.5740000000000001,
+          "output": 3.011,
+          "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
           "input": 0.6,
           "output": 3,
           "vendor": "moonshot",
+          "mode": "standard"
+        },
+        {
+          "input": 0.6,
+          "output": 3,
+          "vendor": "tencent",
           "mode": "standard"
         },
         {
@@ -52584,6 +53191,12 @@
           "input": 0.72,
           "output": 3.5999999999999996,
           "vendor": "replicate",
+          "mode": "standard"
+        },
+        {
+          "input": 0.56,
+          "output": 2.94,
+          "vendor": "tencent",
           "mode": "standard"
         }
       ],
@@ -52623,6 +53236,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.8939,
+          "output": 3.7131000000000003,
+          "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
           "input": 0.95,
           "output": 4,
           "vendor": "moonshot",
@@ -52632,6 +53251,12 @@
           "input": 0.95,
           "output": 4,
           "vendor": "streamlake",
+          "mode": "standard"
+        },
+        {
+          "input": 0.858,
+          "output": 3.566,
+          "vendor": "tencent",
           "mode": "standard"
         },
         {
@@ -52695,8 +53320,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.95,
-          "output": 4,
+          "input": 0.894,
+          "output": 3.713,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         },
@@ -52891,7 +53516,31 @@
         {
           "input": 3,
           "output": 15,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        },
+        {
+          "input": 2.8270000000000004,
+          "output": 14.133000000000001,
+          "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
           "vendor": "github_copilot",
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -52998,7 +53647,31 @@
         {
           "input": 3,
           "output": 15,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        },
+        {
+          "input": 2.8270000000000004,
+          "output": 14.133000000000001,
+          "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
           "vendor": "github_copilot",
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -53114,6 +53787,12 @@
           "output": 15,
           "vendor": "perplexity_orchestrator",
           "mode": "standard"
+        },
+        {
+          "input": 2.7310000000000003,
+          "output": 13.652999999999999,
+          "vendor": "tencent",
+          "mode": "standard"
         }
       ],
       "benchmarks": [
@@ -53179,7 +53858,31 @@
         {
           "input": 2,
           "output": 10,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 2,
+          "output": 10,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        },
+        {
+          "input": 1.837,
+          "output": 9.611,
+          "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
+          "input": 2,
+          "output": 10,
           "vendor": "moonshot",
+          "mode": "standard"
+        },
+        {
+          "input": 2,
+          "output": 10,
+          "vendor": "tencent",
           "mode": "standard"
         },
         {
@@ -53213,6 +53916,12 @@
           "input": 4,
           "output": 20,
           "vendor": "moonshot",
+          "mode": "standard"
+        },
+        {
+          "input": 4,
+          "output": 20,
+          "vendor": "tencent",
           "mode": "standard"
         }
       ],
@@ -57784,6 +58493,12 @@
         {
           "input": 0.14,
           "output": 0.28,
+          "vendor": "hyperbolic",
+          "mode": "standard"
+        },
+        {
+          "input": 0.14,
+          "output": 0.28,
           "vendor": "streamlake",
           "mode": "standard"
         },
@@ -58269,6 +58984,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "hyperbolic",
+          "mode": "standard"
+        },
+        {
           "input": 0.39,
           "output": 1.56,
           "vendor": "inferenceapis",
@@ -58381,6 +59102,12 @@
           "input": 0.3,
           "output": 1.2,
           "vendor": "fireworks_ai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -58515,6 +59242,12 @@
         {
           "input": 0.15,
           "output": 0.6,
+          "vendor": "tencent",
+          "mode": "standard"
+        },
+        {
+          "input": 0.15,
+          "output": 0.6,
           "vendor": "opencode_go",
           "mode": "standard"
         },
@@ -58556,6 +59289,12 @@
           "input": 0.15,
           "output": 0.6,
           "vendor": "minimax",
+          "mode": "standard"
+        },
+        {
+          "input": 0.15,
+          "output": 0.6,
+          "vendor": "tencent",
           "mode": "standard"
         },
         {
@@ -58605,6 +59344,12 @@
           "output": 0.44999999999999996,
           "vendor": "gmi",
           "mode": "standard"
+        },
+        {
+          "input": 0.13899999999999998,
+          "output": 0.5559999999999999,
+          "vendor": "tencent",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -58620,6 +59365,12 @@
           "input": 0.7999999999999999,
           "output": 3.1,
           "vendor": "minimax",
+          "mode": "standard"
+        },
+        {
+          "input": 0.7999999999999999,
+          "output": 3.1,
+          "vendor": "tencent",
           "mode": "standard"
         }
       ],
@@ -58904,6 +59655,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "hyperbolic",
+          "mode": "standard"
+        },
+        {
           "input": 0.39,
           "output": 1.56,
           "vendor": "inferenceapis",
@@ -59013,6 +59770,12 @@
           "input": 0.3,
           "output": 1.2,
           "vendor": "fireworks_ai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -62450,7 +63213,31 @@
         {
           "input": 3,
           "output": 15,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        },
+        {
+          "input": 2.8270000000000004,
+          "output": 14.133000000000001,
+          "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
           "vendor": "github_copilot",
+          "mode": "standard"
+        },
+        {
+          "input": 3,
+          "output": 15,
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -62565,6 +63352,12 @@
           "input": 3,
           "output": 15,
           "vendor": "perplexity_orchestrator",
+          "mode": "standard"
+        },
+        {
+          "input": 2.7310000000000003,
+          "output": 13.652999999999999,
+          "vendor": "tencent",
           "mode": "standard"
         }
       ],
@@ -62941,6 +63734,22 @@
           "output": 0.5,
           "vendor": "meta",
           "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "muse-ember-1.1",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "meta/muse-ember-1.1",
+      "context": 1048576,
+      "listedAt": "2026-12-08",
+      "prices": [
+        {
+          "input": 0,
+          "output": 0,
+          "vendor": "meta",
+          "mode": "free"
         }
       ],
       "benchmarks": []
@@ -63439,9 +64248,15 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.25,
-          "output": 2,
+          "input": 0.6,
+          "output": 2.4,
           "vendor": "nvidia",
+          "mode": "standard"
+        },
+        {
+          "input": 0.5,
+          "output": 2.2,
+          "vendor": "hyperbolic",
           "mode": "standard"
         }
       ],
@@ -63455,9 +64270,15 @@
       "context": 512288,
       "prices": [
         {
-          "input": 0.25,
-          "output": 2,
+          "input": 0.6,
+          "output": 2.4,
           "vendor": "nvidia",
+          "mode": "standard"
+        },
+        {
+          "input": 0.5,
+          "output": 2.2,
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -64302,9 +65123,15 @@
       "listedAt": "2026-06-04",
       "prices": [
         {
-          "input": 0.25,
-          "output": 2,
+          "input": 0.6,
+          "output": 2.4,
           "vendor": "nvidia",
+          "mode": "standard"
+        },
+        {
+          "input": 0.5,
+          "output": 2.2,
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -69394,14 +70221,14 @@
       "listedAt": "2026-07-09",
       "prices": [
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "perplexity",
           "mode": "standard"
         },
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "perplexity_orchestrator",
           "mode": "standard"
         },
@@ -69527,14 +70354,14 @@
           "mode": "standard"
         },
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "perplexity",
           "mode": "standard"
         },
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "perplexity_orchestrator",
           "mode": "standard"
         },
@@ -72115,10 +72942,10 @@
           "mode": "standard"
         },
         {
-          "input": 0.15,
-          "output": 0.5,
+          "input": 0,
+          "output": 0,
           "vendor": "perplexity_orchestrator",
-          "mode": "standard"
+          "mode": "free"
         }
       ],
       "benchmarks": [],
@@ -72995,8 +73822,8 @@
           "mode": "standard"
         },
         {
-          "input": 1.5999999999999999,
-          "output": 6.3999999999999995,
+          "input": 0.345,
+          "output": 1.377,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         }
@@ -73013,24 +73840,6 @@
           "input": 0.26,
           "output": 0.78,
           "vendor": "qwen",
-          "mode": "standard"
-        },
-        {
-          "input": 0.39999999999999997,
-          "output": 1.2,
-          "vendor": "dashscope",
-          "mode": "standard"
-        },
-        {
-          "input": 0.39999999999999997,
-          "output": 1.2,
-          "vendor": "qwencloud",
-          "mode": "standard"
-        },
-        {
-          "input": 0.39999999999999997,
-          "output": 1.2,
-          "vendor": "qwen_ai_platform",
           "mode": "standard"
         }
       ],
@@ -73056,8 +73865,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.39999999999999997,
-          "output": 1.2,
+          "input": 0.11499999999999999,
+          "output": 0.28700000000000003,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         }
@@ -73084,8 +73893,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.39999999999999997,
-          "output": 1.2,
+          "input": 0.11499999999999999,
+          "output": 0.28700000000000003,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         }
@@ -73112,8 +73921,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.39999999999999997,
-          "output": 1.2,
+          "input": 0.11499999999999999,
+          "output": 0.28700000000000003,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         }
@@ -73146,8 +73955,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.39999999999999997,
-          "output": 1.2,
+          "input": 0.11499999999999999,
+          "output": 0.28700000000000003,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         },
@@ -73164,8 +73973,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.39999999999999997,
-          "output": 1.2,
+          "input": 0.11499999999999999,
+          "output": 0.28700000000000003,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         },
@@ -73182,26 +73991,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.39999999999999997,
-          "output": 1.2,
-          "vendor": "qwen_ai_platform",
-          "mode": "standard"
-        },
-        {
-          "input": 0.39999999999999997,
-          "output": 1.2,
-          "vendor": "dashscope",
-          "mode": "standard"
-        },
-        {
-          "input": 0.39999999999999997,
-          "output": 1.2,
-          "vendor": "qwencloud",
-          "mode": "standard"
-        },
-        {
-          "input": 0.39999999999999997,
-          "output": 1.2,
+          "input": 0.11499999999999999,
+          "output": 0.28700000000000003,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         }
@@ -73591,8 +74382,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.39999999999999997,
-          "output": 1.2,
+          "input": 0.11499999999999999,
+          "output": 0.28700000000000003,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         },
@@ -73609,8 +74400,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.39999999999999997,
-          "output": 1.2,
+          "input": 0.11499999999999999,
+          "output": 0.28700000000000003,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         },
@@ -73627,26 +74418,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.39999999999999997,
-          "output": 1.2,
-          "vendor": "qwen_ai_platform",
-          "mode": "standard"
-        },
-        {
-          "input": 0.39999999999999997,
-          "output": 1.2,
-          "vendor": "dashscope",
-          "mode": "standard"
-        },
-        {
-          "input": 0.39999999999999997,
-          "output": 1.2,
-          "vendor": "qwencloud",
-          "mode": "standard"
-        },
-        {
-          "input": 0.39999999999999997,
-          "output": 1.2,
+          "input": 0.11499999999999999,
+          "output": 0.28700000000000003,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         }
@@ -73679,8 +74452,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.39999999999999997,
-          "output": 1.2,
+          "input": 0.11499999999999999,
+          "output": 0.28700000000000003,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         },
@@ -73697,8 +74470,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.39999999999999997,
-          "output": 1.2,
+          "input": 0.11499999999999999,
+          "output": 0.28700000000000003,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         },
@@ -73715,26 +74488,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.39999999999999997,
-          "output": 1.2,
-          "vendor": "qwen_ai_platform",
-          "mode": "standard"
-        },
-        {
-          "input": 0.39999999999999997,
-          "output": 1.2,
-          "vendor": "dashscope",
-          "mode": "standard"
-        },
-        {
-          "input": 0.39999999999999997,
-          "output": 1.2,
-          "vendor": "qwencloud",
-          "mode": "standard"
-        },
-        {
-          "input": 0.39999999999999997,
-          "output": 1.2,
+          "input": 0.11499999999999999,
+          "output": 0.28700000000000003,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         }
@@ -74064,8 +74819,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.14,
-          "output": 0.7999999999999999,
+          "input": 0.09,
+          "output": 0.55,
           "vendor": "qwen",
           "mode": "standard"
         }
@@ -75816,8 +76571,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.15,
-          "output": 0.47,
+          "input": 0.113,
+          "output": 0.382,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         }
@@ -75991,8 +76746,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.14,
-          "output": 0.7999999999999999,
+          "input": 0.09,
+          "output": 0.55,
           "vendor": "qwen",
           "mode": "standard"
         }
@@ -76635,8 +77390,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.07,
-          "output": 0.28,
+          "input": 0.15,
+          "output": 0.6,
           "vendor": "qwen",
           "mode": "standard"
         }
@@ -77204,7 +77959,7 @@
       "prices": [
         {
           "input": 0.18,
-          "output": 1.5,
+          "output": 1.725,
           "vendor": "qwen",
           "mode": "other"
         }
@@ -77346,9 +78101,15 @@
       "maker": "Alibaba",
       "prices": [
         {
-          "input": 0.09,
-          "output": 0.368,
-          "vendor": "empiriolabs",
+          "input": 0.09999999999999999,
+          "output": 0.39999999999999997,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 0.09999999999999999,
+          "output": 0.39999999999999997,
+          "vendor": "qwencloud",
           "mode": "standard"
         }
       ],
@@ -77365,7 +78126,8 @@
             "fetchedAt": "2026-08-28T21:24:06.454Z"
           }
         }
-      ]
+      ],
+      "context": 991808
     },
     {
       "id": "qwen3.5-flash-02-23",
@@ -77382,6 +78144,27 @@
       ],
       "benchmarks": [],
       "listedAt": "2026-02-25"
+    },
+    {
+      "id": "qwen3.5-flash-2026-02-23",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "dashscope/qwen3.5-flash-2026-02-23",
+      "context": 991808,
+      "prices": [
+        {
+          "input": 0.09999999999999999,
+          "output": 0.39999999999999997,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 0.09999999999999999,
+          "output": 0.39999999999999997,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
     },
     {
       "id": "qwen3.5-plus-02-15",
@@ -77488,8 +78271,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.11499999999999999,
-          "output": 0.864,
+          "input": 0.12,
+          "output": 0.8999999999999999,
           "vendor": "qwen",
           "mode": "standard"
         },
@@ -77660,14 +78443,70 @@
           "mode": "standard"
         },
         {
-          "input": 2.5,
-          "output": 7.5,
+          "input": 1.6500000000000001,
+          "output": 4.951,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         }
       ],
       "benchmarks": [],
       "listedAt": "2026-05-21"
+    },
+    {
+      "id": "qwen3.7-max-2026-05-20",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "dashscope/qwen3.7-max-2026-05-20",
+      "context": 991808,
+      "listedAt": "2026-05-21",
+      "prices": [
+        {
+          "input": 2.5,
+          "output": 7.5,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 2.5,
+          "output": 7.5,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        },
+        {
+          "input": 1.6500000000000001,
+          "output": 4.951,
+          "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "qwen3.7-max-2026-06-08",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "dashscope/qwen3.7-max-2026-06-08",
+      "context": 991808,
+      "listedAt": "2026-05-21",
+      "prices": [
+        {
+          "input": 2.5,
+          "output": 7.5,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 2.5,
+          "output": 7.5,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        },
+        {
+          "input": 1.6500000000000001,
+          "output": 4.951,
+          "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
     },
     {
       "id": "qwen3.7-max-20260517",
@@ -77724,8 +78563,44 @@
           "mode": "standard"
         },
         {
+          "input": 1.6500000000000001,
+          "output": 4.951,
+          "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
           "input": 2.5,
           "output": 7.5,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 2.5,
+          "output": 7.5,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        },
+        {
+          "input": 1.6500000000000001,
+          "output": 4.951,
+          "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
+          "input": 2.5,
+          "output": 7.5,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 2.5,
+          "output": 7.5,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        },
+        {
+          "input": 1.6500000000000001,
+          "output": 4.951,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         }
@@ -78025,7 +78900,7 @@
       "prices": [
         {
           "input": 0.034,
-          "output": 1.25,
+          "output": 1.44,
           "vendor": "qwen",
           "mode": "other"
         }
@@ -78230,8 +79105,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.15,
-          "output": 0.47,
+          "input": 0.113,
+          "output": 0.382,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         }
@@ -78277,8 +79152,8 @@
       "listedAt": "2026-12-04",
       "prices": [
         {
-          "input": 0.06,
-          "output": 0.36,
+          "input": 0.024,
+          "output": 0.144,
           "vendor": "qwen",
           "mode": "standard"
         }
@@ -80800,6 +81675,12 @@
         {
           "input": 1,
           "output": 2.7,
+          "vendor": "hyperbolic",
+          "mode": "standard"
+        },
+        {
+          "input": 1,
+          "output": 2.7,
           "vendor": "opencode_go",
           "mode": "standard"
         },
@@ -80945,6 +81826,12 @@
           "input": 1,
           "output": 2.7,
           "vendor": "stepfun",
+          "mode": "standard"
+        },
+        {
+          "input": 1,
+          "output": 2.7,
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -81804,8 +82691,8 @@
       "listedAt": "2026-07-17",
       "prices": [
         {
-          "input": 1,
-          "output": 4.05,
+          "input": 1.25,
+          "output": 5.0625,
           "vendor": "thinkingmachines",
           "mode": "standard"
         },
@@ -81838,8 +82725,8 @@
       "listedAt": "2026-07-17",
       "prices": [
         {
-          "input": 1,
-          "output": 4.05,
+          "input": 1.25,
+          "output": 5.0625,
           "vendor": "thinkingmachines",
           "mode": "standard"
         },
@@ -86179,6 +87066,21 @@
       "benchmarks": []
     },
     {
+      "id": "us.zai.glm-5.4",
+      "firstSeen": "2026-12-09T20:52:07.138Z",
+      "name": "us.zai.glm-5.4",
+      "context": 872000,
+      "prices": [
+        {
+          "input": 1.54,
+          "output": 4.84,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "us/codex-mini",
       "firstSeen": "2026-09-17T11:39:05.964Z",
       "name": "azure/us/codex-mini",
@@ -89228,6 +90130,12 @@
         {
           "input": 0.14,
           "output": 0.28,
+          "vendor": "hyperbolic",
+          "mode": "standard"
+        },
+        {
+          "input": 0.14,
+          "output": 0.28,
           "vendor": "streamlake",
           "mode": "standard"
         },
@@ -89884,8 +90792,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.7644000000000001,
-          "output": 2.4024,
+          "input": 0.9393999999999999,
+          "output": 2.9524,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -89899,12 +90807,6 @@
           "input": 1.4,
           "output": 4.4,
           "vendor": "qwencloud",
-          "mode": "standard"
-        },
-        {
-          "input": 1.4,
-          "output": 4.4,
-          "vendor": "qwen_ai_platform",
           "mode": "standard"
         },
         {
@@ -89997,8 +90899,8 @@
           "mode": "standard"
         },
         {
-          "input": 1.4,
-          "output": 4.4,
+          "input": 1.1,
+          "output": 3.851,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         },
@@ -90108,6 +91010,12 @@
           "input": 1.4,
           "output": 4.4,
           "vendor": "baseten",
+          "mode": "standard"
+        },
+        {
+          "input": 1.12,
+          "output": 3.92,
+          "vendor": "tencent",
           "mode": "standard"
         }
       ],
@@ -90151,8 +91059,8 @@
           "mode": "standard"
         },
         {
-          "input": 1.4,
-          "output": 4.4,
+          "input": 1.1,
+          "output": 3.851,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         },
@@ -90262,6 +91170,12 @@
           "input": 1.4,
           "output": 4.4,
           "vendor": "baseten",
+          "mode": "standard"
+        },
+        {
+          "input": 1.12,
+          "output": 3.92,
+          "vendor": "tencent",
           "mode": "standard"
         }
       ],
@@ -90305,8 +91219,8 @@
           "mode": "standard"
         },
         {
-          "input": 1.4,
-          "output": 4.4,
+          "input": 1.1,
+          "output": 3.851,
           "vendor": "qwen_ai_platform",
           "mode": "standard"
         },
@@ -90416,6 +91330,12 @@
           "input": 1.4,
           "output": 4.4,
           "vendor": "baseten",
+          "mode": "standard"
+        },
+        {
+          "input": 1.12,
+          "output": 3.92,
+          "vendor": "tencent",
           "mode": "standard"
         }
       ],
@@ -90488,9 +91408,15 @@
           "mode": "standard"
         },
         {
-          "input": 0.0399,
-          "output": 0.0784,
+          "input": 0.041999999999999996,
+          "output": 0.184,
           "vendor": "z-ai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.15,
+          "output": 0.5,
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -90566,12 +91492,6 @@
           "mode": "standard"
         },
         {
-          "input": 0.15,
-          "output": 0.5,
-          "vendor": "perplexity_orchestrator",
-          "mode": "standard"
-        },
-        {
           "input": 0.19999999999999998,
           "output": 0.5,
           "vendor": "lyceum",
@@ -90636,6 +91556,12 @@
           "output": 0.25,
           "vendor": "gmi",
           "mode": "standard"
+        },
+        {
+          "input": 0.11116,
+          "output": 0.38906999999999997,
+          "vendor": "tencent",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -90663,6 +91589,12 @@
           "input": 0.2857142857142857,
           "output": 1,
           "vendor": "bigmodel",
+          "mode": "standard"
+        },
+        {
+          "input": 0.28,
+          "output": 0.9700000000000001,
+          "vendor": "tencent",
           "mode": "standard"
         }
       ],
@@ -90722,6 +91654,30 @@
           "input": 1.12,
           "output": 4.4,
           "vendor": "coralbricks",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "qwencloud",
+          "mode": "standard"
+        },
+        {
+          "input": 1.131,
+          "output": 3.9570000000000003,
+          "vendor": "qwen_ai_platform",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -90872,6 +91828,12 @@
           "input": 1.189,
           "output": 3.7359999999999998,
           "vendor": "resetdata",
+          "mode": "standard"
+        },
+        {
+          "input": 1.1116000000000001,
+          "output": 3.8907,
+          "vendor": "tencent",
           "mode": "standard"
         }
       ],
