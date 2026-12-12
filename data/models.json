@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:24:13.007Z",
+  "generatedAt": "2026-12-12T22:06:00.209Z",
   "sources": [
     {
       "name": "OpenRouter",
@@ -11,7 +11,7 @@
       "name": "LiteLLM",
       "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
       "ok": true,
-      "records": 5117
+      "records": 5118
     },
     {
       "name": "arena.ai coding leaderboard",
@@ -22,11 +22,9 @@
     }
   ],
   "newModels": [
-    "deepseek-ai/deepseek-v4.1-flash-1017-spot",
-    "global.openai.gpt-6.3-astra",
-    "gpt-6.3-astra",
-    "gpt-6.3-astra:batch",
-    "us.openai.gpt-6.3-astra"
+    "longcat-2.5",
+    "qwen38-27b",
+    "subq-savant-1.4-free"
   ],
   "models": [
     {
@@ -14927,21 +14925,6 @@
       "benchmarks": []
     },
     {
-      "id": "beam-free",
-      "firstSeen": "2026-10-25T11:23:24.948Z",
-      "name": "opencode_go/beam-free",
-      "context": 1048576,
-      "prices": [
-        {
-          "input": 0,
-          "output": 0,
-          "vendor": "opencode_go",
-          "mode": "free"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
       "id": "bespokelabs/bespoke-nimble-9b",
       "firstSeen": "2026-10-03T11:37:28.178Z",
       "name": "bespoke/bespokelabs/Bespoke-Nimble-9B",
@@ -24562,8 +24545,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.47165,
-          "output": 1.5157,
+          "input": 0.8899999999999999,
+          "output": 1.5069,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24917,8 +24900,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.47165,
-          "output": 1.5157,
+          "input": 0.8899999999999999,
+          "output": 1.5069,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -25066,8 +25049,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.47165,
-          "output": 1.5157,
+          "input": 0.8899999999999999,
+          "output": 1.5069,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -25228,8 +25211,8 @@
       "listedAt": "2026-09-10",
       "prices": [
         {
-          "input": 0.049999999999999996,
-          "output": 0.48,
+          "input": 0.15,
+          "output": 0.19999999999999998,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -25340,8 +25323,8 @@
       "listedAt": "2026-10-17",
       "prices": [
         {
-          "input": 0.045,
-          "output": 0.25,
+          "input": 0.15,
+          "output": 0.6,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -26579,6 +26562,12 @@
       "listedAt": "2026-09-10",
       "prices": [
         {
+          "input": 0.1446,
+          "output": 0.5784,
+          "vendor": "resetdata",
+          "mode": "standard"
+        },
+        {
           "input": 0.33,
           "output": 1.3,
           "vendor": "lyceum",
@@ -26665,8 +26654,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.049999999999999996,
-          "output": 0.48,
+          "input": 0.15,
+          "output": 0.19999999999999998,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -26764,6 +26753,12 @@
           "input": 0.3,
           "output": 1.2,
           "vendor": "huawei_maas",
+          "mode": "standard"
+        },
+        {
+          "input": 0.1446,
+          "output": 0.5784,
+          "vendor": "resetdata",
           "mode": "standard"
         },
         {
@@ -27473,8 +27468,8 @@
       "listedAt": "2026-12-01",
       "prices": [
         {
-          "input": 0.765,
-          "output": 2.3850000000000002,
+          "input": 0.6375000000000001,
+          "output": 1.9875,
           "vendor": "amazon",
           "mode": "other"
         }
@@ -38668,12 +38663,6 @@
           "mode": "standard"
         },
         {
-          "input": 1.4,
-          "output": 4.4,
-          "vendor": "opencode_go",
-          "mode": "standard"
-        },
-        {
           "input": 0.56,
           "output": 1.76,
           "vendor": "clf_ai_gateway",
@@ -38804,12 +38793,6 @@
           "input": 1.7999999999999998,
           "output": 5.5,
           "vendor": "scaleway",
-          "mode": "standard"
-        },
-        {
-          "input": 1.4,
-          "output": 4.4,
-          "vendor": "opencode_go",
           "mode": "standard"
         },
         {
@@ -38981,12 +38964,6 @@
           "mode": "standard"
         },
         {
-          "input": 1.4,
-          "output": 4.4,
-          "vendor": "opencode_go",
-          "mode": "standard"
-        },
-        {
           "input": 0.56,
           "output": 1.76,
           "vendor": "clf_ai_gateway",
@@ -39137,12 +39114,6 @@
           "input": 1.7999999999999998,
           "output": 5.5,
           "vendor": "scaleway",
-          "mode": "standard"
-        },
-        {
-          "input": 1.4,
-          "output": 4.4,
-          "vendor": "opencode_go",
           "mode": "standard"
         },
         {
@@ -39377,8 +39348,8 @@
       "context": 1310720,
       "prices": [
         {
-          "input": 0.105,
-          "output": 0.33999999999999997,
+          "input": 0.074,
+          "output": 0.24,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -39850,7 +39821,19 @@
         {
           "input": 1.4,
           "output": 4.4,
+          "vendor": "zai",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
           "vendor": "tencent",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "opencode_go",
           "mode": "standard"
         }
       ],
@@ -47523,8 +47506,8 @@
       "context": 1050000,
       "prices": [
         {
-          "input": 5,
-          "output": 30,
+          "input": 5.5,
+          "output": 33,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -47544,6 +47527,12 @@
           "input": 4,
           "output": 20,
           "vendor": "github_copilot",
+          "mode": "standard"
+        },
+        {
+          "input": 5,
+          "output": 30,
+          "vendor": "openai",
           "mode": "standard"
         },
         {
@@ -47644,8 +47633,8 @@
           "mode": "standard"
         },
         {
-          "input": 5,
-          "output": 30,
+          "input": 5.5,
+          "output": 33,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -47665,6 +47654,12 @@
           "input": 4,
           "output": 20,
           "vendor": "github_copilot",
+          "mode": "standard"
+        },
+        {
+          "input": 5,
+          "output": 30,
+          "vendor": "openai",
           "mode": "standard"
         },
         {
@@ -51434,12 +51429,6 @@
           "mode": "standard"
         },
         {
-          "input": 0.14,
-          "output": 0.58,
-          "vendor": "opencode_go",
-          "mode": "standard"
-        },
-        {
           "input": 0.15940000000000001,
           "output": 0.6576,
           "vendor": "kyma",
@@ -51478,12 +51467,6 @@
           "input": 0.1562,
           "output": 0.6248,
           "vendor": "aihubmix",
-          "mode": "standard"
-        },
-        {
-          "input": 0.14,
-          "output": 0.58,
-          "vendor": "opencode_go",
           "mode": "standard"
         },
         {
@@ -51532,6 +51515,12 @@
           "output": 1.2505,
           "vendor": "tencent",
           "mode": "standard"
+        },
+        {
+          "input": 0.834,
+          "output": 2.501,
+          "vendor": "opencode_go",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -51547,6 +51536,12 @@
           "input": 0.07,
           "output": 0.28099999999999997,
           "vendor": "tencent",
+          "mode": "standard"
+        },
+        {
+          "input": 0.07,
+          "output": 0.28099999999999997,
+          "vendor": "opencode_go",
           "mode": "standard"
         }
       ],
@@ -51575,12 +51570,6 @@
           "input": 0.845,
           "output": 2.5349999999999997,
           "vendor": "aihubmix",
-          "mode": "standard"
-        },
-        {
-          "input": 0.834,
-          "output": 2.501,
-          "vendor": "opencode_go",
           "mode": "standard"
         },
         {
@@ -52347,8 +52336,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 1.25,
-          "output": 5.0625,
+          "input": 1.2,
+          "output": 5,
           "vendor": "thinkingmachines",
           "mode": "standard"
         }
@@ -52553,8 +52542,8 @@
       "context": 524288,
       "prices": [
         {
-          "input": 1.25,
-          "output": 5.0625,
+          "input": 1.2,
+          "output": 5,
           "vendor": "thinkingmachines",
           "mode": "standard"
         },
@@ -52587,8 +52576,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 1.25,
-          "output": 5.0625,
+          "input": 1.2,
+          "output": 5,
           "vendor": "thinkingmachines",
           "mode": "standard"
         },
@@ -53861,12 +53850,6 @@
           "mode": "standard"
         },
         {
-          "input": 0.95,
-          "output": 4,
-          "vendor": "opencode_go",
-          "mode": "standard"
-        },
-        {
           "input": 0.38,
           "output": 1.5999999999999999,
           "vendor": "clf_ai_gateway",
@@ -54013,8 +53996,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.192,
-          "output": 15.9,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "moonshotai",
           "mode": "standard"
         },
@@ -54150,8 +54133,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.192,
-          "output": 15.9,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "moonshotai",
           "mode": "standard"
         },
@@ -55779,28 +55762,22 @@
           "output": 3.0984,
           "vendor": "aihubmix",
           "mode": "standard"
-        },
-        {
-          "input": 0.3,
-          "output": 1.2,
-          "vendor": "opencode_go",
-          "mode": "standard"
         }
       ],
       "benchmarks": [],
       "listedAt": "2026-07-20"
     },
     {
-      "id": "longcat-2.5-preview-free",
-      "firstSeen": "2026-10-25T11:23:24.948Z",
-      "name": "opencode_go/longcat-2.5-preview-free",
+      "id": "longcat-2.5",
+      "firstSeen": "2026-12-12T22:06:00.209Z",
+      "name": "opencode_go/longcat-2.5",
       "context": 1000000,
       "prices": [
         {
-          "input": 0,
-          "output": 0,
+          "input": 0.3,
+          "output": 1.2,
           "vendor": "opencode_go",
-          "mode": "free"
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -56280,12 +56257,6 @@
           "input": 0.7746,
           "output": 3.0984,
           "vendor": "aihubmix",
-          "mode": "standard"
-        },
-        {
-          "input": 0.3,
-          "output": 1.2,
-          "vendor": "opencode_go",
           "mode": "standard"
         }
       ],
@@ -58924,12 +58895,6 @@
       "context": 1050000,
       "prices": [
         {
-          "input": 0.14,
-          "output": 0.28,
-          "vendor": "opencode_go",
-          "mode": "standard"
-        },
-        {
           "input": 0.18589999999999998,
           "output": 0.37179999999999996,
           "vendor": "kyma",
@@ -58960,9 +58925,21 @@
       "context": 1050000,
       "prices": [
         {
-          "input": 0.435,
-          "output": 0.87,
-          "vendor": "opencode_go",
+          "input": 0.522,
+          "output": 1.044,
+          "vendor": "novita",
+          "mode": "standard"
+        },
+        {
+          "input": 1,
+          "output": 3,
+          "vendor": "deepinfra",
+          "mode": "standard"
+        },
+        {
+          "input": 0.3045,
+          "output": 0.609,
+          "vendor": "gmi",
           "mode": "standard"
         }
       ],
@@ -59876,6 +59853,12 @@
           "input": 0.7999999999999999,
           "output": 3.1,
           "vendor": "tencent",
+          "mode": "standard"
+        },
+        {
+          "input": 0.7999999999999999,
+          "output": 3.1,
+          "vendor": "opencode_go",
           "mode": "standard"
         }
       ],
@@ -63716,8 +63699,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.192,
-          "output": 15.9,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "moonshotai",
           "mode": "standard"
         },
@@ -70843,8 +70826,8 @@
           "mode": "standard"
         },
         {
-          "input": 5,
-          "output": 30,
+          "input": 5.5,
+          "output": 33,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -70864,6 +70847,12 @@
           "input": 4,
           "output": 20,
           "vendor": "github_copilot",
+          "mode": "standard"
+        },
+        {
+          "input": 5,
+          "output": 30,
+          "vendor": "openai",
           "mode": "standard"
         },
         {
@@ -76962,8 +76951,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.04,
-          "output": 1.35,
+          "input": 0.06,
+          "output": 1.96,
           "vendor": "qwen",
           "mode": "standard"
         },
@@ -78802,8 +78791,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.116,
-          "output": 0.872,
+          "input": 0.12,
+          "output": 0.8999999999999999,
           "vendor": "qwen",
           "mode": "standard"
         },
@@ -79278,8 +79267,8 @@
       "context": 1000000,
       "prices": [
         {
-          "input": 0.04,
-          "output": 1.35,
+          "input": 0.06,
+          "output": 1.96,
           "vendor": "qwen",
           "mode": "standard"
         },
@@ -79396,8 +79385,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.04,
-          "output": 1.35,
+          "input": 0.06,
+          "output": 1.96,
           "vendor": "qwen",
           "mode": "standard"
         },
@@ -79445,8 +79434,8 @@
       "context": 1000000,
       "prices": [
         {
-          "input": 0.113,
-          "output": 0.382,
+          "input": 0.15,
+          "output": 0.47,
           "vendor": "qwen",
           "mode": "standard"
         },
@@ -79646,6 +79635,21 @@
       "listedAt": "2026-09-21"
     },
     {
+      "id": "qwen38-27b",
+      "firstSeen": "2026-12-12T22:06:00.209Z",
+      "name": "sarvam/qwen38-27b",
+      "context": 262144,
+      "prices": [
+        {
+          "input": 0.1914893617,
+          "output": 2.446808511,
+          "vendor": "sarvam",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "qwen3p7-plus",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "fireworks_ai/qwen3p7-plus",
@@ -79699,8 +79703,8 @@
       "listedAt": "2026-12-04",
       "prices": [
         {
-          "input": 0.039,
-          "output": 0.29,
+          "input": 0.029,
+          "output": 0.175,
           "vendor": "qwen",
           "mode": "other"
         }
@@ -79724,6 +79728,12 @@
           "input": 1.5,
           "output": 4.5,
           "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 1.5,
+          "output": 4.5,
+          "vendor": "opencode_go",
           "mode": "standard"
         }
       ],
@@ -82192,6 +82202,12 @@
           "output": 2.7,
           "vendor": "stepfun",
           "mode": "standard"
+        },
+        {
+          "input": 1,
+          "output": 2.7,
+          "vendor": "opencode_go",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -82207,12 +82223,6 @@
           "input": 1,
           "output": 2.7,
           "vendor": "hyperbolic",
-          "mode": "standard"
-        },
-        {
-          "input": 1,
-          "output": 2.7,
-          "vendor": "opencode_go",
           "mode": "standard"
         },
         {
@@ -82362,13 +82372,13 @@
         {
           "input": 1,
           "output": 2.7,
-          "vendor": "hyperbolic",
+          "vendor": "opencode_go",
           "mode": "standard"
         },
         {
           "input": 1,
           "output": 2.7,
-          "vendor": "opencode_go",
+          "vendor": "hyperbolic",
           "mode": "standard"
         },
         {
@@ -82407,6 +82417,21 @@
           "input": 0,
           "output": 0,
           "vendor": "strands_decider",
+          "mode": "free"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "subq-savant-1.4-free",
+      "firstSeen": "2026-12-12T22:06:00.209Z",
+      "name": "opencode_go/subq-savant-1.4-free",
+      "context": 4194304,
+      "prices": [
+        {
+          "input": 0,
+          "output": 0,
+          "vendor": "opencode_go",
           "mode": "free"
         }
       ],
@@ -83222,8 +83247,8 @@
       "listedAt": "2026-07-17",
       "prices": [
         {
-          "input": 1.25,
-          "output": 5.0625,
+          "input": 1.2,
+          "output": 5,
           "vendor": "thinkingmachines",
           "mode": "standard"
         },
@@ -83256,8 +83281,8 @@
       "listedAt": "2026-07-17",
       "prices": [
         {
-          "input": 1.25,
-          "output": 5.0625,
+          "input": 1.2,
+          "output": 5,
           "vendor": "thinkingmachines",
           "mode": "standard"
         },
@@ -90587,12 +90612,6 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.14,
-          "output": 0.28,
-          "vendor": "opencode_go",
-          "mode": "standard"
-        },
-        {
           "input": 0.18589999999999998,
           "output": 0.37179999999999996,
           "vendor": "kyma",
@@ -90626,12 +90645,6 @@
       "name": "openrouter/xiaomi/mimo-v2.5-pro",
       "context": 1048576,
       "prices": [
-        {
-          "input": 0.435,
-          "output": 0.87,
-          "vendor": "opencode_go",
-          "mode": "standard"
-        },
         {
           "input": 0.522,
           "output": 1.044,
@@ -91487,12 +91500,6 @@
           "mode": "standard"
         },
         {
-          "input": 1.4,
-          "output": 4.4,
-          "vendor": "opencode_go",
-          "mode": "standard"
-        },
-        {
           "input": 0.56,
           "output": 1.76,
           "vendor": "clf_ai_gateway",
@@ -91644,12 +91651,6 @@
           "input": 1.7999999999999998,
           "output": 5.5,
           "vendor": "scaleway",
-          "mode": "standard"
-        },
-        {
-          "input": 1.4,
-          "output": 4.4,
-          "vendor": "opencode_go",
           "mode": "standard"
         },
         {
@@ -91807,12 +91808,6 @@
           "mode": "standard"
         },
         {
-          "input": 1.4,
-          "output": 4.4,
-          "vendor": "opencode_go",
-          "mode": "standard"
-        },
-        {
           "input": 0.56,
           "output": 1.76,
           "vendor": "clf_ai_gateway",
@@ -91960,8 +91955,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.105,
-          "output": 0.33999999999999997,
+          "input": 0.074,
+          "output": 0.24,
           "vendor": "z-ai",
           "mode": "standard"
         },
