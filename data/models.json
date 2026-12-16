@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-15T01:33:31.753Z",
+  "generatedAt": "2026-12-16T02:16:54.176Z",
   "sources": [
     {
       "name": "OpenRouter",
       "url": "https://openrouter.ai/api/v1/models",
       "ok": true,
-      "records": 469
+      "records": 473
     },
     {
       "name": "LiteLLM",
       "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
       "ok": true,
-      "records": 5120
+      "records": 5149
     },
     {
       "name": "arena.ai coding leaderboard",
@@ -22,9 +22,33 @@
     }
   ],
   "newModels": [
-    "deepseek-v4.1-flash-1214",
-    "glm-5.3:free",
-    "glm-latest:free"
+    "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+    "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot",
+    "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast",
+    "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us",
+    "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot",
+    "databricks-deepseek-v4-1-flash-1017-fast",
+    "databricks-deepseek-v4-1-flash-1214",
+    "deepseek-ai/deepseek-v4.1-flash-1214",
+    "deepseek-v4-1-flash-1214",
+    "deepseek-v4.1-flash-1214:batch",
+    "deepseek/deepseek-v4.1-flash-1214",
+    "fw-kimi-k3.1-pro",
+    "gemini-decision-2",
+    "glm-5-4",
+    "google/gemini-transcribe-1",
+    "gpt-6-luna-healthcare",
+    "gpt-6.1-terra-healthcare",
+    "gpt-6.3-astra-healthcare",
+    "in.anthropic.claude-haiku-5-5",
+    "juice-1",
+    "lyria-4",
+    "minimax-m4-highspeed",
+    "muse-ember-1-1",
+    "openai.gpt-6.3-astra",
+    "qwen-audio-3-1-understanding",
+    "system.ai.gpt-6-3-astra",
+    "toolcall-fast:free"
   ],
   "models": [
     {
@@ -684,8 +708,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.09999999999999999,
-          "output": 0.39999999999999997,
+          "input": 0.3,
+          "output": 1.2,
           "vendor": "~deepseek",
           "mode": "standard"
         }
@@ -700,8 +724,8 @@
       "listedAt": "2026-09-14",
       "prices": [
         {
-          "input": 0.55,
-          "output": 2,
+          "input": 1.32,
+          "output": 3.9600000000000004,
           "vendor": "~deepseek",
           "mode": "standard"
         }
@@ -938,8 +962,8 @@
       "listedAt": "2026-04-27",
       "prices": [
         {
-          "input": 1.5,
-          "output": 7.5,
+          "input": 0.192,
+          "output": 15.9,
           "vendor": "~moonshotai",
           "mode": "standard"
         }
@@ -1065,8 +1089,8 @@
       "listedAt": "2026-08-27",
       "prices": [
         {
-          "input": 0.041999999999999996,
-          "output": 0.184,
+          "input": 0.074,
+          "output": 0.24,
           "vendor": "~z-ai",
           "mode": "standard"
         }
@@ -1998,6 +2022,21 @@
         {
           "input": 0.44999999999999996,
           "output": 1.7999999999999998,
+          "vendor": "fireworks_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1214",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 0.15,
+          "output": 0.6,
           "vendor": "fireworks_ai",
           "mode": "standard"
         }
@@ -5613,6 +5652,66 @@
         {
           "input": 0.22499999999999998,
           "output": 0.8999999999999999,
+          "vendor": "fireworks_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 0.075,
+          "output": 0.3,
+          "vendor": "fireworks_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 0.375,
+          "output": 1.5,
+          "vendor": "fireworks_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-us",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 0.1875,
+          "output": 0.75,
+          "vendor": "fireworks_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 0.09375,
+          "output": 0.375,
           "vendor": "fireworks_ai",
           "mode": "standard"
         }
@@ -15044,8 +15143,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.63,
-          "output": 3.13,
+          "input": 0.55,
+          "output": 2.75,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -15066,8 +15165,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.39999999999999997,
-          "output": 2.4,
+          "input": 0.55,
+          "output": 3.3000000000000003,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -15082,8 +15181,8 @@
       "listedAt": "2026-03-10",
       "prices": [
         {
-          "input": 0.31,
-          "output": 2.5,
+          "input": 0.27,
+          "output": 2.1500000000000004,
           "vendor": "empiriolabs",
           "mode": "standard"
         },
@@ -15110,8 +15209,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.12,
-          "output": 0.5,
+          "input": 0.11,
+          "output": 0.44,
           "vendor": "empiriolabs",
           "mode": "standard"
         },
@@ -20657,6 +20756,36 @@
       "benchmarks": []
     },
     {
+      "id": "databricks-deepseek-v4-1-flash-1017-fast",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "databricks/databricks-deepseek-v4-1-flash-1017-fast",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 0.59997,
+          "output": 2.40002,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "databricks-deepseek-v4-1-flash-1214",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "databricks/databricks-deepseek-v4-1-flash-1214",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "databricks-deepseek-v4-flash-0731",
       "firstSeen": "2026-09-02T08:20:57.544Z",
       "name": "databricks/databricks-deepseek-v4-flash-0731",
@@ -22767,6 +22896,22 @@
       "benchmarks": []
     },
     {
+      "id": "deepseek-ai/deepseek-v4.1-flash-1214",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "context": 1048576,
+      "listedAt": "2026-12-14",
+      "prices": [
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "baseten",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "deepseek-ai/deepseek-v4.1-flash-fast",
       "firstSeen": "2026-09-30T12:31:54.236Z",
       "name": "baseten/deepseek-ai/DeepSeek-V4.1-Flash-Fast",
@@ -22803,8 +22948,8 @@
       "context": 163840,
       "prices": [
         {
-          "input": 0.32,
-          "output": 0.8899999999999999,
+          "input": 0.2574,
+          "output": 1.0287,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -22976,8 +23121,8 @@
       "listedAt": "2026-09-14",
       "prices": [
         {
-          "input": 0.09999999999999999,
-          "output": 0.39999999999999997,
+          "input": 0.3,
+          "output": 1.2,
           "vendor": "~deepseek",
           "mode": "standard"
         }
@@ -23023,8 +23168,8 @@
       "listedAt": "2026-09-14",
       "prices": [
         {
-          "input": 0.55,
-          "output": 2,
+          "input": 1.32,
+          "output": 3.9600000000000004,
           "vendor": "~deepseek",
           "mode": "standard"
         }
@@ -23679,6 +23824,22 @@
       "benchmarks": []
     },
     {
+      "id": "deepseek-v4-1-flash-1214",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "empiriolabs/deepseek-v4-1-flash-1214",
+      "context": 1048576,
+      "listedAt": "2026-12-14",
+      "prices": [
+        {
+          "input": 0.11249999999999999,
+          "output": 0.44999999999999996,
+          "vendor": "empiriolabs",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "deepseek-v4-flash",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "DeepSeek: DeepSeek V4 Flash 0423",
@@ -23839,8 +24000,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.424,
-          "output": 1.272,
+          "input": 0.44,
+          "output": 1.32,
           "vendor": "empiriolabs",
           "mode": "standard"
         },
@@ -23980,8 +24141,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.424,
-          "output": 1.272,
+          "input": 0.44,
+          "output": 1.32,
           "vendor": "empiriolabs",
           "mode": "standard"
         },
@@ -24020,8 +24181,8 @@
       "listedAt": "2026-07-31",
       "prices": [
         {
-          "input": 0.44,
-          "output": 1.32,
+          "input": 0.48,
+          "output": 1.44,
           "vendor": "empiriolabs",
           "mode": "other"
         }
@@ -24545,8 +24706,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.71839,
-          "output": 1.5012999999999999,
+          "input": 0.57136,
+          "output": 1.5451000000000001,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24617,8 +24778,8 @@
           "mode": "standard"
         },
         {
-          "input": 1.6500000000000001,
-          "output": 3.3000000000000003,
+          "input": 1.74,
+          "output": 3.48,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -24646,8 +24807,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.55,
-          "output": 2,
+          "input": 1.32,
+          "output": 3.9600000000000004,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24758,8 +24919,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.55,
-          "output": 2,
+          "input": 1.32,
+          "output": 3.9600000000000004,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24900,8 +25061,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.71839,
-          "output": 1.5012999999999999,
+          "input": 0.57136,
+          "output": 1.5451000000000001,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -24972,8 +25133,8 @@
           "mode": "standard"
         },
         {
-          "input": 1.6500000000000001,
-          "output": 3.3000000000000003,
+          "input": 1.74,
+          "output": 3.48,
           "vendor": "empiriolabs",
           "mode": "standard"
         },
@@ -25049,8 +25210,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.71839,
-          "output": 1.5012999999999999,
+          "input": 0.57136,
+          "output": 1.5451000000000001,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -25121,8 +25282,8 @@
           "mode": "standard"
         },
         {
-          "input": 1.6500000000000001,
-          "output": 3.3000000000000003,
+          "input": 1.74,
+          "output": 3.48,
           "vendor": "empiriolabs",
           "mode": "standard"
         },
@@ -25163,8 +25324,8 @@
       "listedAt": "2026-04-24",
       "prices": [
         {
-          "input": 2.4,
-          "output": 4.8,
+          "input": 2.5500000000000003,
+          "output": 5.1000000000000005,
           "vendor": "empiriolabs",
           "mode": "other"
         }
@@ -25179,8 +25340,8 @@
       "listedAt": "2026-04-24",
       "prices": [
         {
-          "input": 1.6500000000000001,
-          "output": 3.3009999999999997,
+          "input": 1.7,
+          "output": 3.4,
           "vendor": "empiriolabs",
           "mode": "other"
         }
@@ -25195,8 +25356,8 @@
       "listedAt": "2026-04-24",
       "prices": [
         {
-          "input": 2.4,
-          "output": 4.8,
+          "input": 2.5500000000000003,
+          "output": 5.1000000000000005,
           "vendor": "empiriolabs",
           "mode": "other"
         }
@@ -25419,10 +25580,26 @@
       "listedAt": "2026-12-14",
       "prices": [
         {
-          "input": 0.09999999999999999,
-          "output": 0.39999999999999997,
+          "input": 0.3,
+          "output": 1.2,
           "vendor": "deepseek",
           "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214:batch",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "context": 1048576,
+      "listedAt": "2026-12-14",
+      "prices": [
+        {
+          "input": 0.049999999999999996,
+          "output": 0.19999999999999998,
+          "vendor": "deepseek",
+          "mode": "batch"
         }
       ],
       "benchmarks": []
@@ -25650,8 +25827,8 @@
       "context": 65536,
       "prices": [
         {
-          "input": 0.32,
-          "output": 0.8899999999999999,
+          "input": 0.2574,
+          "output": 1.0287,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -26166,8 +26343,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.424,
-          "output": 1.272,
+          "input": 0.44,
+          "output": 1.32,
           "vendor": "empiriolabs",
           "mode": "standard"
         },
@@ -26308,8 +26485,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.424,
-          "output": 1.272,
+          "input": 0.44,
+          "output": 1.32,
           "vendor": "empiriolabs",
           "mode": "standard"
         },
@@ -26502,8 +26679,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.55,
-          "output": 2,
+          "input": 1.32,
+          "output": 3.9600000000000004,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -26598,6 +26775,22 @@
       "name": "lyceum/deepseek/deepseek-v4.1-flash-1017",
       "context": 1048576,
       "listedAt": "2026-10-17",
+      "prices": [
+        {
+          "input": 0.33,
+          "output": 1.3,
+          "vendor": "lyceum",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "lyceum/deepseek/deepseek-v4.1-flash-1214",
+      "context": 1048576,
+      "listedAt": "2026-12-14",
       "prices": [
         {
           "input": 0.33,
@@ -34348,8 +34541,8 @@
       "context": 1000000,
       "prices": [
         {
-          "input": 7.5,
-          "output": 45,
+          "input": 5,
+          "output": 30,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -34652,6 +34845,21 @@
         {
           "input": 3,
           "output": 15,
+          "vendor": "azure_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "fw-kimi-k3.1-pro",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "azure_ai/FW-Kimi-K3.1-Pro",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 2.5,
+          "output": 12.5,
           "vendor": "azure_ai",
           "mode": "standard"
         }
@@ -36923,6 +37131,27 @@
       "benchmarks": []
     },
     {
+      "id": "gemini-decision-2",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "vertex_ai/gemini-decision-2",
+      "context": 262144,
+      "prices": [
+        {
+          "input": 0.09999999999999999,
+          "output": 0,
+          "vendor": "vertex_ai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.09999999999999999,
+          "output": 0,
+          "vendor": "gemini",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "gemini-embedding-001",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "gemini-embedding-001",
@@ -38286,8 +38515,8 @@
       "context": 204800,
       "prices": [
         {
-          "input": 0.6,
-          "output": 2.2,
+          "input": 0.39999999999999997,
+          "output": 1.75,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -38413,8 +38642,8 @@
       "listedAt": "2026-04-07",
       "prices": [
         {
-          "input": 0.8250000000000001,
-          "output": 3.3009999999999997,
+          "input": 0.9900000000000001,
+          "output": 3.8,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -38451,8 +38680,8 @@
       "listedAt": "2026-06-16",
       "prices": [
         {
-          "input": 1.1,
-          "output": 3.851,
+          "input": 1.2,
+          "output": 4.1,
           "vendor": "empiriolabs",
           "mode": "other"
         }
@@ -38467,8 +38696,8 @@
       "listedAt": "2026-06-16",
       "prices": [
         {
-          "input": 1.4,
-          "output": 4.4,
+          "input": 1.5,
+          "output": 4.7,
           "vendor": "empiriolabs",
           "mode": "other"
         }
@@ -38501,6 +38730,22 @@
         {
           "input": 0.075,
           "output": 0.25,
+          "vendor": "empiriolabs",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "glm-5-4",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "empiriolabs/glm-5-4",
+      "context": 1048576,
+      "listedAt": "2026-12-02",
+      "prices": [
+        {
+          "input": 1.4,
+          "output": 4.4,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -38562,8 +38807,8 @@
       "context": 204800,
       "prices": [
         {
-          "input": 1.4,
-          "output": 4.4,
+          "input": 0.9393999999999999,
+          "output": 2.9524,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -39376,8 +39621,8 @@
       "context": 1310720,
       "prices": [
         {
-          "input": 0.041999999999999996,
-          "output": 0.184,
+          "input": 0.074,
+          "output": 0.24,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -40083,8 +40328,8 @@
       "listedAt": "2026-08-27",
       "prices": [
         {
-          "input": 0.041999999999999996,
-          "output": 0.184,
+          "input": 0.074,
+          "output": 0.24,
           "vendor": "~z-ai",
           "mode": "standard"
         }
@@ -42762,6 +43007,20 @@
           "input": 1.5,
           "output": 7.5,
           "vendor": "vertex_ai-language-models",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "google/gemini-transcribe-1",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "replicate/google/gemini-transcribe-1",
+      "prices": [
+        {
+          "input": 1.25,
+          "output": 7.5,
+          "vendor": "replicate",
           "mode": "standard"
         }
       ],
@@ -48250,6 +48509,21 @@
       "benchmarks": []
     },
     {
+      "id": "gpt-6-luna-healthcare",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "gpt-6-luna-healthcare",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 0.09999999999999999,
+          "output": 0.5,
+          "vendor": "openai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "gpt-6-luna-pro",
       "firstSeen": "2026-09-23T11:33:17.417Z",
       "name": "OpenAI: GPT-6 Luna Pro",
@@ -48564,6 +48838,21 @@
       "benchmarks": []
     },
     {
+      "id": "gpt-6.1-terra-healthcare",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "gpt-6.1-terra-healthcare",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 1,
+          "output": 5,
+          "vendor": "openai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "gpt-6.1-terra-pro",
       "firstSeen": "2026-10-27T12:08:05.945Z",
       "name": "OpenAI: GPT-6.1 Terra Pro",
@@ -48826,6 +49115,27 @@
       "name": "OpenAI: GPT-6.3 Astra",
       "context": 1050000,
       "listedAt": "2026-12-11",
+      "prices": [
+        {
+          "input": 8,
+          "output": 40,
+          "vendor": "openai",
+          "mode": "standard"
+        },
+        {
+          "input": 8,
+          "output": 40,
+          "vendor": "github_copilot",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "gpt-6.3-astra-healthcare",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "gpt-6.3-astra-healthcare",
+      "context": 922000,
       "prices": [
         {
           "input": 8,
@@ -52109,6 +52419,21 @@
       "benchmarks": []
     },
     {
+      "id": "in.anthropic.claude-haiku-5-5",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "in.anthropic.claude-haiku-5-5",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 0.11,
+          "output": 0.55,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "in.anthropic.claude-opus-5",
       "firstSeen": "2026-11-18T15:36:33.304Z",
       "name": "in.anthropic.claude-opus-5",
@@ -52313,38 +52638,6 @@
       "benchmarks": []
     },
     {
-      "id": "inclusionai/ling-3.0-flash-vl",
-      "firstSeen": "2026-09-18T11:11:35.916Z",
-      "name": "openrouter/inclusionai/ling-3.0-flash-vl",
-      "context": 131072,
-      "listedAt": "2026-09-10",
-      "prices": [
-        {
-          "input": 0.06,
-          "output": 0.18,
-          "vendor": "inclusionai",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
-      "id": "inclusionai/ling-3.0-flash-vl:free",
-      "firstSeen": "2026-09-18T11:11:35.916Z",
-      "name": "openrouter/inclusionai/ling-3.0-flash-vl:free",
-      "context": 262144,
-      "listedAt": "2026-09-10",
-      "prices": [
-        {
-          "input": 0.06,
-          "output": 0.18,
-          "vendor": "inclusionai",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
       "id": "inference-net/schematron-v2-small",
       "firstSeen": "2026-09-18T11:11:35.916Z",
       "name": "openrouter/inference-net/schematron-v2-small",
@@ -52487,8 +52780,8 @@
       "listedAt": "2026-11-09",
       "prices": [
         {
-          "input": 0.3,
-          "output": 1,
+          "input": 0.15,
+          "output": 0.5,
           "vendor": "thinkingmachines",
           "mode": "standard"
         }
@@ -52503,8 +52796,8 @@
       "listedAt": "2026-11-09",
       "prices": [
         {
-          "input": 0.3,
-          "output": 1,
+          "input": 0.15,
+          "output": 0.5,
           "vendor": "thinkingmachines",
           "mode": "standard"
         },
@@ -53343,6 +53636,22 @@
       "benchmarks": []
     },
     {
+      "id": "juice-1",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "MagicPath: Juice 1",
+      "context": 32000,
+      "listedAt": "2026-12-15",
+      "prices": [
+        {
+          "input": 4,
+          "output": 22,
+          "vendor": "juice",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "kat-coder-pro-v1",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "kat-coder-pro-v1",
@@ -53479,8 +53788,8 @@
       "listedAt": "2026-04-20",
       "prices": [
         {
-          "input": 0.8939,
-          "output": 3.7131000000000003,
+          "input": 0.95,
+          "output": 4,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -53526,8 +53835,8 @@
       "listedAt": "2026-06-12",
       "prices": [
         {
-          "input": 0.8939,
-          "output": 3.7131000000000003,
+          "input": 0.9299999999999999,
+          "output": 3.9,
           "vendor": "empiriolabs",
           "mode": "other"
         }
@@ -54044,8 +54353,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 1.5,
-          "output": 7.5,
+          "input": 0.192,
+          "output": 15.9,
           "vendor": "moonshotai",
           "mode": "standard"
         },
@@ -54181,8 +54490,8 @@
           "mode": "standard"
         },
         {
-          "input": 1.5,
-          "output": 7.5,
+          "input": 0.192,
+          "output": 15.9,
           "vendor": "moonshotai",
           "mode": "standard"
         },
@@ -54438,6 +54747,12 @@
           "output": 11.5,
           "vendor": "azure_ai",
           "mode": "standard"
+        },
+        {
+          "input": 2,
+          "output": 10,
+          "vendor": "github_copilot",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -54486,8 +54801,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 1.5,
-          "output": 7.5,
+          "input": 0.192,
+          "output": 15.9,
           "vendor": "~moonshotai",
           "mode": "standard"
         }
@@ -54502,8 +54817,8 @@
       "context": 131072,
       "prices": [
         {
-          "input": 1.5,
-          "output": 7.5,
+          "input": 0.192,
+          "output": 15.9,
           "vendor": "~moonshotai",
           "mode": "standard"
         }
@@ -54518,8 +54833,8 @@
       "context": 32768,
       "prices": [
         {
-          "input": 1.5,
-          "output": 7.5,
+          "input": 0.192,
+          "output": 15.9,
           "vendor": "~moonshotai",
           "mode": "standard"
         }
@@ -54534,8 +54849,8 @@
       "context": 8192,
       "prices": [
         {
-          "input": 1.5,
-          "output": 7.5,
+          "input": 0.192,
+          "output": 15.9,
           "vendor": "~moonshotai",
           "mode": "standard"
         }
@@ -54566,8 +54881,8 @@
       "context": 131072,
       "prices": [
         {
-          "input": 1.5,
-          "output": 7.5,
+          "input": 0.192,
+          "output": 15.9,
           "vendor": "~moonshotai",
           "mode": "standard"
         }
@@ -54835,38 +55150,6 @@
       "listedAt": "2026-07-23"
     },
     {
-      "id": "ling-3.0-flash-vl",
-      "firstSeen": "2026-09-12T10:43:32.326Z",
-      "name": "inclusionAI: Ling 3.0 Flash VL",
-      "context": 131072,
-      "listedAt": "2026-09-10",
-      "prices": [
-        {
-          "input": 0.06,
-          "output": 0.18,
-          "vendor": "inclusionai",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
-      "id": "ling-3.0-flash-vl:free",
-      "firstSeen": "2026-09-11T11:18:25.121Z",
-      "name": "inclusionAI: Ling 3.0 Flash VL (free)",
-      "context": 262144,
-      "listedAt": "2026-09-10",
-      "prices": [
-        {
-          "input": 0.06,
-          "output": 0.18,
-          "vendor": "inclusionai",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
       "id": "ling-3.1-flash",
       "firstSeen": "2026-10-03T11:37:28.178Z",
       "name": "inclusionAI: Ling 3.1 Flash",
@@ -54874,8 +55157,8 @@
       "listedAt": "2026-10-02",
       "prices": [
         {
-          "input": 0.3,
-          "output": 0.8999999999999999,
+          "input": 0.075,
+          "output": 0.22499999999999998,
           "vendor": "inclusionai",
           "mode": "standard"
         }
@@ -55937,6 +56220,28 @@
       "name": "gemini/lyria-3.5-pro-preview",
       "context": 131072,
       "prices": [
+        {
+          "input": 0,
+          "output": 0,
+          "vendor": "gemini",
+          "mode": "free"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "lyria-4",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "Google: Lyria 4",
+      "context": 1048576,
+      "listedAt": "2026-12-15",
+      "prices": [
+        {
+          "input": 0,
+          "output": 0,
+          "vendor": "google",
+          "mode": "free"
+        },
         {
           "input": 0,
           "output": 0,
@@ -59209,9 +59514,57 @@
       "listedAt": "2026-03-18",
       "prices": [
         {
-          "input": 0.15,
-          "output": 0.6,
-          "vendor": "empiriolabs",
+          "input": 0.6,
+          "output": 1.7999999999999998,
+          "vendor": "minimax",
+          "mode": "standard"
+        },
+        {
+          "input": 0.6,
+          "output": 2.4,
+          "vendor": "sambanova",
+          "mode": "standard"
+        },
+        {
+          "input": 0.2958,
+          "output": 1.1832,
+          "vendor": "aihubmix",
+          "mode": "standard"
+        },
+        {
+          "input": 0.40499999999999997,
+          "output": 1.6199999999999999,
+          "vendor": "kyma",
+          "mode": "standard"
+        },
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "novita",
+          "mode": "standard"
+        },
+        {
+          "input": 0.25,
+          "output": 1,
+          "vendor": "deepinfra",
+          "mode": "standard"
+        },
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "together_ai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.21,
+          "output": 0.84,
+          "vendor": "gmi",
+          "mode": "standard"
+        },
+        {
+          "input": 0.255,
+          "output": 0.55,
+          "vendor": "pinstripes",
           "mode": "standard"
         }
       ],
@@ -59224,9 +59577,9 @@
       "context": 204800,
       "prices": [
         {
-          "input": 0.3,
-          "output": 1.2,
-          "vendor": "empiriolabs",
+          "input": 0.6,
+          "output": 2.4,
+          "vendor": "novita",
           "mode": "standard"
         }
       ],
@@ -59415,12 +59768,6 @@
       "name": "MiniMax: MiniMax M2.7 (free)",
       "context": 196608,
       "prices": [
-        {
-          "input": 0.15,
-          "output": 0.6,
-          "vendor": "empiriolabs",
-          "mode": "standard"
-        },
         {
           "input": 0.6,
           "output": 1.7999999999999998,
@@ -59892,9 +60239,30 @@
           "mode": "standard"
         },
         {
+          "input": 0.6,
+          "output": 2.325,
+          "vendor": "empiriolabs",
+          "mode": "standard"
+        },
+        {
           "input": 0.7999999999999999,
           "output": 3.1,
           "vendor": "opencode_go",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "minimax-m4-highspeed",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "empiriolabs/minimax-m4-highspeed",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 2,
+          "output": 7.75,
+          "vendor": "empiriolabs",
           "mode": "standard"
         }
       ],
@@ -60080,12 +60448,6 @@
       "context": 196608,
       "listedAt": "2026-03-18",
       "prices": [
-        {
-          "input": 0.15,
-          "output": 0.6,
-          "vendor": "empiriolabs",
-          "mode": "standard"
-        },
         {
           "input": 0.6,
           "output": 1.7999999999999998,
@@ -61684,8 +62046,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.15,
-          "output": 0.6,
+          "input": 0.188,
+          "output": 0.75,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -63735,8 +64097,8 @@
           "mode": "standard"
         },
         {
-          "input": 1.5,
-          "output": 7.5,
+          "input": 0.192,
+          "output": 15.9,
           "vendor": "moonshotai",
           "mode": "standard"
         },
@@ -64242,6 +64604,22 @@
           "input": 0.09999999999999999,
           "output": 0.5,
           "vendor": "meta",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "muse-ember-1-1",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "empiriolabs/muse-ember-1-1",
+      "context": 1048576,
+      "listedAt": "2026-12-08",
+      "prices": [
+        {
+          "input": 0.09,
+          "output": 0.44,
+          "vendor": "empiriolabs",
           "mode": "standard"
         }
       ],
@@ -64772,8 +65150,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.3,
-          "output": 1.2,
+          "input": 0.5,
+          "output": 2.2,
           "vendor": "nvidia",
           "mode": "standard"
         },
@@ -64794,8 +65172,8 @@
       "context": 512288,
       "prices": [
         {
-          "input": 0.3,
-          "output": 1.2,
+          "input": 0.5,
+          "output": 2.2,
           "vendor": "nvidia",
           "mode": "standard"
         },
@@ -65183,8 +65561,8 @@
       "context": 1000000,
       "prices": [
         {
-          "input": 0.38,
-          "output": 3.1599999999999997,
+          "input": 0.36,
+          "output": 3,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -65273,8 +65651,8 @@
       "context": 317319,
       "prices": [
         {
-          "input": 2.4,
-          "output": 9.6,
+          "input": 0.8999999999999999,
+          "output": 3.5999999999999996,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -65647,8 +66025,8 @@
       "listedAt": "2026-06-04",
       "prices": [
         {
-          "input": 0.3,
-          "output": 1.2,
+          "input": 0.5,
+          "output": 2.2,
           "vendor": "nvidia",
           "mode": "standard"
         },
@@ -67228,6 +67606,21 @@
           "input": 2,
           "output": 10,
           "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "openai.gpt-6.3-astra",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "bedrock_mantle/openai.gpt-6.3-astra",
+      "context": 920000,
+      "prices": [
+        {
+          "input": 8.8,
+          "output": 44,
+          "vendor": "bedrock_mantle",
           "mode": "standard"
         }
       ],
@@ -74313,6 +74706,21 @@
       "benchmarks": []
     },
     {
+      "id": "qwen-audio-3-1-understanding",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "empiriolabs/qwen-audio-3-1-understanding",
+      "context": 65536,
+      "prices": [
+        {
+          "input": 1.06,
+          "output": 0.48,
+          "vendor": "empiriolabs",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "qwen-audio-3.1-tts-flash",
       "firstSeen": "2026-10-30T12:51:18.452Z",
       "name": "dashscope/qwen-audio-3.1-tts-flash",
@@ -76461,8 +76869,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.08499999999999999,
-          "output": 0.125,
+          "input": 0.071,
+          "output": 0.10400000000000001,
           "vendor": "qwen",
           "mode": "standard"
         }
@@ -77103,8 +77511,8 @@
       "listedAt": "2026-09-21",
       "prices": [
         {
-          "input": 0.3,
-          "output": 0.94,
+          "input": 0.15,
+          "output": 0.47,
           "vendor": "empiriolabs",
           "mode": "standard"
         },
@@ -77434,8 +77842,8 @@
       "listedAt": "2026-02-25",
       "prices": [
         {
-          "input": 0.11499999999999999,
-          "output": 0.9169999999999999,
+          "input": 0.16999999999999998,
+          "output": 1.35,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -77450,8 +77858,8 @@
       "listedAt": "2026-02-25",
       "prices": [
         {
-          "input": 0.08600000000000001,
-          "output": 0.6880000000000001,
+          "input": 0.13,
+          "output": 1,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -77482,8 +77890,8 @@
       "listedAt": "2026-02-16",
       "prices": [
         {
-          "input": 0.17200000000000001,
-          "output": 1.032,
+          "input": 0.25,
+          "output": 1.5,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -77543,8 +77951,8 @@
       "context": 995904,
       "prices": [
         {
-          "input": 0.029,
-          "output": 0.28700000000000003,
+          "input": 0.032999999999999995,
+          "output": 0.32,
           "vendor": "empiriolabs",
           "mode": "other"
         }
@@ -77558,8 +77966,8 @@
       "context": 196608,
       "prices": [
         {
-          "input": 0.7999999999999999,
-          "output": 4.4,
+          "input": 0.39999999999999997,
+          "output": 2.2,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -77573,8 +77981,8 @@
       "context": 196608,
       "prices": [
         {
-          "input": 2.8,
-          "output": 16.6,
+          "input": 1.4,
+          "output": 8.3,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -77605,8 +78013,8 @@
       "listedAt": "2026-04-27",
       "prices": [
         {
-          "input": 0.11499999999999999,
-          "output": 0.6880000000000001,
+          "input": 0.13,
+          "output": 0.78,
           "vendor": "empiriolabs",
           "mode": "other"
         }
@@ -77621,8 +78029,8 @@
       "listedAt": "2026-04-27",
       "prices": [
         {
-          "input": 0.412564,
-          "output": 2.475384,
+          "input": 0.5,
+          "output": 3,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -77669,8 +78077,8 @@
       "listedAt": "2026-04-27",
       "prices": [
         {
-          "input": 0.165,
-          "output": 0.9900000000000001,
+          "input": 0.185,
+          "output": 1.1,
           "vendor": "empiriolabs",
           "mode": "other"
         }
@@ -77701,8 +78109,8 @@
       "listedAt": "2026-04-02",
       "prices": [
         {
-          "input": 0.27599999999999997,
-          "output": 1.651,
+          "input": 0.31,
+          "output": 1.85,
           "vendor": "empiriolabs",
           "mode": "other"
         }
@@ -77733,8 +78141,8 @@
       "listedAt": "2026-07-27",
       "prices": [
         {
-          "input": 0.028,
-          "output": 0.11,
+          "input": 0.029,
+          "output": 0.12,
           "vendor": "empiriolabs",
           "mode": "other"
         }
@@ -77765,8 +78173,8 @@
       "listedAt": "2026-05-21",
       "prices": [
         {
-          "input": 1.6500000000000001,
-          "output": 4.951,
+          "input": 1.85,
+          "output": 5.5,
           "vendor": "empiriolabs",
           "mode": "other"
         }
@@ -77797,8 +78205,8 @@
       "listedAt": "2026-06-03",
       "prices": [
         {
-          "input": 0.27599999999999997,
-          "output": 1.101,
+          "input": 0.31,
+          "output": 1.25,
           "vendor": "empiriolabs",
           "mode": "other"
         }
@@ -77829,7 +78237,7 @@
       "listedAt": "2026-08-26",
       "prices": [
         {
-          "input": 0.16,
+          "input": 0.15,
           "output": 0.47,
           "vendor": "empiriolabs",
           "mode": "standard"
@@ -77877,8 +78285,8 @@
       "listedAt": "2026-08-03",
       "prices": [
         {
-          "input": 1.6500000000000001,
-          "output": 4.951,
+          "input": 1.7999999999999998,
+          "output": 5.4,
           "vendor": "empiriolabs",
           "mode": "other"
         }
@@ -77893,8 +78301,8 @@
       "listedAt": "2026-09-21",
       "prices": [
         {
-          "input": 0.3,
-          "output": 0.94,
+          "input": 0.15,
+          "output": 0.47,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -78524,7 +78932,7 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.14,
+          "input": 0.15,
           "output": 1,
           "vendor": "qwen",
           "mode": "standard"
@@ -78595,8 +79003,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.08499999999999999,
-          "output": 0.125,
+          "input": 0.071,
+          "output": 0.10400000000000001,
           "vendor": "qwen",
           "mode": "standard"
         }
@@ -78635,8 +79043,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.08499999999999999,
-          "output": 0.125,
+          "input": 0.071,
+          "output": 0.10400000000000001,
           "vendor": "qwen",
           "mode": "standard"
         }
@@ -78821,8 +79229,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.12,
-          "output": 0.8999999999999999,
+          "input": 0.117,
+          "output": 0.878,
           "vendor": "qwen",
           "mode": "standard"
         },
@@ -79514,7 +79922,14 @@
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "qwen3.8-flash-next",
       "maker": "Alibaba",
-      "prices": [],
+      "prices": [
+        {
+          "input": 0.15,
+          "output": 0.5,
+          "vendor": "qwen",
+          "mode": "standard"
+        }
+      ],
       "benchmarks": [
         {
           "name": "arena-code",
@@ -79526,7 +79941,9 @@
             "fetchedAt": "2026-08-28T21:24:06.454Z"
           }
         }
-      ]
+      ],
+      "context": 262144,
+      "listedAt": "2026-12-15"
     },
     {
       "id": "qwen3.8-max",
@@ -79721,6 +80138,12 @@
           "output": 0.144,
           "vendor": "qwen",
           "mode": "standard"
+        },
+        {
+          "input": 0.057,
+          "output": 0.339,
+          "vendor": "empiriolabs",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -79758,6 +80181,12 @@
           "input": 1.5,
           "output": 4.5,
           "vendor": "dashscope",
+          "mode": "standard"
+        },
+        {
+          "input": 1.5,
+          "output": 4.5,
+          "vendor": "empiriolabs",
           "mode": "standard"
         },
         {
@@ -81545,8 +81974,8 @@
       "listedAt": "2026-08-12",
       "prices": [
         {
-          "input": 0.39999999999999997,
-          "output": 2.4,
+          "input": 0.55,
+          "output": 3.3000000000000003,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -81561,8 +81990,8 @@
       "listedAt": "2026-03-10",
       "prices": [
         {
-          "input": 0.31,
-          "output": 2.5,
+          "input": 0.27,
+          "output": 2.1500000000000004,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -81577,8 +82006,8 @@
       "listedAt": "2026-02-26",
       "prices": [
         {
-          "input": 0.12,
-          "output": 0.5,
+          "input": 0.11,
+          "output": 0.44,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -81592,8 +82021,8 @@
       "context": 229096,
       "prices": [
         {
-          "input": 0.63,
-          "output": 3.79,
+          "input": 0.55,
+          "output": 3.3000000000000003,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -81613,8 +82042,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.63,
-          "output": 3.13,
+          "input": 0.55,
+          "output": 2.75,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -81635,8 +82064,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.39999999999999997,
-          "output": 2.4,
+          "input": 0.55,
+          "output": 3.3000000000000003,
           "vendor": "empiriolabs",
           "mode": "standard"
         }
@@ -81907,8 +82336,8 @@
       "listedAt": "2026-11-24",
       "prices": [
         {
-          "input": 0.01,
-          "output": 0.04,
+          "input": 0.03,
+          "output": 0.12,
           "vendor": "upstage",
           "mode": "standard"
         }
@@ -82236,6 +82665,12 @@
         {
           "input": 1,
           "output": 2.7,
+          "vendor": "empiriolabs",
+          "mode": "standard"
+        },
+        {
+          "input": 1,
+          "output": 2.7,
           "vendor": "opencode_go",
           "mode": "standard"
         }
@@ -82397,6 +82832,12 @@
           "input": 1,
           "output": 2.7,
           "vendor": "stepfun",
+          "mode": "standard"
+        },
+        {
+          "input": 1,
+          "output": 2.7,
+          "vendor": "empiriolabs",
           "mode": "standard"
         },
         {
@@ -82676,6 +83117,21 @@
         {
           "input": 1.99997,
           "output": 9.99999,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gpt-6-3-astra",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "databricks/system.ai.gpt-6-3-astra",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 8,
+          "output": 40,
           "vendor": "databricks",
           "mode": "standard"
         }
@@ -83491,6 +83947,22 @@
           "output": 0,
           "vendor": "openrouter",
           "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "toolcall-fast:free",
+      "firstSeen": "2026-12-16T02:16:54.176Z",
+      "name": "ScaleDown: Toolcall Fast (free)",
+      "context": 100000,
+      "listedAt": "2026-12-15",
+      "prices": [
+        {
+          "input": 0,
+          "output": 0,
+          "vendor": "scaledown",
+          "mode": "free"
         }
       ],
       "benchmarks": []
@@ -91203,8 +91675,8 @@
       "context": 202752,
       "prices": [
         {
-          "input": 0.6,
-          "output": 2.2,
+          "input": 0.39999999999999997,
+          "output": 1.75,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -91375,14 +91847,14 @@
       "context": 202752,
       "prices": [
         {
-          "input": 0.8250000000000001,
-          "output": 3.3009999999999997,
+          "input": 0.9900000000000001,
+          "output": 3.8,
           "vendor": "empiriolabs",
           "mode": "standard"
         },
         {
-          "input": 1.4,
-          "output": 4.4,
+          "input": 0.9393999999999999,
+          "output": 2.9524,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -91985,8 +92457,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.041999999999999996,
-          "output": 0.184,
+          "input": 0.074,
+          "output": 0.24,
           "vendor": "z-ai",
           "mode": "standard"
         },
