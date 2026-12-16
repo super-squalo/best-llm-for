@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:16:59.310Z",
+  "generatedAt": "2026-12-16T17:11:00.709Z",
   "humans": [
     {
       "benchmark": "GPQA-Diamond",
@@ -6578,8 +6578,8 @@
       ],
       "maker": "DeepSeek",
       "listedAt": "2026-08-12",
-      "priceInput": 0.9199999999999999,
-      "priceOutput": 2.77,
+      "priceInput": 0.66,
+      "priceOutput": 1.9800000000000002,
       "contextTokens": 1048576
     },
     {
@@ -6728,8 +6728,8 @@
       ],
       "maker": "DeepSeek",
       "listedAt": "2026-10-17",
-      "priceInput": 0.036,
-      "priceOutput": 0.5,
+      "priceInput": 0.045,
+      "priceOutput": 0.25,
       "contextTokens": 1048576
     },
     {
