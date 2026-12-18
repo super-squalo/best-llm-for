@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:58:20.015Z",
+  "generatedAt": "2026-12-18T12:39:56.971Z",
   "sources": [
     {
       "name": "OpenRouter",
@@ -11,7 +11,7 @@
       "name": "LiteLLM",
       "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
       "ok": true,
-      "records": 5182
+      "records": 5203
     },
     {
       "name": "arena.ai coding leaderboard",
@@ -22,12 +22,14 @@
     }
   ],
   "newModels": [
-    "accounts/fireworks/models/minimax-m4",
-    "gemini-live-1",
-    "gemini-live-duplex-1",
-    "jev-1.16.0",
-    "system.ai.typesafeai-jev-1-16-0",
-    "typesafe-ai/jev-1.16.0"
+    "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex",
+    "deepseek-v4.1-flash-1214:tee",
+    "mistral-5-0-flash",
+    "mistral-5-0-nano",
+    "mistral-5-flash",
+    "mistral-5-nano",
+    "nvidia/nemotron-3-nano-omni-reasoning-30b-a3b",
+    "nvidia/nemotron-3.5-lightning-30b-a3b"
   ],
   "models": [
     {
@@ -688,7 +690,7 @@
         },
         {
           "input": 0.034,
-          "output": 0.45999999999999996,
+          "output": 0.5,
           "vendor": "~deepseek",
           "mode": "standard"
         }
@@ -1068,8 +1070,8 @@
       "listedAt": "2026-08-27",
       "prices": [
         {
-          "input": 0.074,
-          "output": 0.24,
+          "input": 0.041999999999999996,
+          "output": 0.184,
           "vendor": "~z-ai",
           "mode": "standard"
         }
@@ -5646,6 +5648,21 @@
         {
           "input": 0.22499999999999998,
           "output": 0.8999999999999999,
+          "vendor": "fireworks_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex",
+      "firstSeen": "2026-12-18T12:39:56.971Z",
+      "name": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 0.075,
+          "output": 0.3,
           "vendor": "fireworks_ai",
           "mode": "standard"
         }
@@ -20673,8 +20690,8 @@
       "listedAt": "2026-11-21",
       "prices": [
         {
-          "input": 0.15,
-          "output": 1.875,
+          "input": 0.19999999999999998,
+          "output": 2.5,
           "vendor": "radixark",
           "mode": "standard"
         }
@@ -22991,6 +23008,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.29,
+          "output": 1.2,
+          "vendor": "crusoe",
+          "mode": "standard"
+        },
+        {
           "input": 0.39999999999999997,
           "output": 1.5999999999999999,
           "vendor": "inferenceapis",
@@ -23171,6 +23194,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.29,
+          "output": 1.2,
+          "vendor": "crusoe",
+          "mode": "standard"
+        },
+        {
           "input": 0.25,
           "output": 1,
           "vendor": "baseten",
@@ -23195,6 +23224,12 @@
           "input": 0.5,
           "output": 2,
           "vendor": "baseten",
+          "mode": "standard"
+        },
+        {
+          "input": 0.48,
+          "output": 1.92,
+          "vendor": "together_ai",
           "mode": "standard"
         }
       ],
@@ -23252,8 +23287,8 @@
       "context": 163840,
       "prices": [
         {
-          "input": 0.2574,
-          "output": 1.0287,
+          "input": 0.32,
+          "output": 0.8899999999999999,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -23426,7 +23461,7 @@
       "prices": [
         {
           "input": 0.034,
-          "output": 0.45999999999999996,
+          "output": 0.5,
           "vendor": "~deepseek",
           "mode": "standard"
         }
@@ -23441,8 +23476,8 @@
       "listedAt": "2026-09-14",
       "prices": [
         {
-          "input": 0.3,
-          "output": 1.2,
+          "input": 0.6,
+          "output": 1.4500000000000002,
           "vendor": "~deepseek",
           "mode": "other"
         }
@@ -25788,8 +25823,8 @@
       "listedAt": "2026-10-17",
       "prices": [
         {
-          "input": 0.045,
-          "output": 0.25,
+          "input": 0.09999999999999999,
+          "output": 0.39999999999999997,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -25885,7 +25920,7 @@
       "prices": [
         {
           "input": 0.034,
-          "output": 0.45999999999999996,
+          "output": 0.5,
           "vendor": "deepseek",
           "mode": "standard"
         }
@@ -25904,6 +25939,22 @@
           "output": 0.15,
           "vendor": "deepseek",
           "mode": "batch"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214:tee",
+      "firstSeen": "2026-12-18T12:39:56.971Z",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+      "context": 1048576,
+      "listedAt": "2026-12-14",
+      "prices": [
+        {
+          "input": 0.6,
+          "output": 1.4500000000000002,
+          "vendor": "deepseek",
+          "mode": "other"
         }
       ],
       "benchmarks": []
@@ -26131,8 +26182,8 @@
       "context": 65536,
       "prices": [
         {
-          "input": 0.2574,
-          "output": 1.0287,
+          "input": 0.32,
+          "output": 0.8899999999999999,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -27069,6 +27120,12 @@
           "output": 1.3,
           "vendor": "lyceum",
           "mode": "standard"
+        },
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "novita",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -27101,6 +27158,12 @@
           "output": 1.3,
           "vendor": "lyceum",
           "mode": "standard"
+        },
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "novita",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -27116,6 +27179,12 @@
           "input": 0.09,
           "output": 0.3,
           "vendor": "sail",
+          "mode": "standard"
+        },
+        {
+          "input": 0.29,
+          "output": 1.2,
+          "vendor": "crusoe",
           "mode": "standard"
         },
         {
@@ -27278,6 +27347,12 @@
           "input": 0.33,
           "output": 1.3,
           "vendor": "lyceum",
+          "mode": "standard"
+        },
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "novita",
           "mode": "standard"
         }
       ],
@@ -27965,8 +28040,8 @@
       "listedAt": "2026-12-01",
       "prices": [
         {
-          "input": 1,
-          "output": 3,
+          "input": 0.78,
+          "output": 2.34,
           "vendor": "amazon",
           "mode": "standard"
         }
@@ -27981,8 +28056,8 @@
       "listedAt": "2026-12-01",
       "prices": [
         {
-          "input": 0.6375000000000001,
-          "output": 1.9875,
+          "input": 0.85,
+          "output": 2.65,
           "vendor": "amazon",
           "mode": "other"
         }
@@ -38215,8 +38290,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.09,
-          "output": 0.27,
+          "input": 0.032878,
+          "output": 0.12055300000000001,
           "vendor": "google",
           "mode": "standard"
         },
@@ -38266,8 +38341,8 @@
       "listedAt": "2026-04-03",
       "prices": [
         {
-          "input": 0.032,
-          "output": 0.117,
+          "input": 0.04,
+          "output": 0.14600000000000002,
           "vendor": "google",
           "mode": "other"
         }
@@ -38415,6 +38490,12 @@
         },
         {
           "input": 0.14,
+          "output": 0.39999999999999997,
+          "vendor": "crusoe",
+          "mode": "standard"
+        },
+        {
+          "input": 0.14,
           "output": 0.56,
           "vendor": "tensormesh",
           "mode": "standard"
@@ -38483,8 +38564,8 @@
       "listedAt": "2026-04-02",
       "prices": [
         {
-          "input": 0.096,
-          "output": 0.296,
+          "input": 0.12,
+          "output": 0.37,
           "vendor": "google",
           "mode": "other"
         }
@@ -38864,8 +38945,8 @@
       "context": 204800,
       "prices": [
         {
-          "input": 0.39999999999999997,
-          "output": 1.75,
+          "input": 0.6,
+          "output": 2.2,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -39970,8 +40051,8 @@
       "context": 1310720,
       "prices": [
         {
-          "input": 0.074,
-          "output": 0.24,
+          "input": 0.041999999999999996,
+          "output": 0.184,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -40316,6 +40397,12 @@
           "input": 1.26,
           "output": 3.9600000000000004,
           "vendor": "friendliai",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "crusoe",
           "mode": "standard"
         },
         {
@@ -40677,8 +40764,8 @@
       "listedAt": "2026-08-27",
       "prices": [
         {
-          "input": 0.074,
-          "output": 0.24,
+          "input": 0.041999999999999996,
+          "output": 0.184,
           "vendor": "~z-ai",
           "mode": "standard"
         }
@@ -43562,8 +43649,8 @@
       "listedAt": "2026-04-03",
       "prices": [
         {
-          "input": 0.09,
-          "output": 0.27,
+          "input": 0.032878,
+          "output": 0.12055300000000001,
           "vendor": "google",
           "mode": "standard"
         },
@@ -43634,6 +43721,12 @@
           "input": 0.14,
           "output": 0.39999999999999997,
           "vendor": "friendliai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.14,
+          "output": 0.39999999999999997,
+          "vendor": "crusoe",
           "mode": "standard"
         },
         {
@@ -43759,6 +43852,12 @@
           "input": 0.14,
           "output": 0.39999999999999997,
           "vendor": "friendliai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.14,
+          "output": 0.39999999999999997,
+          "vendor": "crusoe",
           "mode": "standard"
         },
         {
@@ -53103,8 +53202,8 @@
       "listedAt": "2026-11-21",
       "prices": [
         {
-          "input": 0.075,
-          "output": 0.3,
+          "input": 0.02475,
+          "output": 0.099,
           "vendor": "thinkingmachines",
           "mode": "standard"
         }
@@ -53119,8 +53218,8 @@
       "listedAt": "2026-11-21",
       "prices": [
         {
-          "input": 0.0241,
-          "output": 0.0965,
+          "input": 0.06,
+          "output": 0.24,
           "vendor": "thinkingmachines",
           "mode": "other"
         }
@@ -61582,6 +61681,80 @@
       "benchmarks": []
     },
     {
+      "id": "mistral-5-0-flash",
+      "firstSeen": "2026-12-18T12:39:56.971Z",
+      "name": "mistral/mistral-5-0-flash",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 0.21,
+          "output": 0.6,
+          "vendor": "mistral",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "mistral-5-0-nano",
+      "firstSeen": "2026-12-18T12:39:56.971Z",
+      "name": "mistral/mistral-5-0-nano",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 0.105,
+          "output": 0.3,
+          "vendor": "mistral",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "mistral-5-flash",
+      "firstSeen": "2026-12-18T12:39:56.971Z",
+      "name": "Mistral: Mistral 5 Flash",
+      "context": 1048576,
+      "listedAt": "2026-12-17",
+      "prices": [
+        {
+          "input": 0.08399999999999999,
+          "output": 0.24,
+          "vendor": "mistralai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.21,
+          "output": 0.6,
+          "vendor": "mistral",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "mistral-5-nano",
+      "firstSeen": "2026-12-18T12:39:56.971Z",
+      "name": "Mistral: Mistral 5 Nano",
+      "context": 1048576,
+      "listedAt": "2026-12-17",
+      "prices": [
+        {
+          "input": 0.041999999999999996,
+          "output": 0.12,
+          "vendor": "mistralai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.105,
+          "output": 0.3,
+          "vendor": "mistral",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "mistral-7b",
       "firstSeen": "2026-11-18T15:36:33.304Z",
       "name": "snowflake/mistral-7b",
@@ -64683,6 +64856,12 @@
           "output": 10,
           "vendor": "lyceum",
           "mode": "standard"
+        },
+        {
+          "input": 2,
+          "output": 10,
+          "vendor": "novita",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -64831,10 +65010,16 @@
       "listedAt": "2025-07-07",
       "prices": [
         {
-          "input": 0.39999999999999997,
-          "output": 0.6,
+          "input": 0.7999999999999999,
+          "output": 1.2,
           "vendor": "morph",
-          "mode": "batch"
+          "mode": "standard"
+        },
+        {
+          "input": 0.7999999999999999,
+          "output": 1.2,
+          "vendor": "vercel_ai_gateway",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -66350,6 +66535,21 @@
       "benchmarks": []
     },
     {
+      "id": "nvidia/nemotron-3-nano-omni-reasoning-30b-a3b",
+      "firstSeen": "2026-12-18T12:39:56.971Z",
+      "name": "crusoe/nvidia/Nemotron-3-Nano-Omni-Reasoning-30B-A3B",
+      "context": 262144,
+      "prices": [
+        {
+          "input": 0.3,
+          "output": 1.83,
+          "vendor": "crusoe",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "nvidia/nemotron-3-super-120b-a12b",
       "firstSeen": "2026-09-06T10:54:05.600Z",
       "name": "nebius/nvidia/nemotron-3-super-120b-a12b",
@@ -66482,6 +66682,21 @@
       ],
       "benchmarks": [],
       "listedAt": "2026-08-11"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "firstSeen": "2026-12-18T12:39:56.971Z",
+      "name": "crusoe/nvidia/Nemotron-3.5-Lightning-30B-A3B",
+      "context": 262144,
+      "prices": [
+        {
+          "input": 0.049999999999999996,
+          "output": 0.19999999999999998,
+          "vendor": "crusoe",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
     },
     {
       "id": "nvidia/nemotron-3.5-lightning:free",
@@ -66658,6 +66873,12 @@
       "name": "together_ai/nvidia/NVIDIA-Nemotron-3.5-Super-VL",
       "context": 262144,
       "prices": [
+        {
+          "input": 0.09999999999999999,
+          "output": 0.39999999999999997,
+          "vendor": "crusoe",
+          "mode": "standard"
+        },
         {
           "input": 0.19999999999999998,
           "output": 0.65,
@@ -72711,8 +72932,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.7999999999999999,
-          "output": 0.7999999999999999,
+          "input": 0.049999999999999996,
+          "output": 0.25,
           "vendor": "crusoe",
           "mode": "standard"
         },
@@ -72917,8 +73138,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.7999999999999999,
-          "output": 0.7999999999999999,
+          "input": 0.049999999999999996,
+          "output": 0.25,
           "vendor": "crusoe",
           "mode": "standard"
         },
@@ -73982,6 +74203,12 @@
           "input": 0.14,
           "output": 0.39999999999999997,
           "vendor": "friendliai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.14,
+          "output": 0.39999999999999997,
+          "vendor": "crusoe",
           "mode": "standard"
         },
         {
@@ -75704,8 +75931,8 @@
       "context": 16384,
       "prices": [
         {
-          "input": 0.25,
-          "output": 0.75,
+          "input": 0.25899999999999995,
+          "output": 0.775,
           "vendor": "novita",
           "mode": "standard"
         }
@@ -77659,6 +77886,12 @@
       "context": 262144,
       "prices": [
         {
+          "input": 0.25,
+          "output": 2,
+          "vendor": "crusoe",
+          "mode": "standard"
+        },
+        {
           "input": 0.44999999999999996,
           "output": 3,
           "vendor": "nebius",
@@ -77733,6 +77966,12 @@
       "listedAt": "2026-08-14",
       "prices": [
         {
+          "input": 0.25,
+          "output": 2,
+          "vendor": "crusoe",
+          "mode": "standard"
+        },
+        {
           "input": 0.44999999999999996,
           "output": 3,
           "vendor": "nebius",
@@ -77787,8 +78026,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.035,
-          "output": 1.5,
+          "input": 0.04,
+          "output": 1.35,
           "vendor": "qwen",
           "mode": "standard"
         },
@@ -77946,6 +78185,12 @@
           "input": 1.5,
           "output": 4.5,
           "vendor": "together_ai",
+          "mode": "standard"
+        },
+        {
+          "input": 1.413,
+          "output": 4.24,
+          "vendor": "novita",
           "mode": "standard"
         }
       ],
@@ -79314,8 +79559,8 @@
       "listedAt": "2026-02-25",
       "prices": [
         {
-          "input": 0.18,
-          "output": 1.5,
+          "input": 0.22499999999999998,
+          "output": 1.88,
           "vendor": "qwen",
           "mode": "other"
         }
@@ -79561,7 +79806,7 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.32,
+          "input": 0.44999999999999996,
           "output": 3.1999999999999997,
           "vendor": "qwen",
           "mode": "standard"
@@ -79612,8 +79857,8 @@
       "listedAt": "2026-04-27",
       "prices": [
         {
-          "input": 0.24900000000000003,
-          "output": 2.43,
+          "input": 0.31,
+          "output": 3.04,
           "vendor": "qwen",
           "mode": "other"
         }
@@ -79627,8 +79872,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.117,
-          "output": 0.878,
+          "input": 0.12,
+          "output": 0.8999999999999999,
           "vendor": "qwen",
           "mode": "standard"
         },
@@ -80103,8 +80348,8 @@
       "context": 1000000,
       "prices": [
         {
-          "input": 0.035,
-          "output": 1.5,
+          "input": 0.04,
+          "output": 1.35,
           "vendor": "qwen",
           "mode": "standard"
         },
@@ -80167,6 +80412,12 @@
       "listedAt": "2026-08-14",
       "prices": [
         {
+          "input": 0.25,
+          "output": 2,
+          "vendor": "crusoe",
+          "mode": "standard"
+        },
+        {
           "input": 0.44999999999999996,
           "output": 3,
           "vendor": "nebius",
@@ -80221,8 +80472,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.035,
-          "output": 1.5,
+          "input": 0.04,
+          "output": 1.35,
           "vendor": "qwen",
           "mode": "standard"
         },
@@ -80255,8 +80506,8 @@
       "listedAt": "2026-08-14",
       "prices": [
         {
-          "input": 0.06,
-          "output": 1.25,
+          "input": 0.075,
+          "output": 1.56,
           "vendor": "qwen",
           "mode": "other"
         }
@@ -80525,8 +80776,8 @@
       "listedAt": "2026-12-04",
       "prices": [
         {
-          "input": 0.02,
-          "output": 0.15,
+          "input": 0.06,
+          "output": 0.36,
           "vendor": "qwen",
           "mode": "standard"
         },
@@ -80547,8 +80798,8 @@
       "listedAt": "2026-12-04",
       "prices": [
         {
-          "input": 0.029,
-          "output": 0.175,
+          "input": 0.036,
+          "output": 0.22,
           "vendor": "qwen",
           "mode": "other"
         }
@@ -92111,8 +92362,8 @@
       "context": 202752,
       "prices": [
         {
-          "input": 0.39999999999999997,
-          "output": 1.75,
+          "input": 0.6,
+          "output": 2.2,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -92893,8 +93144,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.074,
-          "output": 0.24,
+          "input": 0.041999999999999996,
+          "output": 0.184,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -92992,6 +93243,12 @@
           "input": 0.15,
           "output": 0.5,
           "vendor": "friendliai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.15,
+          "output": 0.5,
+          "vendor": "crusoe",
           "mode": "standard"
         },
         {
@@ -93259,6 +93516,12 @@
           "input": 1.26,
           "output": 3.9600000000000004,
           "vendor": "friendliai",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "crusoe",
           "mode": "standard"
         },
         {
@@ -94090,6 +94353,12 @@
           "mode": "standard"
         },
         {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "crusoe",
+          "mode": "standard"
+        },
+        {
           "input": 1.8199999999999998,
           "output": 5.720000000000001,
           "vendor": "inferenceapis",
@@ -94175,6 +94444,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.15,
+          "output": 0.5,
+          "vendor": "crusoe",
+          "mode": "standard"
+        },
+        {
           "input": 0.19999999999999998,
           "output": 0.66,
           "vendor": "inferenceapis",
@@ -94236,6 +94511,12 @@
         {
           "input": 1.4,
           "output": 4.4,
+          "vendor": "crusoe",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
           "vendor": "nebius",
           "mode": "standard"
         },
@@ -94243,6 +94524,12 @@
           "input": 1.4,
           "output": 4.4,
           "vendor": "baseten",
+          "mode": "standard"
+        },
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "novita",
           "mode": "standard"
         }
       ],
