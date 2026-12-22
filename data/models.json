@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-21T15:10:24.624Z",
+  "generatedAt": "2026-12-22T13:56:33.688Z",
   "sources": [
     {
       "name": "OpenRouter",
       "url": "https://openrouter.ai/api/v1/models",
       "ok": true,
-      "records": 484
+      "records": 489
     },
     {
       "name": "LiteLLM",
       "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
       "ok": true,
-      "records": 5214
+      "records": 5254
     },
     {
       "name": "arena.ai coding leaderboard",
@@ -22,11 +22,43 @@
     }
   ],
   "newModels": [
-    "glm-5.3:tee",
-    "glm-latest:tee",
-    "inkling-2-small:tee",
-    "kimi-k3.1-pro:tee",
-    "kimi-pro-latest:tee"
+    "accounts/fireworks/models/ultramarine-1-flash",
+    "accounts/fireworks/routers/minimax-m3p1-flash-spot",
+    "anthropic.claude-opus-5-6",
+    "anthropic.claude-sonnet-5-6",
+    "claude-opus-5-6",
+    "claude-opus-5-6@default",
+    "claude-opus-5.6",
+    "claude-sonnet-5-6",
+    "claude-sonnet-5-6@default",
+    "claude-sonnet-5.6",
+    "claude_platform/claude-opus-5-6",
+    "claude_platform/claude-sonnet-5-6",
+    "eevo-1",
+    "eevo-1.1",
+    "eevo-1.2",
+    "eevo-1.3",
+    "eevo-1.4",
+    "global.anthropic.claude-opus-5-6",
+    "global.anthropic.claude-sonnet-5-6",
+    "global.openai.gpt-6.2-cyber",
+    "gpt-6.2-cyber",
+    "gpt-6.3-astra-law",
+    "in.anthropic.claude-sonnet-5-6",
+    "openai.gpt-6.2-cyber",
+    "subq-savant-1.5",
+    "system.ai.claude-opus-5-6",
+    "system.ai.claude-sonnet-5-6",
+    "system.ai.gemini-helium",
+    "us-gov-east-1/anthropic.claude-opus-5-6",
+    "us-gov-east-1/anthropic.claude-sonnet-5-6",
+    "us-gov-west-1/anthropic.claude-opus-5-6",
+    "us-gov-west-1/anthropic.claude-sonnet-5-6",
+    "us-gov.anthropic.claude-opus-5-6",
+    "us-gov.anthropic.claude-sonnet-5-6",
+    "us.anthropic.claude-opus-5-6",
+    "us.anthropic.claude-sonnet-5-6",
+    "us.openai.gpt-6.2-cyber"
   ],
   "models": [
     {
@@ -687,7 +719,7 @@
         },
         {
           "input": 0.034,
-          "output": 0.6,
+          "output": 0.45999999999999996,
           "vendor": "~deepseek",
           "mode": "standard"
         }
@@ -1067,8 +1099,8 @@
       "listedAt": "2026-08-27",
       "prices": [
         {
-          "input": 0.041999999999999996,
-          "output": 0.184,
+          "input": 0.11,
+          "output": 0.6,
           "vendor": "~z-ai",
           "mode": "standard"
         }
@@ -5442,6 +5474,21 @@
       "benchmarks": []
     },
     {
+      "id": "accounts/fireworks/models/ultramarine-1-flash",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "fireworks_ai/accounts/fireworks/models/ultramarine-1-flash",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 0.15,
+          "output": 0.5,
+          "vendor": "fireworks_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "accounts/fireworks/models/ultramarine-1-flash-us",
       "firstSeen": "2026-10-30T12:51:18.452Z",
       "name": "fireworks_ai/accounts/fireworks/models/ultramarine-1-flash-us",
@@ -5913,8 +5960,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.15,
-          "output": 0.5,
+          "input": 0.375,
+          "output": 1.25,
           "vendor": "fireworks_ai",
           "mode": "standard"
         }
@@ -6290,6 +6337,21 @@
         {
           "input": 0.3,
           "output": 1.2,
+          "vendor": "fireworks_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "accounts/fireworks/routers/minimax-m3p1-flash-spot",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "fireworks_ai/accounts/fireworks/routers/minimax-m3p1-flash-spot",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 0.075,
+          "output": 0.3,
           "vendor": "fireworks_ai",
           "mode": "standard"
         }
@@ -7830,6 +7892,21 @@
       "benchmarks": []
     },
     {
+      "id": "anthropic.claude-opus-5-6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "anthropic.claude-opus-5-6",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 4,
+          "output": 20,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "anthropic.claude-sonnet-4-20250514-v1:0",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "anthropic.claude-sonnet-4-20250514-v1:0",
@@ -7907,6 +7984,21 @@
           "vendor": "bedrock_mantle",
           "mode": "standard"
         },
+        {
+          "input": 2,
+          "output": 10,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "anthropic.claude-sonnet-5-6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "anthropic.claude-sonnet-5-6",
+      "context": 1000000,
+      "prices": [
         {
           "input": 2,
           "output": 10,
@@ -14635,8 +14727,8 @@
       "listedAt": "2026-12-11",
       "prices": [
         {
-          "input": 8.8,
-          "output": 44,
+          "input": 9.6,
+          "output": 48,
           "vendor": "azure",
           "mode": "standard"
         }
@@ -15966,6 +16058,22 @@
       "benchmarks": []
     },
     {
+      "id": "claude_platform/claude-opus-5-6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "bedrock/claude_platform/claude-opus-5-6",
+      "context": 1000000,
+      "listedAt": "2026-12-21",
+      "prices": [
+        {
+          "input": 4,
+          "output": 20,
+          "vendor": "bedrock",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "claude_platform/claude-sonnet-4-5",
       "firstSeen": "2026-10-25T11:23:24.948Z",
       "name": "bedrock/claude_platform/claude-sonnet-4-5",
@@ -16019,6 +16127,22 @@
       "name": "bedrock/claude_platform/claude-sonnet-5-5",
       "context": 1000000,
       "listedAt": "2026-09-28",
+      "prices": [
+        {
+          "input": 2,
+          "output": 10,
+          "vendor": "bedrock",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "claude_platform/claude-sonnet-5-6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "bedrock/claude_platform/claude-sonnet-5-6",
+      "context": 1000000,
+      "listedAt": "2026-12-21",
       "prices": [
         {
           "input": 2,
@@ -18214,6 +18338,49 @@
       "benchmarks": []
     },
     {
+      "id": "claude-opus-5-6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "vertex_ai/claude-opus-5-6",
+      "context": 1000000,
+      "listedAt": "2026-12-21",
+      "prices": [
+        {
+          "input": 4,
+          "output": 20,
+          "vendor": "vertex_ai-anthropic_models",
+          "mode": "standard"
+        },
+        {
+          "input": 4,
+          "output": 20,
+          "vendor": "anthropic",
+          "mode": "standard"
+        },
+        {
+          "input": 4,
+          "output": 20,
+          "vendor": "azure_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "claude-opus-5-6@default",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "vertex_ai/claude-opus-5-6@default",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 4,
+          "output": 20,
+          "vendor": "vertex_ai-anthropic_models",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "claude-opus-5-high",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "claude-opus-5-high",
@@ -18459,6 +18626,28 @@
           "output": 10,
           "vendor": "anthropic",
           "mode": "batch"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "claude-opus-5.6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "Anthropic: Claude Opus 5.6",
+      "context": 1000000,
+      "listedAt": "2026-12-21",
+      "prices": [
+        {
+          "input": 4,
+          "output": 20,
+          "vendor": "anthropic",
+          "mode": "standard"
+        },
+        {
+          "input": 4,
+          "output": 20,
+          "vendor": "github_copilot",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -19047,6 +19236,49 @@
       "benchmarks": []
     },
     {
+      "id": "claude-sonnet-5-6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "vertex_ai/claude-sonnet-5-6",
+      "context": 1000000,
+      "listedAt": "2026-12-21",
+      "prices": [
+        {
+          "input": 2,
+          "output": 10,
+          "vendor": "vertex_ai-anthropic_models",
+          "mode": "standard"
+        },
+        {
+          "input": 2,
+          "output": 10,
+          "vendor": "anthropic",
+          "mode": "standard"
+        },
+        {
+          "input": 2,
+          "output": 10,
+          "vendor": "azure_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "claude-sonnet-5-6@default",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "vertex_ai/claude-sonnet-5-6@default",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 2,
+          "output": 10,
+          "vendor": "vertex_ai-anthropic_models",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "claude-sonnet-5-high",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "claude-sonnet-5-high",
@@ -19209,6 +19441,28 @@
           "output": 5,
           "vendor": "anthropic",
           "mode": "batch"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "claude-sonnet-5.6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "Anthropic: Claude Sonnet 5.6",
+      "context": 1000000,
+      "listedAt": "2026-12-21",
+      "prices": [
+        {
+          "input": 2,
+          "output": 10,
+          "vendor": "anthropic",
+          "mode": "standard"
+        },
+        {
+          "input": 2,
+          "output": 10,
+          "vendor": "github_copilot",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -19757,8 +20011,8 @@
       "listedAt": "2025-07-09",
       "prices": [
         {
-          "input": 0.19999999999999998,
-          "output": 0.8999999999999999,
+          "input": 0.09999999999999999,
+          "output": 0.44999999999999996,
           "vendor": "cognitivecomputations",
           "mode": "standard"
         }
@@ -23537,7 +23791,7 @@
       "prices": [
         {
           "input": 0.034,
-          "output": 0.6,
+          "output": 0.45999999999999996,
           "vendor": "~deepseek",
           "mode": "standard"
         }
@@ -25996,7 +26250,7 @@
       "prices": [
         {
           "input": 0.034,
-          "output": 0.6,
+          "output": 0.45999999999999996,
           "vendor": "deepseek",
           "mode": "standard"
         }
@@ -26012,7 +26266,7 @@
       "prices": [
         {
           "input": 0.045,
-          "output": 0.196,
+          "output": 0.19399999999999998,
           "vendor": "deepseek",
           "mode": "batch"
         }
@@ -27574,8 +27828,8 @@
       "context": 128000,
       "prices": [
         {
-          "input": 0.19999999999999998,
-          "output": 0.8999999999999999,
+          "input": 0.09999999999999999,
+          "output": 0.44999999999999996,
           "vendor": "cognitivecomputations",
           "mode": "standard"
         }
@@ -27899,6 +28153,81 @@
       "benchmarks": []
     },
     {
+      "id": "eevo-1",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "eevo/eevo-1",
+      "context": 73728,
+      "prices": [
+        {
+          "input": 0.041999999999999996,
+          "output": 0,
+          "vendor": "eevo",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "eevo-1.1",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "eevo/eevo-1.1",
+      "context": 16384,
+      "prices": [
+        {
+          "input": 0.041999999999999996,
+          "output": 0,
+          "vendor": "eevo",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "eevo-1.2",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "eevo/eevo-1.2",
+      "context": 73728,
+      "prices": [
+        {
+          "input": 0.041999999999999996,
+          "output": 0,
+          "vendor": "eevo",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "eevo-1.3",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "eevo/eevo-1.3",
+      "context": 73728,
+      "prices": [
+        {
+          "input": 0.041999999999999996,
+          "output": 0,
+          "vendor": "eevo",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "eevo-1.4",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "eevo/eevo-1.4",
+      "context": 73728,
+      "prices": [
+        {
+          "input": 0.041999999999999996,
+          "output": 0,
+          "vendor": "eevo",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "elorian-labs/glimpse-1.0",
       "firstSeen": "2026-11-10T14:50:15.916Z",
       "name": "together_ai/elorian-labs/glimpse-1.0",
@@ -28132,8 +28461,8 @@
       "listedAt": "2026-12-01",
       "prices": [
         {
-          "input": 0.5,
-          "output": 1.5,
+          "input": 0.439,
+          "output": 1.327,
           "vendor": "amazon",
           "mode": "batch"
         }
@@ -34197,8 +34526,8 @@
       "listedAt": "2026-12-11",
       "prices": [
         {
-          "input": 8.8,
-          "output": 44,
+          "input": 9.6,
+          "output": 48,
           "vendor": "azure",
           "mode": "standard"
         }
@@ -37457,21 +37786,6 @@
       "benchmarks": []
     },
     {
-      "id": "gemini-4-helium-eap",
-      "firstSeen": "2026-12-19T11:59:16.789Z",
-      "name": "gemini/gemini-4-helium-eap",
-      "context": 1048576,
-      "prices": [
-        {
-          "input": 1.5,
-          "output": 7.5,
-          "vendor": "gemini",
-          "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
       "id": "gemini-4-hydrogen",
       "firstSeen": "2026-11-13T14:31:42.423Z",
       "name": "Google: Gemini 4 Hydrogen",
@@ -38372,8 +38686,8 @@
       "context": 131072,
       "prices": [
         {
-          "input": 0.049999999999999996,
-          "output": 0.09999999999999999,
+          "input": 0.04,
+          "output": 0.049999999999999996,
           "vendor": "google",
           "mode": "standard"
         }
@@ -40196,8 +40510,8 @@
       "context": 1310720,
       "prices": [
         {
-          "input": 0.041999999999999996,
-          "output": 0.184,
+          "input": 0.11,
+          "output": 0.6,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -40925,8 +41239,8 @@
       "listedAt": "2026-08-27",
       "prices": [
         {
-          "input": 0.041999999999999996,
-          "output": 0.184,
+          "input": 0.11,
+          "output": 0.6,
           "vendor": "~z-ai",
           "mode": "standard"
         }
@@ -41301,6 +41615,21 @@
       "benchmarks": []
     },
     {
+      "id": "global.anthropic.claude-opus-5-6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "global.anthropic.claude-opus-5-6",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 4,
+          "output": 20,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "global.anthropic.claude-sonnet-4-20250514-v1:0",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "global.anthropic.claude-sonnet-4-20250514-v1:0",
@@ -41364,6 +41693,21 @@
       "id": "global.anthropic.claude-sonnet-5-5",
       "firstSeen": "2026-09-29T12:49:49.038Z",
       "name": "global.anthropic.claude-sonnet-5-5",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 2,
+          "output": 10,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "global.anthropic.claude-sonnet-5-6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "global.anthropic.claude-sonnet-5-6",
       "context": 1000000,
       "prices": [
         {
@@ -41609,6 +41953,21 @@
         {
           "input": 8,
           "output": 40,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "global.openai.gpt-6.2-cyber",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "global.openai.gpt-6.2-cyber",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 40,
+          "output": 200,
           "vendor": "bedrock_converse",
           "mode": "standard"
         }
@@ -49638,6 +49997,22 @@
       "benchmarks": []
     },
     {
+      "id": "gpt-6.2-cyber",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "OpenAI: GPT-6.2 Cyber",
+      "context": 1050000,
+      "listedAt": "2026-12-21",
+      "prices": [
+        {
+          "input": 40,
+          "output": 200,
+          "vendor": "openai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "gpt-6.2-sol",
       "firstSeen": "2026-11-18T15:36:33.304Z",
       "name": "OpenAI: GPT-6.2 Sol",
@@ -49766,6 +50141,21 @@
       "id": "gpt-6.3-astra-healthcare",
       "firstSeen": "2026-12-16T02:16:54.176Z",
       "name": "gpt-6.3-astra-healthcare",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 8,
+          "output": 40,
+          "vendor": "openai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "gpt-6.3-astra-law",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "gpt-6.3-astra-law",
       "context": 922000,
       "prices": [
         {
@@ -50092,8 +50482,8 @@
       "context": 131072,
       "prices": [
         {
-          "input": 0.037,
-          "output": 0.16999999999999998,
+          "input": 0.09,
+          "output": 0.36,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -53083,6 +53473,21 @@
       "id": "in.anthropic.claude-sonnet-5",
       "firstSeen": "2026-11-18T15:36:33.304Z",
       "name": "in.anthropic.claude-sonnet-5",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 2.2,
+          "output": 11,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "in.anthropic.claude-sonnet-5-6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "in.anthropic.claude-sonnet-5-6",
       "context": 1000000,
       "prices": [
         {
@@ -60879,12 +61284,6 @@
       "listedAt": "2026-10-19",
       "prices": [
         {
-          "input": 0.075,
-          "output": 0.3,
-          "vendor": "minimax",
-          "mode": "standard"
-        },
-        {
           "input": 0.15,
           "output": 0.6,
           "vendor": "minimax",
@@ -60934,12 +61333,6 @@
           "input": 0.11249999999999999,
           "output": 0.44999999999999996,
           "vendor": "empiriolabs",
-          "mode": "standard"
-        },
-        {
-          "input": 0.075,
-          "output": 0.3,
-          "vendor": "minimax",
           "mode": "standard"
         },
         {
@@ -68543,6 +68936,21 @@
       "benchmarks": []
     },
     {
+      "id": "openai.gpt-6.2-cyber",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "bedrock_mantle/openai.gpt-6.2-cyber",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 44,
+          "output": 220,
+          "vendor": "bedrock_mantle",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "openai.gpt-6.2-sol",
       "firstSeen": "2026-11-18T15:36:33.304Z",
       "name": "bedrock_mantle/openai.gpt-6.2-sol",
@@ -73393,8 +73801,8 @@
       "listedAt": "2025-08-05",
       "prices": [
         {
-          "input": 0.037,
-          "output": 0.16999999999999998,
+          "input": 0.09,
+          "output": 0.36,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -74482,10 +74890,10 @@
       "listedAt": "2026-10-28",
       "prices": [
         {
-          "input": 0.07,
-          "output": 0.5,
+          "input": 0,
+          "output": 0,
           "vendor": "particle-ai",
-          "mode": "standard"
+          "mode": "free"
         }
       ],
       "benchmarks": []
@@ -83916,6 +84324,22 @@
       "benchmarks": []
     },
     {
+      "id": "subq-savant-1.5",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "Subquadratic: SubQ Savant 1.5",
+      "context": 4194304,
+      "listedAt": "2026-12-21",
+      "prices": [
+        {
+          "input": 0.049999999999999996,
+          "output": 0.25,
+          "vendor": "subquadratic",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "summarize",
       "firstSeen": "2026-10-11T12:46:28.762Z",
       "name": "scaledown/summarize",
@@ -84056,6 +84480,36 @@
       "benchmarks": []
     },
     {
+      "id": "system.ai.claude-opus-5-6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "databricks/system.ai.claude-opus-5-6",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 4,
+          "output": 20,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.claude-sonnet-5-6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "databricks/system.ai.claude-sonnet-5-6",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 2,
+          "output": 10,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "system.ai.gemini-4-carbon",
       "firstSeen": "2026-11-12T15:10:12.191Z",
       "name": "databricks/system.ai.gemini-4-carbon",
@@ -84094,6 +84548,21 @@
         {
           "input": 3.7499700000000002,
           "output": 18.74999,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gemini-helium",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "databricks/system.ai.gemini-helium",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "databricks",
           "mode": "standard"
         }
@@ -85904,6 +86373,21 @@
       "benchmarks": []
     },
     {
+      "id": "us-gov-east-1/anthropic.claude-opus-5-6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "bedrock/us-gov-east-1/anthropic.claude-opus-5-6",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 4.8,
+          "output": 24,
+          "vendor": "bedrock",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "us-gov-east-1/anthropic.claude-sonnet-4-5-20250929-v1:0",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "bedrock/us-gov-east-1/anthropic.claude-sonnet-4-5-20250929-v1:0",
@@ -85937,6 +86421,21 @@
       "id": "us-gov-east-1/anthropic.claude-sonnet-5-5",
       "firstSeen": "2026-09-29T12:49:49.038Z",
       "name": "bedrock/us-gov-east-1/anthropic.claude-sonnet-5-5",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 2.4,
+          "output": 12,
+          "vendor": "bedrock",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "us-gov-east-1/anthropic.claude-sonnet-5-6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "bedrock/us-gov-east-1/anthropic.claude-sonnet-5-6",
       "context": 1000000,
       "prices": [
         {
@@ -86634,6 +87133,21 @@
       "benchmarks": []
     },
     {
+      "id": "us-gov-west-1/anthropic.claude-opus-5-6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "bedrock/us-gov-west-1/anthropic.claude-opus-5-6",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 4.8,
+          "output": 24,
+          "vendor": "bedrock",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "us-gov-west-1/anthropic.claude-sonnet-4-5-20250929-v1:0",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "bedrock/us-gov-west-1/anthropic.claude-sonnet-4-5-20250929-v1:0",
@@ -86681,6 +87195,21 @@
           "vendor": "bedrock_mantle",
           "mode": "standard"
         },
+        {
+          "input": 2.4,
+          "output": 12,
+          "vendor": "bedrock",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "us-gov-west-1/anthropic.claude-sonnet-5-6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "bedrock/us-gov-west-1/anthropic.claude-sonnet-5-6",
+      "context": 1000000,
+      "prices": [
         {
           "input": 2.4,
           "output": 12,
@@ -87196,6 +87725,21 @@
       "benchmarks": []
     },
     {
+      "id": "us-gov.anthropic.claude-opus-5-6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "us-gov.anthropic.claude-opus-5-6",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 4.8,
+          "output": 24,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "us-gov.anthropic.claude-sonnet-4-5-20250929-v1:0",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "us-gov.anthropic.claude-sonnet-4-5-20250929-v1:0",
@@ -87229,6 +87773,21 @@
       "id": "us-gov.anthropic.claude-sonnet-5-5",
       "firstSeen": "2026-09-29T12:49:49.038Z",
       "name": "us-gov.anthropic.claude-sonnet-5-5",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 2.4,
+          "output": 12,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "us-gov.anthropic.claude-sonnet-5-6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "us-gov.anthropic.claude-sonnet-5-6",
       "context": 1000000,
       "prices": [
         {
@@ -88515,6 +89074,21 @@
       "benchmarks": []
     },
     {
+      "id": "us.anthropic.claude-opus-5-6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "us.anthropic.claude-opus-5-6",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 4.4,
+          "output": 22,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "us.anthropic.claude-sonnet-4-20250514-v1:0",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "us.anthropic.claude-sonnet-4-20250514-v1:0",
@@ -88578,6 +89152,21 @@
       "id": "us.anthropic.claude-sonnet-5-5",
       "firstSeen": "2026-09-29T12:49:49.038Z",
       "name": "us.anthropic.claude-sonnet-5-5",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 2.2,
+          "output": 11,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "us.anthropic.claude-sonnet-5-6",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "us.anthropic.claude-sonnet-5-6",
       "context": 1000000,
       "prices": [
         {
@@ -89018,6 +89607,21 @@
         {
           "input": 8.8,
           "output": 44,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "us.openai.gpt-6.2-cyber",
+      "firstSeen": "2026-12-22T13:56:33.688Z",
+      "name": "us.openai.gpt-6.2-cyber",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 44,
+          "output": 220,
           "vendor": "bedrock_converse",
           "mode": "standard"
         }
@@ -93491,8 +94095,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.041999999999999996,
-          "output": 0.184,
+          "input": 0.11,
+          "output": 0.6,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -94855,6 +95459,12 @@
       "context": 1048576,
       "listedAt": "2026-12-02",
       "prices": [
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "friendliai",
+          "mode": "standard"
+        },
         {
           "input": 1.4,
           "output": 4.4,
