@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-22T13:56:33.688Z",
+  "generatedAt": "2026-12-23T13:43:37.511Z",
   "sources": [
     {
       "name": "OpenRouter",
       "url": "https://openrouter.ai/api/v1/models",
       "ok": true,
-      "records": 489
+      "records": 488
     },
     {
       "name": "LiteLLM",
       "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
       "ok": true,
-      "records": 5254
+      "records": 5283
     },
     {
       "name": "arena.ai coding leaderboard",
@@ -22,43 +22,9 @@
     }
   ],
   "newModels": [
-    "accounts/fireworks/models/ultramarine-1-flash",
-    "accounts/fireworks/routers/minimax-m3p1-flash-spot",
-    "anthropic.claude-opus-5-6",
-    "anthropic.claude-sonnet-5-6",
-    "claude-opus-5-6",
-    "claude-opus-5-6@default",
-    "claude-opus-5.6",
-    "claude-sonnet-5-6",
-    "claude-sonnet-5-6@default",
-    "claude-sonnet-5.6",
-    "claude_platform/claude-opus-5-6",
-    "claude_platform/claude-sonnet-5-6",
-    "eevo-1",
-    "eevo-1.1",
-    "eevo-1.2",
-    "eevo-1.3",
-    "eevo-1.4",
-    "global.anthropic.claude-opus-5-6",
-    "global.anthropic.claude-sonnet-5-6",
-    "global.openai.gpt-6.2-cyber",
-    "gpt-6.2-cyber",
-    "gpt-6.3-astra-law",
-    "in.anthropic.claude-sonnet-5-6",
-    "openai.gpt-6.2-cyber",
-    "subq-savant-1.5",
-    "system.ai.claude-opus-5-6",
-    "system.ai.claude-sonnet-5-6",
-    "system.ai.gemini-helium",
-    "us-gov-east-1/anthropic.claude-opus-5-6",
-    "us-gov-east-1/anthropic.claude-sonnet-5-6",
-    "us-gov-west-1/anthropic.claude-opus-5-6",
-    "us-gov-west-1/anthropic.claude-sonnet-5-6",
-    "us-gov.anthropic.claude-opus-5-6",
-    "us-gov.anthropic.claude-sonnet-5-6",
-    "us.anthropic.claude-opus-5-6",
-    "us.anthropic.claude-sonnet-5-6",
-    "us.openai.gpt-6.2-cyber"
+    "claude-opus-5.6:batch",
+    "claude-sonnet-5.6:batch",
+    "gemini-nano-banana-3:batch"
   ],
   "models": [
     {
@@ -718,8 +684,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.034,
-          "output": 0.45999999999999996,
+          "input": 0.15,
+          "output": 0.6,
           "vendor": "~deepseek",
           "mode": "standard"
         }
@@ -1099,8 +1065,8 @@
       "listedAt": "2026-08-27",
       "prices": [
         {
-          "input": 0.11,
-          "output": 0.6,
+          "input": 0.075,
+          "output": 0.25,
           "vendor": "~z-ai",
           "mode": "standard"
         }
@@ -5706,7 +5672,7 @@
       "prices": [
         {
           "input": 0.075,
-          "output": 0.3,
+          "output": 0.6,
           "vendor": "fireworks_ai",
           "mode": "standard"
         }
@@ -5721,7 +5687,7 @@
       "prices": [
         {
           "input": 0.0375,
-          "output": 0.15,
+          "output": 0.3,
           "vendor": "fireworks_ai",
           "mode": "standard"
         }
@@ -18353,6 +18319,12 @@
         {
           "input": 4,
           "output": 20,
+          "vendor": "anthropic_google_cloud",
+          "mode": "standard"
+        },
+        {
+          "input": 4,
+          "output": 20,
           "vendor": "anthropic",
           "mode": "standard"
         },
@@ -18648,6 +18620,22 @@
           "output": 20,
           "vendor": "github_copilot",
           "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "claude-opus-5.6:batch",
+      "firstSeen": "2026-12-23T13:43:37.511Z",
+      "name": "Anthropic: Claude Opus 5.6 (batch)",
+      "context": 1000000,
+      "listedAt": "2026-12-21",
+      "prices": [
+        {
+          "input": 2,
+          "output": 10,
+          "vendor": "anthropic",
+          "mode": "batch"
         }
       ],
       "benchmarks": []
@@ -19251,6 +19239,12 @@
         {
           "input": 2,
           "output": 10,
+          "vendor": "anthropic_google_cloud",
+          "mode": "standard"
+        },
+        {
+          "input": 2,
+          "output": 10,
           "vendor": "anthropic",
           "mode": "standard"
         },
@@ -19463,6 +19457,22 @@
           "output": 10,
           "vendor": "github_copilot",
           "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "claude-sonnet-5.6:batch",
+      "firstSeen": "2026-12-23T13:43:37.511Z",
+      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+      "context": 1000000,
+      "listedAt": "2026-12-21",
+      "prices": [
+        {
+          "input": 1,
+          "output": 5,
+          "vendor": "anthropic",
+          "mode": "batch"
         }
       ],
       "benchmarks": []
@@ -22952,6 +22962,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.5,
+          "output": 1.5,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 0.6719999999999999,
           "output": 2.016,
           "vendor": "replicate",
@@ -23148,6 +23164,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.06,
+          "output": 0.18,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 0.19,
           "output": 0.38,
           "vendor": "inferenceapis",
@@ -23166,8 +23188,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.13,
-          "output": 0.27,
+          "input": 0.06,
+          "output": 0.18,
           "vendor": "wandb",
           "mode": "standard"
         },
@@ -23268,6 +23290,12 @@
           "mode": "standard"
         },
         {
+          "input": 1.27,
+          "output": 3.9600000000000004,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 1.72,
           "output": 5.1499999999999995,
           "vendor": "inferenceapis",
@@ -23286,7 +23314,7 @@
           "mode": "standard"
         },
         {
-          "input": 1.31,
+          "input": 1.27,
           "output": 3.9600000000000004,
           "vendor": "wandb",
           "mode": "standard"
@@ -23329,6 +23357,12 @@
           "input": 0.09,
           "output": 0.3,
           "vendor": "sail",
+          "mode": "standard"
+        },
+        {
+          "input": 0.13,
+          "output": 0.59,
+          "vendor": "coreweave",
           "mode": "standard"
         },
         {
@@ -23403,6 +23437,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.3,
+          "output": 0.6,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 0.14,
           "output": 0.42,
           "vendor": "deepinfra",
@@ -23440,7 +23480,7 @@
         },
         {
           "input": 0.3,
-          "output": 1.2,
+          "output": 0.6,
           "vendor": "wandb",
           "mode": "standard"
         }
@@ -23515,6 +23555,12 @@
           "input": 0.09,
           "output": 0.3,
           "vendor": "sail",
+          "mode": "standard"
+        },
+        {
+          "input": 0.15,
+          "output": 0.6,
+          "vendor": "coreweave",
           "mode": "standard"
         },
         {
@@ -23790,8 +23836,8 @@
       "listedAt": "2026-09-14",
       "prices": [
         {
-          "input": 0.034,
-          "output": 0.45999999999999996,
+          "input": 0.15,
+          "output": 0.6,
           "vendor": "~deepseek",
           "mode": "standard"
         }
@@ -24504,6 +24550,12 @@
           "output": 0.44999999999999996,
           "vendor": "empiriolabs",
           "mode": "standard"
+        },
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "mistral",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -24714,6 +24766,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.06,
+          "output": 0.18,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 0.19,
           "output": 0.38,
           "vendor": "inferenceapis",
@@ -24732,8 +24790,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.13,
-          "output": 0.27,
+          "input": 0.06,
+          "output": 0.18,
           "vendor": "wandb",
           "mode": "standard"
         },
@@ -25540,6 +25598,12 @@
           "mode": "standard"
         },
         {
+          "input": 1.27,
+          "output": 3.9600000000000004,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 1.72,
           "output": 5.1499999999999995,
           "vendor": "inferenceapis",
@@ -25558,7 +25622,7 @@
           "mode": "standard"
         },
         {
-          "input": 1.31,
+          "input": 1.27,
           "output": 3.9600000000000004,
           "vendor": "wandb",
           "mode": "standard"
@@ -26249,8 +26313,8 @@
       "listedAt": "2026-12-14",
       "prices": [
         {
-          "input": 0.034,
-          "output": 0.45999999999999996,
+          "input": 0.15,
+          "output": 0.6,
           "vendor": "deepseek",
           "mode": "standard"
         }
@@ -26265,8 +26329,8 @@
       "listedAt": "2026-12-14",
       "prices": [
         {
-          "input": 0.045,
-          "output": 0.19399999999999998,
+          "input": 0.024,
+          "output": 0.093,
           "vendor": "deepseek",
           "mode": "batch"
         }
@@ -26932,6 +26996,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.06,
+          "output": 0.18,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 0.19,
           "output": 0.38,
           "vendor": "inferenceapis",
@@ -26950,8 +27020,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.13,
-          "output": 0.27,
+          "input": 0.06,
+          "output": 0.18,
           "vendor": "wandb",
           "mode": "standard"
         },
@@ -27074,6 +27144,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.06,
+          "output": 0.18,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 0.19,
           "output": 0.38,
           "vendor": "inferenceapis",
@@ -27092,8 +27168,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.13,
-          "output": 0.27,
+          "input": 0.06,
+          "output": 0.18,
           "vendor": "wandb",
           "mode": "standard"
         },
@@ -27316,6 +27392,12 @@
           "mode": "standard"
         },
         {
+          "input": 1.27,
+          "output": 3.9600000000000004,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 1.72,
           "output": 5.1499999999999995,
           "vendor": "inferenceapis",
@@ -27334,7 +27416,7 @@
           "mode": "standard"
         },
         {
-          "input": 1.31,
+          "input": 1.27,
           "output": 3.9600000000000004,
           "vendor": "wandb",
           "mode": "standard"
@@ -27509,6 +27591,12 @@
           "input": 0.09,
           "output": 0.3,
           "vendor": "sail",
+          "mode": "standard"
+        },
+        {
+          "input": 0.13,
+          "output": 0.59,
+          "vendor": "coreweave",
           "mode": "standard"
         },
         {
@@ -28461,8 +28549,8 @@
       "listedAt": "2026-12-01",
       "prices": [
         {
-          "input": 0.439,
-          "output": 1.327,
+          "input": 0.448,
+          "output": 1.357,
           "vendor": "amazon",
           "mode": "batch"
         }
@@ -38364,6 +38452,22 @@
       "benchmarks": []
     },
     {
+      "id": "gemini-nano-banana-3:batch",
+      "firstSeen": "2026-12-23T13:43:37.511Z",
+      "name": "Google: Nano Banana 3 (batch)",
+      "context": 131072,
+      "listedAt": "2026-12-08",
+      "prices": [
+        {
+          "input": 0.75,
+          "output": 3.75,
+          "vendor": "google",
+          "mode": "batch"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "gemini-neon-latest",
       "firstSeen": "2026-12-02T02:19:21.599Z",
       "name": "Google: Gemini Neon Latest",
@@ -38686,8 +38790,8 @@
       "context": 131072,
       "prices": [
         {
-          "input": 0.04,
-          "output": 0.049999999999999996,
+          "input": 0.049999999999999996,
+          "output": 0.09999999999999999,
           "vendor": "google",
           "mode": "standard"
         }
@@ -38957,6 +39061,12 @@
           "input": 0.14,
           "output": 0.39999999999999997,
           "vendor": "friendliai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.09999999999999999,
+          "output": 0.33999999999999997,
+          "vendor": "coreweave",
           "mode": "standard"
         },
         {
@@ -39988,6 +40098,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.62,
+          "output": 2.42,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 1.4,
           "output": 4.4,
           "vendor": "nebius",
@@ -40156,6 +40272,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.62,
+          "output": 2.42,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 1.4,
           "output": 4.4,
           "vendor": "nebius",
@@ -40306,6 +40428,12 @@
           "input": 1.4,
           "output": 4.4,
           "vendor": "friendliai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.62,
+          "output": 2.42,
+          "vendor": "coreweave",
           "mode": "standard"
         },
         {
@@ -40510,8 +40638,8 @@
       "context": 1310720,
       "prices": [
         {
-          "input": 0.11,
-          "output": 0.6,
+          "input": 0.075,
+          "output": 0.25,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -40856,6 +40984,12 @@
           "input": 1.26,
           "output": 3.9600000000000004,
           "vendor": "friendliai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.75,
+          "output": 3,
+          "vendor": "coreweave",
           "mode": "standard"
         },
         {
@@ -41239,8 +41373,8 @@
       "listedAt": "2026-08-27",
       "prices": [
         {
-          "input": 0.11,
-          "output": 0.6,
+          "input": 0.075,
+          "output": 0.25,
           "vendor": "~z-ai",
           "mode": "standard"
         }
@@ -44123,6 +44257,12 @@
       "context": 256000,
       "prices": [
         {
+          "input": 0.09999999999999999,
+          "output": 0.3,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 0.06054,
           "output": 0.33280000000000004,
           "vendor": "resetdata",
@@ -44203,6 +44343,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.09999999999999999,
+          "output": 0.3,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 0.06054,
           "output": 0.33280000000000004,
           "vendor": "resetdata",
@@ -44257,6 +44403,12 @@
           "input": 0.14,
           "output": 0.39999999999999997,
           "vendor": "friendliai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.09999999999999999,
+          "output": 0.33999999999999997,
+          "vendor": "coreweave",
           "mode": "standard"
         },
         {
@@ -44388,6 +44540,12 @@
           "input": 0.14,
           "output": 0.39999999999999997,
           "vendor": "friendliai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.09999999999999999,
+          "output": 0.33999999999999997,
+          "vendor": "coreweave",
           "mode": "standard"
         },
         {
@@ -48809,8 +48967,8 @@
       "context": 1050000,
       "prices": [
         {
-          "input": 5,
-          "output": 30,
+          "input": 5.5,
+          "output": 33,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -48830,6 +48988,12 @@
           "input": 4,
           "output": 20,
           "vendor": "github_copilot",
+          "mode": "standard"
+        },
+        {
+          "input": 5,
+          "output": 30,
+          "vendor": "openai",
           "mode": "standard"
         },
         {
@@ -48930,8 +49094,8 @@
           "mode": "standard"
         },
         {
-          "input": 5,
-          "output": 30,
+          "input": 5.5,
+          "output": 33,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -48951,6 +49115,12 @@
           "input": 4,
           "output": 20,
           "vendor": "github_copilot",
+          "mode": "standard"
+        },
+        {
+          "input": 5,
+          "output": 30,
+          "vendor": "openai",
           "mode": "standard"
         },
         {
@@ -52636,7 +52806,7 @@
         {
           "input": 1,
           "output": 3,
-          "vendor": "nousresearch",
+          "vendor": "nebius",
           "mode": "standard"
         }
       ],
@@ -53112,6 +53282,12 @@
       "name": "wandb/ibm-granite/granite-4.2-8b",
       "listedAt": "2026-08-31",
       "prices": [
+        {
+          "input": 0.06,
+          "output": 0.15,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
         {
           "input": 0.06,
           "output": 0.15,
@@ -53784,8 +53960,8 @@
       "listedAt": "2026-11-21",
       "prices": [
         {
-          "input": 0.02475,
-          "output": 0.099,
+          "input": 0.06,
+          "output": 0.24,
           "vendor": "thinkingmachines",
           "mode": "standard"
         }
@@ -55810,8 +55986,8 @@
       "listedAt": "2026-10-23",
       "prices": [
         {
-          "input": 0.2298,
-          "output": 8.991000000000001,
+          "input": 0.3,
+          "output": 8,
           "vendor": "moonshotai",
           "mode": "standard"
         },
@@ -56013,8 +56189,8 @@
       "listedAt": "2026-11-30",
       "prices": [
         {
-          "input": 0.2298,
-          "output": 8.991000000000001,
+          "input": 0.3,
+          "output": 8,
           "vendor": "~moonshotai",
           "mode": "standard"
         }
@@ -56303,9 +56479,15 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.020999999999999998,
-          "output": 0.063,
-          "vendor": "inclusionai",
+          "input": 0.06,
+          "output": 0.18,
+          "vendor": "novita",
+          "mode": "standard"
+        },
+        {
+          "input": 0.06,
+          "output": 0.18,
+          "vendor": "deepinfra",
           "mode": "standard"
         }
       ],
@@ -58217,6 +58399,12 @@
       "context": 128000,
       "prices": [
         {
+          "input": 0.22,
+          "output": 0.22,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 0.03,
           "output": 0.03,
           "vendor": "nscale",
@@ -58325,6 +58513,12 @@
           "input": 0.12,
           "output": 0.3,
           "vendor": "hyperbolic",
+          "mode": "standard"
+        },
+        {
+          "input": 0.71,
+          "output": 0.71,
+          "vendor": "coreweave",
           "mode": "standard"
         },
         {
@@ -61221,6 +61415,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.22999999999999998,
+          "output": 0.96,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 0.39,
           "output": 1.56,
           "vendor": "inferenceapis",
@@ -61780,6 +61980,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.22999999999999998,
+          "output": 0.96,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 0.39,
           "output": 1.56,
           "vendor": "inferenceapis",
@@ -61895,6 +62101,12 @@
           "input": 0.3,
           "output": 1.2,
           "vendor": "novita",
+          "mode": "standard"
+        },
+        {
+          "input": 0.22999999999999998,
+          "output": 0.96,
+          "vendor": "coreweave",
           "mode": "standard"
         },
         {
@@ -62098,6 +62310,12 @@
       "name": "together_ai/MiniMaxAI/MiniMax-M3",
       "context": 524288,
       "prices": [
+        {
+          "input": 0.22999999999999998,
+          "output": 0.96,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
         {
           "input": 0.39,
           "output": 1.56,
@@ -65130,6 +65348,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.65,
+          "output": 3.41,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 0.98,
           "output": 4.55,
           "vendor": "inferenceapis",
@@ -65199,6 +65423,12 @@
       "name": "together_ai/moonshotai/Kimi-K2.7-Code",
       "context": 262144,
       "prices": [
+        {
+          "input": 0.6,
+          "output": 3,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
         {
           "input": 0.8899999999999999,
           "output": 4.42,
@@ -66358,9 +66588,15 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.06,
-          "output": 0.24,
-          "vendor": "nvidia",
+          "input": 0.05,
+          "output": 0.2,
+          "vendor": "novita",
+          "mode": "standard"
+        },
+        {
+          "input": 0.049999999999999996,
+          "output": 0.19999999999999998,
+          "vendor": "deepinfra",
           "mode": "standard"
         }
       ],
@@ -67530,6 +67766,12 @@
         {
           "input": 0.5,
           "output": 2.1500000000000004,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
+          "input": 0.5,
+          "output": 2.1500000000000004,
           "vendor": "wandb",
           "mode": "standard"
         },
@@ -67570,8 +67812,14 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.07,
-          "output": 0.19999999999999998,
+          "input": 0.049999999999999996,
+          "output": 0.16,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
+          "input": 0.049999999999999996,
+          "output": 0.16,
           "vendor": "wandb",
           "mode": "standard"
         }
@@ -67632,6 +67880,12 @@
       "name": "baseten/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
       "context": 1048576,
       "prices": [
+        {
+          "input": 0.15,
+          "output": 0.47,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
         {
           "input": 0.19999999999999998,
           "output": 0.5,
@@ -72615,8 +72869,8 @@
           "mode": "standard"
         },
         {
-          "input": 5,
-          "output": 30,
+          "input": 5.5,
+          "output": 33,
           "vendor": "openai",
           "mode": "standard"
         },
@@ -72636,6 +72890,12 @@
           "input": 4,
           "output": 20,
           "vendor": "github_copilot",
+          "mode": "standard"
+        },
+        {
+          "input": 5,
+          "output": 30,
+          "vendor": "openai",
           "mode": "standard"
         },
         {
@@ -73673,6 +73933,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.03,
+          "output": 0.16999999999999998,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 0.049999999999999996,
           "output": 0.25,
           "vendor": "crusoe",
@@ -73879,6 +74145,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.03,
+          "output": 0.16999999999999998,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 0.049999999999999996,
           "output": 0.25,
           "vendor": "crusoe",
@@ -73969,6 +74241,12 @@
           "input": 0.16999999999999998,
           "output": 0.36,
           "vendor": "groq",
+          "mode": "standard"
+        },
+        {
+          "input": 0.03,
+          "output": 0.13,
+          "vendor": "coreweave",
           "mode": "standard"
         },
         {
@@ -74079,6 +74357,12 @@
           "input": 0.16999999999999998,
           "output": 0.36,
           "vendor": "groq",
+          "mode": "standard"
+        },
+        {
+          "input": 0.03,
+          "output": 0.13,
+          "vendor": "coreweave",
           "mode": "standard"
         },
         {
@@ -74944,6 +75228,12 @@
           "input": 0.14,
           "output": 0.39999999999999997,
           "vendor": "friendliai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.09999999999999999,
+          "output": 0.33999999999999997,
+          "vendor": "coreweave",
           "mode": "standard"
         },
         {
@@ -78359,6 +78649,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.09999999999999999,
+          "output": 0.8899999999999999,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 0.25,
           "output": 1.5,
           "vendor": "scaleway",
@@ -78627,6 +78923,12 @@
       "context": 262144,
       "prices": [
         {
+          "input": 0.19999999999999998,
+          "output": 1.25,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 0.25,
           "output": 2,
           "vendor": "crusoe",
@@ -78645,8 +78947,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.39999999999999997,
-          "output": 3,
+          "input": 0.19999999999999998,
+          "output": 1.25,
           "vendor": "wandb",
           "mode": "standard"
         },
@@ -78707,6 +79009,12 @@
       "listedAt": "2026-08-14",
       "prices": [
         {
+          "input": 0.19999999999999998,
+          "output": 1.25,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 0.25,
           "output": 2,
           "vendor": "crusoe",
@@ -78725,8 +79033,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.39999999999999997,
-          "output": 3,
+          "input": 0.19999999999999998,
+          "output": 1.25,
           "vendor": "wandb",
           "mode": "standard"
         },
@@ -78922,6 +79230,12 @@
       "context": 1048576,
       "listedAt": "2026-12-04",
       "prices": [
+        {
+          "input": 0.06,
+          "output": 0.36,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
         {
           "input": 0.06,
           "output": 0.36,
@@ -79938,7 +80252,7 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.09999999999999999,
+          "input": 0.09,
           "output": 1.1,
           "vendor": "qwen",
           "mode": "standard"
@@ -80332,8 +80646,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.065,
-          "output": 0.75,
+          "input": 0.15,
+          "output": 1,
           "vendor": "qwen",
           "mode": "standard"
         }
@@ -81169,6 +81483,12 @@
       "listedAt": "2026-08-14",
       "prices": [
         {
+          "input": 0.19999999999999998,
+          "output": 1.25,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 0.25,
           "output": 2,
           "vendor": "crusoe",
@@ -81187,8 +81507,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.39999999999999997,
-          "output": 3,
+          "input": 0.19999999999999998,
+          "output": 1.25,
           "vendor": "wandb",
           "mode": "standard"
         },
@@ -81725,13 +82045,19 @@
       "listedAt": "2026-10-16",
       "prices": [
         {
+          "input": 0.26,
+          "output": 1,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 0.39999999999999997,
           "output": 1.2,
           "vendor": "together_ai",
           "mode": "standard"
         },
         {
-          "input": 0.3,
+          "input": 0.26,
           "output": 1,
           "vendor": "wandb",
           "mode": "standard"
@@ -84486,8 +84812,8 @@
       "context": 1000000,
       "prices": [
         {
-          "input": 4,
-          "output": 20,
+          "input": 4.00001,
+          "output": 19.99998,
           "vendor": "databricks",
           "mode": "standard"
         }
@@ -84501,8 +84827,8 @@
       "context": 1000000,
       "prices": [
         {
-          "input": 2,
-          "output": 10,
+          "input": 1.99997,
+          "output": 9.99999,
           "vendor": "databricks",
           "mode": "standard"
         }
@@ -84561,8 +84887,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 1.5,
-          "output": 7.5,
+          "input": 1.50002,
+          "output": 7.50002,
           "vendor": "databricks",
           "mode": "standard"
         }
@@ -85437,22 +85763,6 @@
           "output": 0,
           "vendor": "openrouter",
           "mode": "standard"
-        }
-      ],
-      "benchmarks": []
-    },
-    {
-      "id": "toolcall-fast:free",
-      "firstSeen": "2026-12-16T02:16:54.176Z",
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "context": 100000,
-      "listedAt": "2026-12-15",
-      "prices": [
-        {
-          "input": 0,
-          "output": 0,
-          "vendor": "scaledown",
-          "mode": "free"
         }
       ],
       "benchmarks": []
@@ -93670,6 +93980,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.62,
+          "output": 2.42,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 1.4,
           "output": 4.4,
           "vendor": "nebius",
@@ -93821,6 +94137,12 @@
           "input": 1.4,
           "output": 4.4,
           "vendor": "friendliai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.62,
+          "output": 2.42,
+          "vendor": "coreweave",
           "mode": "standard"
         },
         {
@@ -93978,6 +94300,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.62,
+          "output": 2.42,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 1.4,
           "output": 4.4,
           "vendor": "nebius",
@@ -94095,8 +94423,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.11,
-          "output": 0.6,
+          "input": 0.075,
+          "output": 0.25,
           "vendor": "z-ai",
           "mode": "standard"
         },
@@ -94194,6 +94522,12 @@
           "input": 0.15,
           "output": 0.5,
           "vendor": "friendliai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.12,
+          "output": 0.38,
+          "vendor": "coreweave",
           "mode": "standard"
         },
         {
@@ -94467,6 +94801,12 @@
           "input": 1.26,
           "output": 3.9600000000000004,
           "vendor": "friendliai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.75,
+          "output": 3,
+          "vendor": "coreweave",
           "mode": "standard"
         },
         {
@@ -95195,6 +95535,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.62,
+          "output": 2.42,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 1.4,
           "output": 4.4,
           "vendor": "nebius",
@@ -95304,6 +95650,12 @@
           "mode": "standard"
         },
         {
+          "input": 0.75,
+          "output": 3,
+          "vendor": "coreweave",
+          "mode": "standard"
+        },
+        {
           "input": 1.4,
           "output": 4.4,
           "vendor": "crusoe",
@@ -95392,6 +95744,12 @@
           "input": 0.15,
           "output": 0.5,
           "vendor": "friendliai",
+          "mode": "standard"
+        },
+        {
+          "input": 0.12,
+          "output": 0.38,
+          "vendor": "coreweave",
           "mode": "standard"
         },
         {
