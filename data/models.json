@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-31T14:28:28.620Z",
+  "generatedAt": "2027-01-01T14:55:07.280Z",
   "sources": [
     {
       "name": "OpenRouter",
       "url": "https://openrouter.ai/api/v1/models",
       "ok": true,
-      "records": 488
+      "records": 489
     },
     {
       "name": "LiteLLM",
       "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
       "ok": true,
-      "records": 5481
+      "records": 5549
     },
     {
       "name": "arena.ai coding leaderboard",
@@ -22,14 +22,74 @@
     }
   ],
   "newModels": [
-    "accounts/fireworks/models/kimi-k3p2-flash",
-    "accounts/fireworks/models/nemotron-3p5-super-vl",
-    "accounts/fireworks/models/ultramarine-1p5-flash",
-    "accounts/fireworks/routers/kimi-k3p1-pro-flex",
-    "accounts/fireworks/routers/kimi-k3p2-flash-flex",
-    "accounts/fireworks/routers/kimi-k3p2-flash-spot",
-    "accounts/fireworks/routers/kimi-k3p2-flash-us",
-    "oathbreaker-muse-glimmer-1.5"
+    "glm-5.4:tee",
+    "global.moonshotai.kimi-k3.2-flash",
+    "grok-5-beta",
+    "moonshotai/kimi-k3.1-pro-spot",
+    "perplexity/deepseek-v4.1-flash",
+    "perplexity/deepseek-v4.1-flash-1214",
+    "system.ai.bge-large-en",
+    "system.ai.claude-fable-5",
+    "system.ai.claude-fable-5-1",
+    "system.ai.claude-haiku-4-5",
+    "system.ai.claude-haiku-5-5",
+    "system.ai.claude-opus-4-1",
+    "system.ai.claude-opus-4-5",
+    "system.ai.claude-opus-4-6",
+    "system.ai.claude-opus-4-7",
+    "system.ai.claude-opus-4-8",
+    "system.ai.claude-opus-5",
+    "system.ai.claude-opus-5-5",
+    "system.ai.claude-sonnet-4-5",
+    "system.ai.claude-sonnet-4-6",
+    "system.ai.claude-sonnet-5",
+    "system.ai.claude-sonnet-5-5",
+    "system.ai.databricks-gemini-3-1-flash-image",
+    "system.ai.databricks-gemini-3-pro-image",
+    "system.ai.databricks-gemini-4-argon",
+    "system.ai.databricks-gemini-nano-banana-2-1",
+    "system.ai.deepseek-v4-1-flash-1017",
+    "system.ai.deepseek-v4-1-flash-1017-fast",
+    "system.ai.deepseek-v4-1-flash-1214",
+    "system.ai.deepseek-v4-1-flash-1214-fast",
+    "system.ai.gemini-3-1-flash-lite",
+    "system.ai.gemini-3-1-pro",
+    "system.ai.gemini-3-5-flash",
+    "system.ai.gemini-3-5-flash-lite",
+    "system.ai.gemini-3-7-flash",
+    "system.ai.gemini-3-8-flash",
+    "system.ai.gemini-3-flash",
+    "system.ai.gemma-3-12b",
+    "system.ai.glm-5-2",
+    "system.ai.glm-5-3",
+    "system.ai.glm-5-3-flash",
+    "system.ai.glm-5-4",
+    "system.ai.gpt-5-1",
+    "system.ai.gpt-5-2",
+    "system.ai.gpt-5-4",
+    "system.ai.gpt-5-4-mini",
+    "system.ai.gpt-5-4-nano",
+    "system.ai.gpt-5-6-luna",
+    "system.ai.gpt-5-6-sol",
+    "system.ai.gpt-5-6-terra",
+    "system.ai.gpt-6-1-terra",
+    "system.ai.gpt-6-astra",
+    "system.ai.gpt-oss-120b",
+    "system.ai.gpt-oss-20b",
+    "system.ai.grok-4-6",
+    "system.ai.grok-4-7",
+    "system.ai.gte-large-en",
+    "system.ai.kimi-k3-1-pro",
+    "system.ai.kimi-k3-1-pro-fast",
+    "system.ai.llama-4-maverick",
+    "system.ai.meta-llama-3-1-8b-instruct",
+    "system.ai.meta-llama-3-3-70b-instruct",
+    "system.ai.openjev-qwen35-4b",
+    "system.ai.qwen3-embedding-0-6b",
+    "system.ai.qwen3-next-80b-a3b-instruct",
+    "system.ai.qwen35-122b-a10b",
+    "system.ai.typesafeai-jev-1-14-0",
+    "us.moonshotai.kimi-k3.2-flash"
   ],
   "models": [
     {
@@ -905,8 +965,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "gemini",
           "mode": "standard"
         }
@@ -21634,7 +21694,7 @@
       "prices": [
         {
           "input": 15.00002,
-          "output": 75.0001,
+          "output": 75.00003,
           "vendor": "databricks",
           "mode": "standard"
         }
@@ -21649,7 +21709,7 @@
       "prices": [
         {
           "input": 15.00002,
-          "output": 75.0001,
+          "output": 75.00003,
           "vendor": "databricks",
           "mode": "standard"
         }
@@ -22098,8 +22158,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.74998,
-          "output": 3.7499700000000002,
+          "input": 1.49996,
+          "output": 7.4999400000000005,
           "vendor": "databricks",
           "mode": "standard"
         }
@@ -22113,8 +22173,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.74998,
-          "output": 3.7499700000000002,
+          "input": 1.49996,
+          "output": 7.4999400000000005,
           "vendor": "databricks",
           "mode": "standard"
         }
@@ -22399,7 +22459,7 @@
       "prices": [
         {
           "input": 29.999969999999998,
-          "output": 180.0001,
+          "output": 180.00003,
           "vendor": "databricks",
           "mode": "standard"
         }
@@ -22429,7 +22489,7 @@
       "prices": [
         {
           "input": 29.999969999999998,
-          "output": 180.0001,
+          "output": 180.00003,
           "vendor": "databricks",
           "mode": "standard"
         }
@@ -22742,7 +22802,7 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 3.99994,
+          "input": 4.00001,
           "output": 19.99998,
           "vendor": "databricks",
           "mode": "standard"
@@ -24157,8 +24217,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.075,
-          "output": 0.3,
+          "input": 0.09,
+          "output": 0.36,
           "vendor": "together_ai",
           "mode": "standard"
         }
@@ -26754,8 +26814,8 @@
       "listedAt": "2026-09-10",
       "prices": [
         {
-          "input": 0.049999999999999996,
-          "output": 0.24,
+          "input": 0.13,
+          "output": 0.59,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -28421,8 +28481,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.049999999999999996,
-          "output": 0.24,
+          "input": 0.13,
+          "output": 0.59,
           "vendor": "deepseek",
           "mode": "standard"
         },
@@ -28562,6 +28622,12 @@
           "input": 0.3,
           "output": 1.2,
           "vendor": "novita",
+          "mode": "standard"
+        },
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "perplexity_orchestrator",
           "mode": "standard"
         }
       ],
@@ -29340,8 +29406,8 @@
       "listedAt": "2026-12-01",
       "prices": [
         {
-          "input": 0.468,
-          "output": 1.403,
+          "input": 0.40900000000000003,
+          "output": 1.226,
           "vendor": "amazon",
           "mode": "batch"
         }
@@ -35278,8 +35344,8 @@
       "context": 922000,
       "prices": [
         {
-          "input": 4.4,
-          "output": 22,
+          "input": 5.5,
+          "output": 33,
           "vendor": "azure",
           "mode": "standard"
         }
@@ -35309,8 +35375,8 @@
       "context": 922000,
       "prices": [
         {
-          "input": 4.4,
-          "output": 22,
+          "input": 5.5,
+          "output": 33,
           "vendor": "azure",
           "mode": "standard"
         }
@@ -38196,26 +38262,26 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "google",
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "vertex_ai",
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "gemini",
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "vertex_ai-language-models",
           "mode": "standard"
         },
@@ -38242,26 +38308,26 @@
       "maker": "Google",
       "prices": [
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "google",
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "vertex_ai",
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "gemini",
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "vertex_ai-language-models",
           "mode": "standard"
         },
@@ -38319,8 +38385,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.375,
-          "output": 1.875,
+          "input": 0.75,
+          "output": 3.75,
           "vendor": "google",
           "mode": "batch"
         }
@@ -38335,14 +38401,14 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "google",
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "vertex_ai",
           "mode": "standard"
         },
@@ -38353,8 +38419,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "vertex_ai-language-models",
           "mode": "standard"
         },
@@ -38393,14 +38459,14 @@
       "maker": "Google",
       "prices": [
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "google",
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "vertex_ai",
           "mode": "standard"
         },
@@ -38411,8 +38477,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "vertex_ai-language-models",
           "mode": "standard"
         },
@@ -38488,8 +38554,8 @@
       "context": 1048576,
       "prices": [
         {
-          "input": 0.375,
-          "output": 1.875,
+          "input": 0.75,
+          "output": 3.75,
           "vendor": "google",
           "mode": "batch"
         }
@@ -38505,26 +38571,26 @@
       "listedAt": "2026-09-02",
       "prices": [
         {
-          "input": 0.8250000000000001,
-          "output": 4.125,
+          "input": 1.6500000000000001,
+          "output": 8.25,
           "vendor": "google",
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "vertex_ai",
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "gemini",
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "vertex_ai-language-models",
           "mode": "standard"
         },
@@ -38577,14 +38643,14 @@
       "context": 8192,
       "prices": [
         {
-          "input": 0.5,
-          "output": 6,
+          "input": 1,
+          "output": 12,
           "vendor": "gemini",
           "mode": "standard"
         },
         {
-          "input": 0.5,
-          "output": 6,
+          "input": 1,
+          "output": 12,
           "vendor": "vertex_ai",
           "mode": "standard"
         },
@@ -38604,14 +38670,14 @@
       "context": 8192,
       "prices": [
         {
-          "input": 0.5,
-          "output": 9,
+          "input": 1,
+          "output": 18,
           "vendor": "gemini",
           "mode": "standard"
         },
         {
-          "input": 0.5,
-          "output": 9,
+          "input": 1,
+          "output": 18,
           "vendor": "vertex_ai",
           "mode": "standard"
         },
@@ -38632,8 +38698,8 @@
       "listedAt": "2026-09-02",
       "prices": [
         {
-          "input": 0.375,
-          "output": 1.875,
+          "input": 0.75,
+          "output": 3.75,
           "vendor": "google",
           "mode": "batch"
         }
@@ -39205,8 +39271,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "gemini",
           "mode": "standard"
         }
@@ -39651,20 +39717,20 @@
       "name": "vertex_ai/gemini-robotics-er-2",
       "prices": [
         {
-          "input": 1,
-          "output": 5,
+          "input": 2,
+          "output": 10,
           "vendor": "gemini",
           "mode": "standard"
         },
         {
-          "input": 1,
-          "output": 5,
+          "input": 2,
+          "output": 10,
           "vendor": "vertex_ai",
           "mode": "standard"
         },
         {
-          "input": 1,
-          "output": 5,
+          "input": 2,
+          "output": 10,
           "vendor": "vertex_ai-language-models",
           "mode": "standard"
         }
@@ -39678,20 +39744,20 @@
       "context": 131072,
       "prices": [
         {
-          "input": 1,
-          "output": 5,
+          "input": 2,
+          "output": 10,
           "vendor": "gemini",
           "mode": "standard"
         },
         {
-          "input": 1,
-          "output": 5,
+          "input": 2,
+          "output": 10,
           "vendor": "vertex_ai",
           "mode": "standard"
         },
         {
-          "input": 1,
-          "output": 5,
+          "input": 2,
+          "output": 10,
           "vendor": "vertex_ai-language-models",
           "mode": "standard"
         }
@@ -39704,14 +39770,14 @@
       "name": "gemini/gemini-robotics-er-2-streaming-preview",
       "prices": [
         {
-          "input": 1,
-          "output": 5,
+          "input": 2,
+          "output": 10,
           "vendor": "gemini",
           "mode": "standard"
         },
         {
-          "input": 1,
-          "output": 5,
+          "input": 2,
+          "output": 10,
           "vendor": "vertex_ai",
           "mode": "standard"
         }
@@ -40004,8 +40070,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.059,
-          "output": 0.098,
+          "input": 0.079,
+          "output": 0.13199999999999998,
           "vendor": "google",
           "mode": "standard"
         },
@@ -40060,8 +40126,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.059,
-          "output": 0.098,
+          "input": 0.079,
+          "output": 0.13199999999999998,
           "vendor": "google",
           "mode": "standard"
         },
@@ -42358,6 +42424,22 @@
       "benchmarks": []
     },
     {
+      "id": "glm-5.4:tee",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "Z.ai: GLM 5.4 (TEE)",
+      "context": 262144,
+      "listedAt": "2026-12-02",
+      "prices": [
+        {
+          "input": 1.4,
+          "output": 4.4,
+          "vendor": "z-ai",
+          "mode": "other"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "glm-5p1",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "fireworks_ai/glm-5p1",
@@ -42621,8 +42703,8 @@
       "listedAt": "2026-08-19",
       "prices": [
         {
-          "input": 1.7999999999999998,
-          "output": 5.75,
+          "input": 1.4,
+          "output": 4.4,
           "vendor": "~z-ai",
           "mode": "other"
         }
@@ -43076,6 +43158,21 @@
         {
           "input": 4,
           "output": 20,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "global.moonshotai.kimi-k3.2-flash",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "global.moonshotai.kimi-k3.2-flash",
+      "context": 868928,
+      "prices": [
+        {
+          "input": 0.36,
+          "output": 1.44,
           "vendor": "bedrock_converse",
           "mode": "standard"
         }
@@ -44837,26 +44934,26 @@
       "listedAt": "2026-07-21",
       "prices": [
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "google",
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "vertex_ai",
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "gemini",
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "vertex_ai-language-models",
           "mode": "standard"
         },
@@ -44935,14 +45032,14 @@
       "listedAt": "2026-08-13",
       "prices": [
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "google",
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "vertex_ai",
           "mode": "standard"
         },
@@ -44953,8 +45050,8 @@
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "vertex_ai-language-models",
           "mode": "standard"
         },
@@ -45073,26 +45170,26 @@
       "listedAt": "2026-09-02",
       "prices": [
         {
-          "input": 0.8250000000000001,
-          "output": 4.125,
+          "input": 1.6500000000000001,
+          "output": 8.25,
           "vendor": "google",
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "vertex_ai",
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "gemini",
           "mode": "standard"
         },
         {
-          "input": 0.75,
-          "output": 3.75,
+          "input": 1.5,
+          "output": 7.5,
           "vendor": "vertex_ai-language-models",
           "mode": "standard"
         },
@@ -45688,8 +45785,8 @@
       "listedAt": "2026-04-02",
       "prices": [
         {
-          "input": 0.059,
-          "output": 0.098,
+          "input": 0.079,
+          "output": 0.13199999999999998,
           "vendor": "google",
           "mode": "standard"
         },
@@ -50023,8 +50120,8 @@
       "context": 922000,
       "prices": [
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "azure",
           "mode": "standard"
         },
@@ -50337,14 +50434,14 @@
           "mode": "standard"
         },
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "azure_ai",
           "mode": "standard"
         },
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "azure",
           "mode": "standard"
         },
@@ -50384,14 +50481,14 @@
       "listedAt": "2026-07-09",
       "prices": [
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "azure_ai",
           "mode": "standard"
         },
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "azure",
           "mode": "standard"
         }
@@ -50458,8 +50555,8 @@
       "maker": "OpenAI",
       "prices": [
         {
-          "input": 4.4,
-          "output": 22,
+          "input": 5.5,
+          "output": 33,
           "vendor": "azure",
           "mode": "standard"
         },
@@ -50470,14 +50567,14 @@
           "mode": "standard"
         },
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "azure_ai",
           "mode": "standard"
         },
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "azure",
           "mode": "standard"
         },
@@ -50506,14 +50603,14 @@
           "mode": "standard"
         },
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "azure_ai",
           "mode": "standard"
         },
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "azure",
           "mode": "standard"
         },
@@ -50542,14 +50639,14 @@
           "mode": "standard"
         },
         {
-          "input": 5.5,
-          "output": 27.5,
+          "input": 6.875,
+          "output": 41.25,
           "vendor": "azure",
           "mode": "standard"
         },
         {
-          "input": 4.4,
-          "output": 22,
+          "input": 5.5,
+          "output": 33,
           "vendor": "azure",
           "mode": "standard"
         }
@@ -52285,8 +52382,8 @@
       "context": 131072,
       "prices": [
         {
-          "input": 0.16999999999999998,
-          "output": 0.36,
+          "input": 0.07,
+          "output": 0.19999999999999998,
           "vendor": "openai",
           "mode": "standard"
         }
@@ -54070,6 +54167,21 @@
           "output": 4.8,
           "vendor": "x-ai",
           "mode": "batch"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "grok-5-beta",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "xai/grok-5-beta",
+      "context": 576000,
+      "prices": [
+        {
+          "input": 1,
+          "output": 3,
+          "vendor": "xai",
+          "mode": "standard"
         }
       ],
       "benchmarks": []
@@ -56229,7 +56341,7 @@
       "context": 65536,
       "prices": [
         {
-          "input": 0.020999999999999998,
+          "input": 0.041999999999999996,
           "output": 0,
           "vendor": "typesafe",
           "mode": "standard"
@@ -56258,7 +56370,7 @@
       "name": "typesafe/jev-preview",
       "prices": [
         {
-          "input": 0.020999999999999998,
+          "input": 0.041999999999999996,
           "output": 0,
           "vendor": "typesafe",
           "mode": "standard"
@@ -67836,6 +67948,21 @@
       "benchmarks": []
     },
     {
+      "id": "moonshotai/kimi-k3.1-pro-spot",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "together_ai/moonshotai/Kimi-K3.1-Pro-spot",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 1,
+          "output": 5,
+          "vendor": "together_ai",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "morph-dsv41flash",
       "firstSeen": "2026-10-28T12:50:55.150Z",
       "name": "morph/morph-dsv41flash",
@@ -75290,8 +75417,8 @@
       "listedAt": "2026-07-09",
       "prices": [
         {
-          "input": 4.4,
-          "output": 22,
+          "input": 5.5,
+          "output": 33,
           "vendor": "azure",
           "mode": "standard"
         },
@@ -75302,14 +75429,14 @@
           "mode": "standard"
         },
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "azure_ai",
           "mode": "standard"
         },
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "azure",
           "mode": "standard"
         },
@@ -75338,14 +75465,14 @@
           "mode": "standard"
         },
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "azure_ai",
           "mode": "standard"
         },
         {
-          "input": 4,
-          "output": 20,
+          "input": 5,
+          "output": 30,
           "vendor": "azure",
           "mode": "standard"
         },
@@ -75374,14 +75501,14 @@
           "mode": "standard"
         },
         {
-          "input": 5.5,
-          "output": 27.5,
+          "input": 6.875,
+          "output": 41.25,
           "vendor": "azure",
           "mode": "standard"
         },
         {
-          "input": 4.4,
-          "output": 22,
+          "input": 5.5,
+          "output": 33,
           "vendor": "azure",
           "mode": "standard"
         }
@@ -77667,8 +77794,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.059,
-          "output": 0.098,
+          "input": 0.079,
+          "output": 0.13199999999999998,
           "vendor": "google",
           "mode": "standard"
         },
@@ -77970,6 +78097,38 @@
       "context": 1048576
     },
     {
+      "id": "perplexity/deepseek-v4.1-flash",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "perplexity_orchestrator/perplexity/deepseek-v4.1-flash",
+      "context": 262144,
+      "listedAt": "2026-09-10",
+      "prices": [
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "perplexity_orchestrator",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "perplexity/deepseek-v4.1-flash-1214",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "perplexity_orchestrator/perplexity/deepseek-v4.1-flash-1214",
+      "context": 1048576,
+      "listedAt": "2026-12-14",
+      "prices": [
+        {
+          "input": 0.3,
+          "output": 1.2,
+          "vendor": "perplexity_orchestrator",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "perplexity/glm-5.2",
       "firstSeen": "2026-08-28T21:24:06.288Z",
       "name": "perplexity/perplexity/glm-5.2",
@@ -78019,10 +78178,10 @@
           "mode": "standard"
         },
         {
-          "input": 0,
-          "output": 0,
+          "input": 0.15,
+          "output": 0.5,
           "vendor": "perplexity_orchestrator",
-          "mode": "free"
+          "mode": "standard"
         }
       ],
       "benchmarks": [],
@@ -78038,6 +78197,12 @@
           "input": 0.15,
           "output": 0.5,
           "vendor": "perplexity",
+          "mode": "standard"
+        },
+        {
+          "input": 0.15,
+          "output": 0.5,
+          "vendor": "perplexity_orchestrator",
           "mode": "standard"
         }
       ],
@@ -83159,8 +83324,8 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.26,
-          "output": 2.6,
+          "input": 0.195,
+          "output": 1.56,
           "vendor": "qwen",
           "mode": "standard"
         }
@@ -83452,7 +83617,7 @@
       "context": 262144,
       "prices": [
         {
-          "input": 0.44999999999999996,
+          "input": 0.32,
           "output": 3.1999999999999997,
           "vendor": "qwen",
           "mode": "standard"
@@ -87378,6 +87543,51 @@
       "benchmarks": []
     },
     {
+      "id": "system.ai.bge-large-en",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.bge-large-en",
+      "context": 512,
+      "prices": [
+        {
+          "input": 0.10003000000000001,
+          "output": 0,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.claude-fable-5",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.claude-fable-5",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 9.99999,
+          "output": 50.00002,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.claude-fable-5-1",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.claude-fable-5-1",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 9.99999,
+          "output": 50.00002,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "system.ai.claude-fable-5-1-pre-efs-zdr",
       "firstSeen": "2026-12-29T14:57:59.405Z",
       "name": "databricks/system.ai.claude-fable-5-1-pre-efs-zdr",
@@ -87423,6 +87633,141 @@
       "benchmarks": []
     },
     {
+      "id": "system.ai.claude-haiku-4-5",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.claude-haiku-4-5",
+      "context": 200000,
+      "prices": [
+        {
+          "input": 1.0000200000000001,
+          "output": 5.00003,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.claude-haiku-5-5",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.claude-haiku-5-5",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 0.10003000000000001,
+          "output": 0.5000100000000001,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.claude-opus-4-1",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.claude-opus-4-1",
+      "context": 200000,
+      "prices": [
+        {
+          "input": 15.00002,
+          "output": 75.00003,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.claude-opus-4-5",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.claude-opus-4-5",
+      "context": 200000,
+      "prices": [
+        {
+          "input": 5.00003,
+          "output": 25.00001,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.claude-opus-4-6",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.claude-opus-4-6",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 5.00003,
+          "output": 25.00001,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.claude-opus-4-7",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.claude-opus-4-7",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 5.00003,
+          "output": 25.00001,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.claude-opus-4-8",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.claude-opus-4-8",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 5.00003,
+          "output": 25.00001,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.claude-opus-5",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.claude-opus-5",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 5.00003,
+          "output": 25.00001,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.claude-opus-5-5",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.claude-opus-5-5",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 4.00001,
+          "output": 19.99998,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "system.ai.claude-opus-5-6",
       "firstSeen": "2026-12-22T13:56:33.688Z",
       "name": "databricks/system.ai.claude-opus-5-6",
@@ -87438,6 +87783,66 @@
       "benchmarks": []
     },
     {
+      "id": "system.ai.claude-sonnet-4-5",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.claude-sonnet-4-5",
+      "context": 200000,
+      "prices": [
+        {
+          "input": 2.99999,
+          "output": 15.00002,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.claude-sonnet-4-6",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.claude-sonnet-4-6",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 2.99999,
+          "output": 15.00002,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.claude-sonnet-5",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.claude-sonnet-5",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 1.99997,
+          "output": 9.99999,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.claude-sonnet-5-5",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.claude-sonnet-5-5",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 1.99997,
+          "output": 9.99999,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "system.ai.claude-sonnet-5-6",
       "firstSeen": "2026-12-22T13:56:33.688Z",
       "name": "databricks/system.ai.claude-sonnet-5-6",
@@ -87446,6 +87851,231 @@
         {
           "input": 1.99997,
           "output": 9.99999,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.databricks-gemini-3-1-flash-image",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.databricks-gemini-3-1-flash-image",
+      "context": 131072,
+      "prices": [
+        {
+          "input": 0.6250300000000001,
+          "output": 3.7499700000000002,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.databricks-gemini-3-pro-image",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.databricks-gemini-3-pro-image",
+      "context": 65536,
+      "prices": [
+        {
+          "input": 2.49998,
+          "output": 15.00002,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.databricks-gemini-4-argon",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.databricks-gemini-4-argon",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 5.00003,
+          "output": 25.00001,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.databricks-gemini-nano-banana-2-1",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.databricks-gemini-nano-banana-2-1",
+      "context": 131072,
+      "prices": [
+        {
+          "input": 1.87502,
+          "output": 9.375029999999999,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.deepseek-v4-1-flash-1017",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.deepseek-v4-1-flash-1017",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 0.30002,
+          "output": 1.20001,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.deepseek-v4-1-flash-1017-fast",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.deepseek-v4-1-flash-1017-fast",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 0.59997,
+          "output": 2.40002,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.deepseek-v4-1-flash-1214",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.deepseek-v4-1-flash-1214",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 0.24997,
+          "output": 1.0000200000000001,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.deepseek-v4-1-flash-1214-fast",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.deepseek-v4-1-flash-1214-fast",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 0.5000100000000001,
+          "output": 1.99997,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gemini-3-1-flash-lite",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gemini-3-1-flash-lite",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 0.31248,
+          "output": 1.87502,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gemini-3-1-pro",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gemini-3-1-pro",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 2.49998,
+          "output": 15.00002,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gemini-3-5-flash",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gemini-3-5-flash",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 1.87502,
+          "output": 11.249979999999999,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gemini-3-5-flash-lite",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gemini-3-5-flash-lite",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 0.37499,
+          "output": 3.12501,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gemini-3-7-flash",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gemini-3-7-flash",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 1.49996,
+          "output": 7.4999400000000005,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gemini-3-8-flash",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gemini-3-8-flash",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 1.49996,
+          "output": 7.4999400000000005,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gemini-3-flash",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gemini-3-flash",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 0.6250300000000001,
+          "output": 3.7499700000000002,
           "vendor": "databricks",
           "mode": "standard"
         }
@@ -87513,6 +88143,216 @@
       "benchmarks": []
     },
     {
+      "id": "system.ai.gemma-3-12b",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gemma-3-12b",
+      "context": 128000,
+      "prices": [
+        {
+          "input": 0.15001,
+          "output": 0.5000100000000001,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.glm-5-2",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.glm-5-2",
+      "context": 1000000,
+      "prices": [
+        {
+          "input": 1.4,
+          "output": 4.399990000000001,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.glm-5-3",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.glm-5-3",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 1.4,
+          "output": 4.399990000000001,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.glm-5-3-flash",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.glm-5-3-flash",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 0.15001,
+          "output": 0.5000100000000001,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.glm-5-4",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.glm-5-4",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 1.4,
+          "output": 4.399990000000001,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gpt-5-1",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gpt-5-1",
+      "context": 272000,
+      "prices": [
+        {
+          "input": 1.24999,
+          "output": 9.99999,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gpt-5-2",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gpt-5-2",
+      "context": 272000,
+      "prices": [
+        {
+          "input": 1.75,
+          "output": 14,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gpt-5-4",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gpt-5-4",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 2.49998,
+          "output": 15.00002,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gpt-5-4-mini",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gpt-5-4-mini",
+      "context": 272000,
+      "prices": [
+        {
+          "input": 0.74998,
+          "output": 4.50002,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gpt-5-4-nano",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gpt-5-4-nano",
+      "context": 272000,
+      "prices": [
+        {
+          "input": 0.19999,
+          "output": 1.24999,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gpt-5-6-luna",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gpt-5-6-luna",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 0.19999,
+          "output": 1.20001,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gpt-5-6-sol",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gpt-5-6-sol",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 5.00003,
+          "output": 29.999969999999998,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gpt-5-6-terra",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gpt-5-6-terra",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 1.99997,
+          "output": 12.00003,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gpt-6-1-terra",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gpt-6-1-terra",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 1.0000200000000001,
+          "output": 5.00003,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "system.ai.gpt-6-2-astra",
       "firstSeen": "2026-11-19T15:42:03.232Z",
       "name": "databricks/system.ai.gpt-6-2-astra",
@@ -87558,6 +88398,96 @@
       "benchmarks": []
     },
     {
+      "id": "system.ai.gpt-6-astra",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gpt-6-astra",
+      "context": 922000,
+      "prices": [
+        {
+          "input": 9.99999,
+          "output": 50.00002,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gpt-oss-120b",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gpt-oss-120b",
+      "context": 131072,
+      "prices": [
+        {
+          "input": 0.15001,
+          "output": 0.59997,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gpt-oss-20b",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gpt-oss-20b",
+      "context": 131072,
+      "prices": [
+        {
+          "input": 0.07,
+          "output": 0.30002,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.grok-4-6",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.grok-4-6",
+      "context": 500000,
+      "prices": [
+        {
+          "input": 1.9999800000000003,
+          "output": 6.00001,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.grok-4-7",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.grok-4-7",
+      "context": 500000,
+      "prices": [
+        {
+          "input": 1.9999800000000003,
+          "output": 6.00001,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.gte-large-en",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.gte-large-en",
+      "context": 8192,
+      "prices": [
+        {
+          "input": 0.12999,
+          "output": 0,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "system.ai.kimi-k3",
       "firstSeen": "2026-12-03T07:11:31.625Z",
       "name": "databricks/system.ai.kimi-k3",
@@ -87573,12 +88503,159 @@
       "benchmarks": []
     },
     {
+      "id": "system.ai.kimi-k3-1-pro",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.kimi-k3-1-pro",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 1.99997,
+          "output": 9.99999,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.kimi-k3-1-pro-fast",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.kimi-k3-1-pro-fast",
+      "context": 1048576,
+      "prices": [
+        {
+          "input": 4.00001,
+          "output": 19.99998,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.llama-4-maverick",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.llama-4-maverick",
+      "context": 128000,
+      "prices": [
+        {
+          "input": 0.5000100000000001,
+          "output": 1.50003,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.meta-llama-3-1-8b-instruct",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.meta-llama-3-1-8b-instruct",
+      "context": 128000,
+      "prices": [
+        {
+          "input": 0.15001,
+          "output": 0.45003000000000004,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.meta-llama-3-3-70b-instruct",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.meta-llama-3-3-70b-instruct",
+      "context": 128000,
+      "prices": [
+        {
+          "input": 0.5000100000000001,
+          "output": 1.50003,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.openjev-qwen35-4b",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.openjev-qwen35-4b",
+      "prices": [
+        {
+          "input": 0.041999999999999996,
+          "output": 0,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.qwen3-embedding-0-6b",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.qwen3-embedding-0-6b",
+      "context": 32768,
+      "prices": [
+        {
+          "input": 0.02002,
+          "output": 0,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.qwen3-next-80b-a3b-instruct",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.qwen3-next-80b-a3b-instruct",
+      "prices": [
+        {
+          "input": 0.15001,
+          "output": 1.20001,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.qwen35-122b-a10b",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.qwen35-122b-a10b",
+      "context": 262144,
+      "prices": [
+        {
+          "input": 0.22000999999999998,
+          "output": 2.20003,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
+      "id": "system.ai.typesafeai-jev-1-14-0",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "databricks/system.ai.typesafeai-jev-1-14-0",
+      "prices": [
+        {
+          "input": 0.041999999999999996,
+          "output": 0,
+          "vendor": "databricks",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "system.ai.typesafeai-jev-1-16-0",
       "firstSeen": "2026-12-17T12:58:20.015Z",
       "name": "databricks/system.ai.typesafeai-jev-1-16-0",
       "prices": [
         {
-          "input": 0.020999999999999998,
+          "input": 0.041999999999999996,
           "output": 0,
           "vendor": "databricks",
           "mode": "standard"
@@ -88523,7 +89600,7 @@
       "context": 32000,
       "prices": [
         {
-          "input": 0.020999999999999998,
+          "input": 0.041999999999999996,
           "output": 0,
           "vendor": "vercel_ai_gateway",
           "mode": "standard"
@@ -91121,8 +92198,8 @@
       "listedAt": "2026-07-09",
       "prices": [
         {
-          "input": 5.5,
-          "output": 27.5,
+          "input": 6.875,
+          "output": 41.25,
           "vendor": "azure",
           "mode": "standard"
         }
@@ -92409,6 +93486,21 @@
       "benchmarks": []
     },
     {
+      "id": "us.moonshotai.kimi-k3.2-flash",
+      "firstSeen": "2027-01-01T14:55:07.280Z",
+      "name": "us.moonshotai.kimi-k3.2-flash",
+      "context": 868928,
+      "prices": [
+        {
+          "input": 0.396,
+          "output": 1.584,
+          "vendor": "bedrock_converse",
+          "mode": "standard"
+        }
+      ],
+      "benchmarks": []
+    },
+    {
       "id": "us.openai.gpt-5.4",
       "firstSeen": "2026-09-25T11:48:39.236Z",
       "name": "us.openai.gpt-5.4",
@@ -93480,8 +94572,8 @@
       "context": 922000,
       "prices": [
         {
-          "input": 4.4,
-          "output": 22,
+          "input": 5.5,
+          "output": 33,
           "vendor": "azure",
           "mode": "standard"
         }
@@ -93511,8 +94603,8 @@
       "context": 922000,
       "prices": [
         {
-          "input": 4.4,
-          "output": 22,
+          "input": 5.5,
+          "output": 33,
           "vendor": "azure",
           "mode": "standard"
         }
@@ -97262,6 +98354,12 @@
           "input": 0.15,
           "output": 0.5,
           "vendor": "perplexity",
+          "mode": "standard"
+        },
+        {
+          "input": 0.15,
+          "output": 0.5,
+          "vendor": "perplexity_orchestrator",
           "mode": "standard"
         },
         {
